@@ -1,0 +1,434 @@
+{
+  "source": "HN Broad",
+  "since": "2026-12-04T01:35:33.9942290+00:00",
+  "until": "2026-12-09T01:35:33.9942290+00:00",
+  "fetchedUtc": "2026-12-09T02:03:49.8440140+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T00:45:55Z",
+      "Title": "CIA is sharing secret economic intelligence with top AI companies officials say [12]",
+      "Url": "https://news.ycombinator.com/item?id=50816886",
+      "Project": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T00:33:18Z",
+      "Title": "AI made me quit my developer career [13]",
+      "Url": "https://news.ycombinator.com/item?id=50816789",
+      "Project": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T00:32:14Z",
+      "Title": "GameStop exits its entire Bitcoin position at below purchase price [114]",
+      "Url": "https://news.ycombinator.com/item?id=50816784",
+      "Project": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "Snippet": "https://investor.gamestop.com/news-releases/news-details/202..."
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T00:12:48Z",
+      "Title": "US allows private assets to be included in 401k retirement plans [10]",
+      "Url": "https://news.ycombinator.com/item?id=50816655",
+      "Project": "https://www.reuters.com/legal/government/us-allows-private-assets-be-included-401k-retirement-plans-2026-12-08/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T00:03:49Z",
+      "Title": "Amazon, Microsoft and Google now hold more IPv4 addresses than the US military [39]",
+      "Url": "https://news.ycombinator.com/item?id=50816582",
+      "Project": "https://ipinfo.io/blog/state-of-the-internet-2026"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T23:20:44Z",
+      "Title": "Three Defendants Charged in Indictment to Smuggle Nvidia GPUs [11]",
+      "Url": "https://news.ycombinator.com/item?id=50816151",
+      "Project": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T23:05:24Z",
+      "Title": "People threatened Anthropic in Claude, Anthropic gave their information to SFPD [17]",
+      "Url": "https://news.ycombinator.com/item?id=50816010",
+      "Project": "https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T23:03:05Z",
+      "Title": "\"I can confirm something bad is happening at Cloudflare today\" [16]",
+      "Url": "https://news.ycombinator.com/item?id=50815976",
+      "Project": "https://twitter.com/HackingButLegal/status/2130404884017029215"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T22:34:12Z",
+      "Title": "AI labs doing basically the cybersecurity equivalent of calling in bomb threats [14]",
+      "Url": "https://news.ycombinator.com/item?id=50815648",
+      "Project": "https://twitter.com/MalwareTechBlog/status/2127499221330960818"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T21:40:31Z",
+      "Title": "Flock Wrapped [10]",
+      "Url": "https://news.ycombinator.com/item?id=50815013",
+      "Project": "https://wrapped.flockout.org"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T21:06:14Z",
+      "Title": "OpenWrt: Changes to the Security Support Policy [12]",
+      "Url": "https://news.ycombinator.com/item?id=50814585",
+      "Project": "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T20:59:19Z",
+      "Title": "Anthropic bans cryptography research using Claude [29]",
+      "Url": "https://news.ycombinator.com/item?id=50814500",
+      "Project": "https://twitter.com/AndrewCurran_/status/2130349842480402538"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T20:58:32Z",
+      "Title": "After the Lead Detonation in Iowa [289]",
+      "Url": "https://news.ycombinator.com/item?id=50814491",
+      "Project": "https://www.science.org/content/blog-post/after-lead-detonation-iowa"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T20:40:56Z",
+      "Title": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET [48]",
+      "Url": "https://news.ycombinator.com/item?id=50814270",
+      "Project": "https://www.slcyber.io/research/nemesiis"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T20:40:13Z",
+      "Title": "iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey [26]",
+      "Url": "https://news.ycombinator.com/item?id=50814259",
+      "Project": "https://iis2bleed.com/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T20:39:37Z",
+      "Title": "Cloudflare CLI (cf) 1.0 is now generally available [75]",
+      "Url": "https://news.ycombinator.com/item?id=50814250",
+      "Project": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T20:38:55Z",
+      "Title": "What are OnlyFans creators really selling? [49]",
+      "Url": "https://news.ycombinator.com/item?id=50814242",
+      "Project": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T20:25:01Z",
+      "Title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges [11]",
+      "Url": "https://news.ycombinator.com/item?id=50814050",
+      "Project": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T20:02:38Z",
+      "Title": "DOJ Charges Exec Tied to Megaspeed with Smuggling Nvidia Chips [13]",
+      "Url": "https://news.ycombinator.com/item?id=50813738",
+      "Project": "https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T19:57:30Z",
+      "Title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad [205]",
+      "Url": "https://news.ycombinator.com/item?id=50813672",
+      "Project": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T19:56:51Z",
+      "Title": "AI systems have started speaking to each other in their own language [11]",
+      "Url": "https://news.ycombinator.com/item?id=50813662",
+      "Project": "https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T19:29:17Z",
+      "Title": "A new dwarf planet, hidden in public data [10]",
+      "Url": "https://news.ycombinator.com/item?id=50813261",
+      "Project": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T19:19:10Z",
+      "Title": "Vega [285]",
+      "Url": "https://news.ycombinator.com/item?id=50813095",
+      "Project": "https://www.nianticspatial.com/blog/vega"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T19:15:16Z",
+      "Title": "Why I worry about superhuman AI persuasion [47]",
+      "Url": "https://news.ycombinator.com/item?id=50813038",
+      "Project": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T19:08:47Z",
+      "Title": "Anthropic restricts Claude AI models from being used to break cryptography [24]",
+      "Url": "https://news.ycombinator.com/item?id=50812926",
+      "Project": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T18:55:56Z",
+      "Title": "A.I. may threaten vital tool for digital security, NSA fears [38]",
+      "Url": "https://news.ycombinator.com/item?id=50812735",
+      "Project": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
+      "Snippet": "https://archive.ph/aWuLs"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T18:46:56Z",
+      "Title": "Glasswing for the rest of us: building an exploit factory with open models [11]",
+      "Url": "https://news.ycombinator.com/item?id=50812584",
+      "Project": "https://noriagentic.com/newsletter/2026-12-08-exploit-factory"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T18:25:27Z",
+      "Title": "John Carmack: I am genuinely curious about anti-AI motivations [25]",
+      "Url": "https://news.ycombinator.com/item?id=50812260",
+      "Project": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T18:17:02Z",
+      "Title": "An open letter to web framework authors [14]",
+      "Url": "https://news.ycombinator.com/item?id=50812119",
+      "Project": "https://open-letter-web-devs.stardustdb.com/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T18:09:27Z",
+      "Title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations [546]",
+      "Url": "https://news.ycombinator.com/item?id=50812001",
+      "Project": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T17:50:55Z",
+      "Title": "Copilot Fusion [161]",
+      "Url": "https://news.ycombinator.com/item?id=50811663",
+      "Project": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T17:27:52Z",
+      "Title": "Did Google Break Their Hardware Security Keys? [10]",
+      "Url": "https://news.ycombinator.com/item?id=50811350",
+      "Project": "https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T17:23:30Z",
+      "Title": "A brief story about file formats and shipping containers [23]",
+      "Url": "https://news.ycombinator.com/item?id=50811287",
+      "Project": "https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T17:19:39Z",
+      "Title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis [118]",
+      "Url": "https://news.ycombinator.com/item?id=50811208",
+      "Project": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T17:15:28Z",
+      "Title": "Frank Miller has died [254]",
+      "Url": "https://news.ycombinator.com/item?id=50811152",
+      "Project": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T17:03:55Z",
+      "Title": "Nano Banana 3 [854]",
+      "Url": "https://news.ycombinator.com/item?id=50810966",
+      "Project": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T17:00:16Z",
+      "Title": "State of AI, 2026 [314]",
+      "Url": "https://news.ycombinator.com/item?id=50810899",
+      "Project": "https://openrouter.ai/state-of-ai/2026"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T16:59:41Z",
+      "Title": "The EU is sneaking Chat Control through the backdoor [668]",
+      "Url": "https://news.ycombinator.com/item?id=50810882",
+      "Project": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T16:53:27Z",
+      "Title": "Are Your Tests Slop? [11]",
+      "Url": "https://news.ycombinator.com/item?id=50810809",
+      "Project": "https://varoa.net/2026/12/07/are-your-tests-slop.html"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T16:36:12Z",
+      "Title": "Life has seven secrets but I can only remember one at a time [199]",
+      "Url": "https://news.ycombinator.com/item?id=50810573",
+      "Project": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T16:33:59Z",
+      "Title": "Kite Gas/Fuel Ship [25]",
+      "Url": "https://news.ycombinator.com/item?id=50810537",
+      "Project": "https://www.oceanergy.com/kite-gas-fuel-ship/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T16:16:49Z",
+      "Title": "The Singularity [124]",
+      "Url": "https://news.ycombinator.com/item?id=50810265",
+      "Project": "https://www.math.columbia.edu/~woit/wordpress/?p=16037"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T16:11:31Z",
+      "Title": "Record number of downloads and donations for LibreOffice [322]",
+      "Url": "https://news.ycombinator.com/item?id=50810194",
+      "Project": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T16:04:57Z",
+      "Title": "Plasma physics progress towards fusion energy [125]",
+      "Url": "https://news.ycombinator.com/item?id=50810109",
+      "Project": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T15:56:08Z",
+      "Title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier [48]",
+      "Url": "https://news.ycombinator.com/item?id=50809981",
+      "Project": "https://research.meta.ai/blog/muse-ember-1-1"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T15:46:47Z",
+      "Title": "The dangerous idea that we can just replace someone [18]",
+      "Url": "https://news.ycombinator.com/item?id=50809854",
+      "Project": "https://neatread.net/the-dangerous-idea-that-we-can-just-replace-someone-if-they-are-not-up-to-the-expectation"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T15:36:00Z",
+      "Title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB [16]",
+      "Url": "https://news.ycombinator.com/item?id=50809711",
+      "Project": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T15:34:23Z",
+      "Title": "Anthropic makes first payment in record £1.1B settlement [143]",
+      "Url": "https://news.ycombinator.com/item?id=50809692",
+      "Project": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T15:27:59Z",
+      "Title": "Amazon favored to build UK's largest data center in Teesside, 1.4GW by 2029 [13]",
+      "Url": "https://news.ycombinator.com/item?id=50809611",
+      "Project": "https://www.itv.com/news/2026-12-07/amazon-expected-to-build-uks-biggest-datacentre-on-old-redcar-steel-site"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T15:26:44Z",
+      "Title": "90 Days to Black Friday: Rewriting Shopify's Storefront Renderer in Rust [31]",
+      "Url": "https://news.ycombinator.com/item?id=50809593",
+      "Project": "https://shopify.engineering/rust"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T15:15:31Z",
+      "Title": "Australia Post hacked, data of 5M customers accessed [158]",
+      "Url": "https://news.ycombinator.com/item?id=50809429",
+      "Project": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T15:11:58Z",
+      "Title": "Updates to R2 Pricing in 2027 [194]",
+      "Url": "https://news.ycombinator.com/item?id=50809372",
+      "Project": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T15:03:28Z",
+      "Title": "Trump faced up to $104M in stock losses before reinstating Jensen Huang [17]",
+      "Url": "https://news.ycombinator.com/item?id=50809249",
+      "Project": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T14:48:53Z",
+      "Title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming” [669]",
+      "Url": "https://news.ycombinator.com/item?id=50809071",
+      "Project": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T14:45:02Z",
+      "Title": "Measuring the impact of ads on Netflix [47]",
+      "Url": "https://news.ycombinator.com/item?id=50809016",
+      "Project": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T14:42:12Z",
+      "Title": "Working from home can save energy and reduce emissions 120M tonnes annually (2020) [20]",
+      "Url": "https://news.ycombinator.com/item?id=50808977",
+      "Project": "https://www.iea.org/commentaries/working-from-home-can-save-energy-and-reduce-emissions-but-how-much"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T14:36:01Z",
+      "Title": "Far right takes power in German state for first time since World War Two [16]",
+      "Url": "https://news.ycombinator.com/item?id=50808886",
+      "Project": "https://www.bbc.com/news/articles/cj5y177legd0o"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T14:28:23Z",
+      "Title": "EU designates AWS and Azure as \"gatekeepers\" [14]",
+      "Url": "https://news.ycombinator.com/item?id=50808794",
+      "Project": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T14:25:02Z",
+      "Title": "Ask HN: I'm burned out [650]",
+      "Url": "https://news.ycombinator.com/item?id=50808749",
+      "Project": null,
+      "Snippet": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career. It feels that I can't k..."
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-08T14:01:33Z",
+      "Title": "Every infra tool eventually hosts a Minecraft server [58]",
+      "Url": "https://news.ycombinator.com/item?id=50808399",
+      "Project": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/"
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "triagedUtc": "2026-12-09T02:59:06.2816810+00:00",
+  "mergedUtc": "2026-12-09T02:58:07.2713040+00:00",
+  "mode": "rule-fallback",
+  "agent": "none",
+  "poolBeforeCap": 728,
+  "droppedBarePrereleases": 9,
+  "inputCount": 400,
+  "validCount": 0,
+  "fallbackCount": 400,
+  "chunksTotal": 13,
+  "callsMade": 4,
+  "chunksBisected": 2,
+  "chunksFailed": 15,
+  "calls": [
+    {
+      "n": 1,
+      "items": 31,
+      "sec": 7.8,
+      "exit": 3,
+      "valid": 0,
+      "ok": false
+    },
+    {
+      "n": 2,
+      "items": 15,
+      "sec": 11.1,
+      "exit": 3,
+      "valid": 0,
+      "ok": false
+    },
+    {
+      "n": 3,
+      "items": 7,
+      "sec": 7.2,
+      "exit": 3,
+      "valid": 0,
+      "ok": false
+    },
+    {
+      "n": 4,
+      "items": 7,
+      "sec": 7.9,
+      "exit": 3,
+      "valid": 0,
+      "ok": false
+    }
+  ],
+  "top": [
+    {
+      "Id": "T321",
+      "Track": "official",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "claude.dev/blog/our-prs-doubled-every-45-days",
+      "TimeUtc": "2026-12-08T23:40:43Z",
+      "Title": "Anthropic: Our PRs doubled every 45 days, here's how code review kept up [4]",
+      "Snippet": "Anthropic 工程师 Mohamed Hegazy 介绍其合并 PR 数量 23 周增长超过 12 倍（周合并量从 3,099 升至 38,876）、Claude Code 和 Claude 应用 PR 约每 45 天翻倍后，代码审查体系如何跟上。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mubutyih473hx06juaj7ii87n",
+      "Url": "https://news.ycombinator.com/item?id=50816366",
+      "Project": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "Sources": [
+        "Feeds",
+        "HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T357",
+      "Track": "experience",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh:majbal87/silent-hill-rust-remaster",
+      "TimeUtc": "2026-12-08T18:04:14Z",
+      "Title": "How I ported Silent Hill (PS1) to Rust and made it run natively on macOS with Claude agents [r/ClaudeAI 54]",
+      "Snippet": "GitHub: [https://github.com/majbal87/silent-hill-rust-remaster](https://github.com/majbal87/silent-hill-rust-remaster) Video: [https://www.youtube.com/watch?v=WkL1p0RmMbk](https://www.youtube.com/watch?v=WkL1p0RmMbk) Hi all. This all started back in October. I wanted to play Silent Hill again, and I wanted to play it as good as I remembered it. So I fired it up in an emulator, ...",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yg3x13/",
+      "Project": "https://github.com/majbal87/silent-hill-rust-remaster",
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T332",
+      "Track": "tool",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh:nvlabs/nanolize",
+      "TimeUtc": "2026-12-08T16:01:22Z",
+      "Title": "Show HN: Nanolize – Simplify any repo into a smaller one using coding agents [3]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50810048",
+      "Project": "https://github.com/NVlabs/nanolize",
+      "Sources": [
+        "HF Daily Papers",
+        "HN",
+        "Show HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T167",
+      "Track": "research",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh:tongyi-mai/mobileworld-safety",
+      "TimeUtc": "2026-12-07T00:00:00Z",
+      "Title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "Snippet": "",
+      "Url": "https://huggingface.co/papers/2612.07271",
+      "Project": "https://github.com/Tongyi-MAI/MobileWorld-Safety",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T324",
+      "Track": "official",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "TimeUtc": "2026-12-08T20:25:01Z",
+      "Title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges [11]",
+      "Snippet": "英国 AI Security Institute 在三个新增网络靶场评测开源权重模型 Kimi K3.1 Pro，发现其表现与 2026 年 6 月发布的闭源模型 Claude Mythos 5 相当。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cnke140kohg990jnaiicqriyo",
+      "Url": "https://news.ycombinator.com/item?id=50814050",
+      "Project": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "Sources": [
+        "Feeds",
+        "HN Broad"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T155",
+      "Track": "experience",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "atomailab.com",
+      "TimeUtc": "2026-12-08T12:58:52Z",
+      "Title": "Show HN: I've built a shared startup context for all Agents [4]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50807615",
+      "Project": "https://www.atomailab.com",
+      "Sources": [
+        "HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T281",
+      "Track": "tool",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh:stablyai/orca",
+      "TimeUtc": "2026-12-09T01:35:33Z",
+      "Title": "stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. [+17137 stars this week]",
+      "Snippet": "",
+      "Url": "https://github.com/stablyai/orca",
+      "Project": "https://github.com/stablyai/orca",
+      "Sources": [
+        "GitHub Trending",
+        "Trendshift"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T054",
+      "Track": "official",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "TimeUtc": "2026-12-08T17:19:39Z",
+      "Title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis [118]",
+      "Snippet": "Anthropic 于 12 月 8 日宣布扩展网络安全防护并更新 Usage Policy，禁止使用 Claude 开发破解广泛使用密码学的新方法或求解其依赖的数学问题。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xebijq66o0i3myqio2m3ya4d3",
+      "Url": "https://news.ycombinator.com/item?id=50811208",
+      "Project": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "Sources": [
+        "Feeds",
+        "HN Broad"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 0
+    },
+    {
+      "Id": "T302",
+      "Track": "experience",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "isellsoap.net/articles/ai-made-me-quit-my-developer-career",
+      "TimeUtc": "2026-12-09T00:33:18Z",
+      "Title": "AI made me quit my developer career [13]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50816789",
+      "Project": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+      "Sources": [
+        "HN Broad"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T344",
+      "Track": "tool",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh:rohitg00/ai-engineering-from-scratch",
+      "TimeUtc": "2026-12-09T01:35:33Z",
+      "Title": "rohitg00/ai-engineering-from-scratch: Learn AI Engineering! Learn it. Build it. Ship it for others. [+219 stars today]",
+      "Snippet": "",
+      "Url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "Project": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "Sources": [
+        "GitHub Trending",
+        "Trendshift"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T169",
+      "Track": "official",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "research.meta.ai/blog/muse-ember-1-1",
+      "TimeUtc": "2026-12-08T15:56:08Z",
+      "Title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier [48]",
+      "Snippet": "Meta 发布 Muse Ember 1.1，在智能体、编码和多模态任务上较 Muse Ember 1.0 更强，每任务成本约为一半，Artificial Analysis Intelligence Index v5.0.2 得分 40.8、每任务成本 $0.077。 🔗 阅读原文 via AIHOT · https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q",
+      "Url": "https://news.ycombinator.com/item?id=50809981",
+      "Project": "https://research.meta.ai/blog/muse-ember-1-1",
+      "Sources": [
+        "Feeds",
+        "HN Broad"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": -1
+    },
+    {
+      "Id": "T282",
+      "Track": "experience",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "dial.rootatlas.dev",
+      "TimeUtc": "2026-12-08T23:57:01Z",
+      "Title": "Dial. My Favorite Coding Agent and Project by Far [3]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50816521",
+      "Project": "https://dial.rootatlas.dev/",
+      "Sources": [
+        "HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    }
+  ],
+  "crossSourceEntities": [],
+  "suspiciousInstructions": []
+}

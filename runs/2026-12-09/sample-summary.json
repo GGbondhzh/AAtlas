@@ -1,0 +1,30 @@
+{
+  "since": "2026-12-04T01:35:33.9942290+00:00",
+  "until": "2026-12-09T01:35:33.9942290+00:00",
+  "fetchedUtc": "2026-12-09T02:58:05.4724980+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "succeeded": [
+    "Show HN",
+    "V2EX",
+    "HN Broad",
+    "Lobsters",
+    "Feeds",
+    "GitHub Trending",
+    "skills.sh Trending",
+    "Trendshift"
+  ],
+  "partial": [
+    "HF Daily Papers",
+    "HN",
+    "Reddit",
+    "YouTube"
+  ],
+  "failed": [],
+  "partialNotes": [
+    "Reddit r/ClaudeCode page 9: 响应状态代码未指示成功: 422 (Unprocessable Entity)。"
+  ],
+  "targeted": false,
+  "complete": false
+}

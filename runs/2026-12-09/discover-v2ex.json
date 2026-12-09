@@ -1,0 +1,328 @@
+{
+  "source": "V2EX",
+  "since": "2026-12-04T01:35:33.9942290+00:00",
+  "until": "2026-12-09T01:35:33.9942290+00:00",
+  "fetchedUtc": "2026-12-09T01:51:25.7030110+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T01:35:24Z",
+      "Title": "时隔多年把 uPic 彻底原生重写了：uPic 2.0 上架 Mac / iOS / iPadOS（Mac 1.x 老用户自动免费继承永久 Pro）",
+      "Url": "https://www.v2ex.com/t/1263241",
+      "Project": null,
+      "Snippet": "大家好，我是 uPic 的作者。 之前很多朋友用过开源/初代版 uPic。这几个月我把整个项目从头到尾用原生 Swift / SwiftUI / SwiftData 重新架构了一遍，今天 **uPic 2.0** 终于正式上架 **macOS、iOS 和 iPadOS** 了。 官网：https://upic.svend.cc/ Mac App Store：https://apps.apple.com/app/id1549159979 iOS / iPadOS App Store：https://apps.apple.com/app/id1510718678 ### 这次 2.0 重点做了什么..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T01:33:45Z",
+      "Title": "[自研中转站] 北美团队，死磕稳定性，只为用着不烧心",
+      "Url": "https://www.v2ex.com/t/1263240",
+      "Project": null,
+      "Snippet": "# [自研中转站] 北美团队，死磕稳定性，只为用着不烧心 大家好，我们是一个北美的 AI 产品创业团队。最近把团队内部一直在用的 API 中转服务开放了出来，想和有需要的朋友分享一下。 ## 为什么做这个中转站 团队内部原本就有一批北美的优质账号。为了方便管理和使用，我们自研了网关和管理系统，并在底层安全架构上做了大量工作。 看到市面上的中转服务质量参差不齐，我们决定把自己在用的服务对外开放，希望给大家提供一个省心的选择。 **我自己的两款 AI 产品，以及我们服务的海外企业客户，也都依赖这个平台。** 所以，稳定性直接关系到我们自己的业务，也是我们最在意的事。 ## 提供哪些服务 我们只专注..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T01:32:16Z",
+      "Title": "上线了一款休闲解压的微信小游戏《爆踩蟑螂》,来试试吧!",
+      "Url": "https://www.v2ex.com/t/1263239",
+      "Project": null,
+      "Snippet": "日常经常看侄女她们非常热衷于玩各种个样的小游戏,所以才有了这个爆踩蟑螂的点子,于是乎。 趁着空余时间,历时一个多月,我也上架啦自己的小游戏,分享之后,有人说看不出来像个人独游,而是像公司的产品,这对我来说无疑是非常大的鼓励。 ![](https://img.xuyi.dev/2026/12/b7fcb0aedb322d95f980e9fd70bf96c7.jpeg)"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T01:31:41Z",
+      "Title": "小程序贴图加热计划",
+      "Url": "https://www.v2ex.com/t/1263237",
+      "Project": null,
+      "Snippet": "各位小程序冷启动的朋友，我建了个群，最近小程序的贴图加热计划是不错的推广渠道，大家可以互助下 https://imgur.com/a/TEfwBUw"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T01:30:57Z",
+      "Title": "肉身美国或者其他国家 google 有人脸这个选项吗？",
+      "Url": "https://www.v2ex.com/t/1263236",
+      "Project": null,
+      "Snippet": "好奇是只有国内的账号有人脸还是其他国家都有"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T01:30:11Z",
+      "Title": "强塞无螺丝固定的 2280 固态，3 年后接口松动数据丢失",
+      "Url": "https://www.v2ex.com/t/1263235",
+      "Project": null,
+      "Snippet": "发出来让大家看个笑话，折腾了我一个周末修了一个固态硬盘 ### 起因 联想小新笔记本只支持一条 **M.2 2280** 和一条 **M.2 2242**。由于手上闲置了多条 2280，不想额外购买 2242，恰好机身内部空间足够塞下，于是自行裁切了一块铁皮，压在另一条 2280 上方作为“固定方案”。 因为硬盘涨价没有购入大容量固态，正常上螺丝固定的 2280 作为 C 盘，这条靠铁皮压住的 2280 则用来存放**备份数据 + 微信文件夹**。 ### 故障预兆 这套方案连续使用了 3 年一直相安无事。近期可能因为携带颠簸过多，铁皮压不住了，导致没有螺丝固定的 2280 接口出现松动。事后..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T01:29:12Z",
+      "Title": "What would you put in the group chat if you wanted everyone to write a Christmas note?",
+      "Url": "https://www.v2ex.com/t/1263233",
+      "Project": null,
+      "Snippet": "I’m helping promote a small Christmas site, and I keep getting stuck on what I’d actually write in the group chat. Say you’ve got a few friends in different cities and you want to do something for the person who usually gets everyone together. Instead of chipping in for a gift, everyone writes a cou..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T01:28:37Z",
+      "Title": "用 Gemini Neon 写了个生图站，生成的 UI 质感是真的强",
+      "Url": "https://www.v2ex.com/t/1263232",
+      "Project": null,
+      "Snippet": "最近用 Gemini Neon 写了个生图站，其实也没给什么复杂的提示词，就是先让它出了几个 UI 方案给我挑，选定一版之后直接让它照着写，最后出来就是现在这个样子。 整体排版和暗色质感确实挺在线的，放出来给大家看看效果： https://image.uxmio.com 不得不说现在模型的前端审美是真的强。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T01:19:58Z",
+      "Title": "这两天网安突然来查我们公司，几个项目组连夜通宵修复，太折磨了",
+      "Url": "https://www.v2ex.com/t/1263231",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T01:19:13Z",
+      "Title": "所以现在计算机应届生该怎么选择？",
+      "Url": "https://www.v2ex.com/t/1263230",
+      "Project": null,
+      "Snippet": "最近在挣扎与茫然，想看看大家的想法。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T01:19:10Z",
+      "Title": "看到 V 有 X 都说极搜没了，为什么我的还在",
+      "Url": "https://www.v2ex.com/t/1263229",
+      "Project": null,
+      "Snippet": "除了极搜，还整理几个目前可以使用的 tg 工具，分享给有需要的人 [极搜](https://t.me/jiso?start=a_7015597948)｜资源覆盖面广，适合关键词批量筛选频道 [SOSO 群组机器人](https://t.me/soso?start=a_7015597948)｜冷门频道挖掘 [蚂蚁搜索](https://t.me/antSeekBot?start=ref_NzAxNTU5Nzk0OA)｜小众资源查漏 [海搜](https://t.me/haisou?start=a_7015597948)｜资源量大，批量筛选频道好用"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T01:15:15Z",
+      "Title": "[招聘｜base 上海] Agent 全栈工程师 & AI 产品经理",
+      "Url": "https://www.v2ex.com/t/1263226",
+      "Project": null,
+      "Snippet": "联系方式：152 幺 0️⃣624 捌 00（微信同） # Agent 全栈工程师 负责所属业务方向的技术研发、架构设计，结合电商业务探索 AI 技术的落地与创新 工作内容 ● 结合客服、设计、商品、营销、供应链等业务场景（根据入职的部门情况涵盖），挖掘 AI 应用机会，推动 AI 提效及业务创新。用真实业务样本快速搭建可运行的 PoC，与用户共同验证价值。根据试用反馈迭代方案，完成前后端联调、测试、部署和上线后的问题排查。 ● AI 相关技术及应用的搭建，包括但不限于 LLM Agent、RAG、AI Coding、AI Workflow、Multi-Agent、模型应用等方向。建设 Age..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T01:13:37Z",
+      "Title": "「Sundas」： AI 视觉创作平台及模型渠道全新升级，最低 ¥0.033/秒，Seedance / Veo / Wan 全系接入，成功率 95%+！",
+      "Url": "https://www.v2ex.com/t/1263225",
+      "Project": null,
+      "Snippet": "## 📊 AI 视频模型价格表（多渠道接入，线路自动兜底） ### ⚡ 按秒计费 · 按成片秒数结算，用多少花多少 | 模型 | 480P | 720P | 1080P | 4K | |---|---|---|---|---| | **Seedance 2.5** | ¥0.26/秒 | ¥0.46/秒 | ¥0.95/秒 | ¥2.00/秒 | | **Seedance 2.0** | ¥0.143/秒 | ¥0.26/秒 | ¥0.85/秒 | ¥1.70/秒 | | **Seedance 2.5 Flash** | ¥0.145/秒 | ¥0.26/秒 | – | – | | **Wa..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T01:10:05Z",
+      "Title": "还是遇到罗技 G304 的微动坏掉的问题了，修还是换？",
+      "Url": "https://www.v2ex.com/t/1263224",
+      "Project": null,
+      "Snippet": "买之前听说过，但是觉得大厂应该还好吧？之前用过他家那种迷你小鼠标，好些年都没有坏，想着换个大点的。 然后买了 304，也没有太高强度使用，不打游戏，放单位工作用了一年，然后就放家里周末和晚上偶尔用一会。 昨晚就发现左键偶尔不灵，然后过一会就是偶尔才灵一会了。 然后想换线，发现这款鼠标似乎成了“公模”了，市面好些品牌都有差不多的，充电款的不少，价格也不贵。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T01:02:18Z",
+      "Title": "要去香港工作了",
+      "Url": "https://www.v2ex.com/t/1263223",
+      "Project": null,
+      "Snippet": "最近有一个去香港工作的机会，通过专才过去 目前谈的是每周去香港一两天，其他时间远程办公 专才签证申请中 咨询一下站里的各位大佬，除了工作本身 专才签证有什么额外利益可以攫取吗"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T00:57:20Z",
+      "Title": "在 apple 官网美区礼品卡已经无法购买，付款时用招商 visa 卡提示验证失败，是我自己这样吗，大家还能买吗",
+      "Url": "https://www.v2ex.com/t/1263221",
+      "Project": null,
+      "Snippet": "昨天晚上 12 月 9 号想买点美区礼品卡，兑换 appstore 充下会员呢，结果发现 apple 美区礼品卡买不了了，付款不通过，试了好几次，国外支付也解锁了还是买不了。所以这是 apple 下场封禁了吗，不让中国买 ![截图](https://image-preview-10859.app.workbuddy.host/screenshot.png?sharecode=NUMQY5SQBO)"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T00:52:09Z",
+      "Title": "bing 必应最近咋了",
+      "Url": "https://www.v2ex.com/t/1263219",
+      "Project": null,
+      "Snippet": "搜索完全牛头不对马嘴，现在又提示服务不可用了"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T00:44:19Z",
+      "Title": "ChatGPT Plus/Pro 稳定充值（充值个人账户）",
+      "Url": "https://www.v2ex.com/t/1263218",
+      "Project": null,
+      "Snippet": "# 🎁 ChatGPT Plus/Pro 长期稳定代充（充值个人账户） - ChatGPT Plus 125 - ChatGPT 5x 660 - ChatGPT 10x 1150 欢迎 v 友咨询，已服务 100+ v 友 可以 +v(备注: v2 ) : Y2F0Y2hhZG1pbg=="
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T00:39:17Z",
+      "Title": "claude kyc 现在啥价格",
+      "Url": "https://www.v2ex.com/t/1263217",
+      "Project": null,
+      "Snippet": "我昨天刚用没多久 就拍了个手机照片 就给我弹 kyc 了 😂"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T00:22:11Z",
+      "Title": "昨晚开始 Antigravity 已经写不动 复杂的代码了。你们也是这样吗？",
+      "Url": "https://www.v2ex.com/t/1263216",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T00:21:42Z",
+      "Title": "做了一个 100% 离线运行的 Mac Word 文档脱敏工具：先脱敏再发给 AI，改完一键还原",
+      "Url": "https://www.v2ex.com/t/1263215",
+      "Project": null,
+      "Snippet": "用 DeepSeek、ChatGPT 或 Claude 改合同、标书和方案之前，我得先手动删掉人名、公司名、报价和联系方式。正文里还能靠搜索，表格和页眉页脚很容易漏。AI 改完拿回来，还得把原来的信息一条条填回去。因为这几步太费时间，我做了个 Mac 小工具「文隐 Wenyin」。 - **100% 本地运行**。用原生 SwiftUI 和 MLX-Swift 跑 `Qwen3.5-2B-4bit`。DMG 约 28 MB，已通过 Apple 公证。首次打开会下载离线模型，下载完关掉 Wi-Fi 也能用，文档始终留在本机。 - **保留 Word 排版**。本地模型负责识别敏感实体，可以手动增..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T00:14:03Z",
+      "Title": "独立开发：把 LLM API 的中转报价、异常价格和变价记录摊开",
+      "Url": "https://www.v2ex.com/t/1263213",
+      "Project": null,
+      "Snippet": "做这个站的原因很简单：查一个模型的价格，要在官方页、中转群、各种表格之间来回跳；好不容易找到低价，又不知道报价是否正常、会不会第二天就变。 所以做了 llmapiprice.com，尽量把可比的口径和判断依据写清楚： - **统一口径**：3:1 blended，USD / 1M tokens；支持 11 种货币显示。 - **异常报价不参与排名**：output > 200x input，或 input $1 的报价会被 hold back。 - **风险分组 / 号池**：会被标记，且不推荐。不是把所有中转一视同仁。 - **可验证**：`/methodology` 写清楚数据来源、折算和..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-09T00:13:58Z",
+      "Title": "查看 iOS App 历史版本信息的网站",
+      "Url": "https://www.v2ex.com/t/1263212",
+      "Project": null,
+      "Snippet": "早前有 Lancely.tech 之前有 ipafilezone.st 找了一圈基本上都挂了 包括：发布日期，发布版本，external ID 就行 求问 v 站老哥们现在还有什么查看 iOS App 历史版本信息的网站吗"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T22:30:14Z",
+      "Title": "[求职 / 深圳 / Remote] 13 年全栈 / AI Agent 开发，顺带把海外 Google SEO 做成了自动化流水线",
+      "Url": "https://www.v2ex.com/t/1263211",
+      "Project": null,
+      "Snippet": "大家好，最近在看新的工作机会，希望找 **深圳线下或 Remote** 的全栈 / AI 全栈 / AI Agent 应用开发方向。 13 年全栈开发，统招计算机本科，前后端一直在一线自己写。主要技术栈是 TypeScript、Node.js、React、Vue（Next.js、TanStack、Python、Cloudflare Workers、MySQL、Redis 也都在用）。近两年半主要投入在 AI Agent、多模态应用和海外独立站增长这两个方向，这里挑几件实际做过的东西介绍一下，完整履历有合适机会可以单独发。 ### 海外独立站与 Google SEO 自动化 自己做过 10+ 款..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T21:03:49Z",
+      "Title": "很长一段时间，我都没有自信去说英语，于是给自己做了个练开口的产品：Joe Speaking，求拍砖",
+      "Url": "https://www.v2ex.com/t/1263210",
+      "Project": null,
+      "Snippet": "很长一段时间，我都没有自信去说英语。我从小都是「哑巴英语」，哪怕要说，也总是担心自己说错了。到加拿大生活以后才慢慢发现，基础差一点并不妨碍跟人沟通，开口说就好了。 有了 AI 以后，我反而更看重口语：写邮件、做翻译可以交给 AI，面对面聊天的时候，还是得自己张嘴。所以我给自己做了 [Joe Speaking](https://joespeaking.com/zh-CN?utm_source=v2ex&utm_medium=social&utm_campaign=article-20261208)，后来备考的整个流程都放进去了：平时按题库一个话题一个话题地练，随时来一整套 Part 1 到 Pa..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T18:23:26Z",
+      "Title": "用 TanStack Start + Cloudflare Workers 做了个 HappyWan 在线视频生成站，欢迎 V 友体验提意见",
+      "Url": "https://www.v2ex.com/t/1263209",
+      "Project": null,
+      "Snippet": "最近在折腾阿里的 HappyWan 模型（支持最长 45 秒单次连续生成、480P–1080P、带原生同步音频和多参考图一致性），自己测试的时候觉得来回切接口和整理历史记录比较麻烦，索性顺手撸了一个在线工作台，刚部署上线，发到分享创造请各位 V 友帮忙看看。 地址：https://happywanapp.org ### 为什么做这个 - 想直接体验 HappyWan / HappyWan Prime 的文生视频和图生视频，顺便把平时常用的几个视频和生图模型（Seedance、Veo 3.1、Nano Banana 等）也接在同一个工作台里，省得每个平台分别管账号和历史记录。 - 重点调了一下首..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T18:16:27Z",
+      "Title": "帮代过 cvp 有人需要咩",
+      "Url": "https://www.v2ex.com/t/1263208",
+      "Project": null,
+      "Snippet": "有过 cvp 的需求可以找我"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T18:05:32Z",
+      "Title": "[中转] ds0.02 GPT0.1pro 组，评论留 ID 送$5 试用",
+      "Url": "https://www.v2ex.com/t/1263207",
+      "Project": null,
+      "Snippet": "主推 GPT 站点：https://www.bomu.io/ gpt 不降智低至 0.09x 注册后留下 id，看到后会赠送试用金"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T17:59:43Z",
+      "Title": "分享 PTE 考试 88 折优惠码",
+      "Url": "https://www.v2ex.com/t/1263206",
+      "Project": null,
+      "Snippet": "我们这里提供培生官方的 PTE 考试报名 88 折优惠码，提供全程免费的辅导和指导。 可以添加我的微信： ricardo_cy 我们的优惠码适用于以下考试范围： 1. 报考类型：PTE Academic、PTE Academic UKVI、PTE Core 2. 中国大陆、台湾、香港、澳门 具体可以参考： [操作文档教程](https://pte.youshowedu.com/zh/blogs/pte-youhui-ma-baoming-shiyong-gonglue-2026)"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T17:39:07Z",
+      "Title": "做了一个免费的共享圣诞树：发一个链接，朋友挂饰品、写愿望，圣诞当天才拆开",
+      "Url": "https://www.v2ex.com/t/1263205",
+      "Project": null,
+      "Snippet": "做了一个节日小站 [Hang My Ornament](https://hangmyornament.com/)。 自己建一棵圣诞树，大约 30 秒，不用注册，也不用邮箱。四种树（Classic Pine、Snowy Fir、Candy Pink、Midnight Gold）和四种树顶（星星、天使、蝴蝶结、雪花），建好会得到一个链接，之后还能换造型，链接不变。 朋友用手机或电脑浏览器打开链接就能挂饰品，不用下 App，WhatsApp、Instagram 这些内置浏览器也可以。可以玩 20 秒的接饰品小游戏，分数高一点能换到更好看的饰品；也可以跳过，直接选一个普通的。然后点在树枝上，写下自己的..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T17:38:17Z",
+      "Title": "被 Claude 封号逼疯的中国人 已经飞去非洲农村收账号了 [转发]",
+      "Url": "https://www.v2ex.com/t/1263204",
+      "Project": null,
+      "Snippet": "被 Claude 封号逼疯的中国人 已经飞去非洲农村收账号了 - cnBeta.COM 移动版 https://m.cnbeta.com.tw/view/1589858.htm 摘要： “凌晨三点，在非洲布隆迪的原始部落，一位从没上过学的五十多岁大妈，在 AI 智能体 Claude Code 上写了三行代码，还敲了几十个简体中文页面，并消耗了 500 万 Token。”与此同时，位于旧金山的 Claude 母公司 Anthropic 的工作人员，在后台看到了非洲大妈的这番操作，陷入了沉思：传说中的瓦坎达难道真的存在？ 然而他们怎么也想不到，这位“非洲极客大妈”账号背后的真正操盘手，估计率是一个..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T17:17:28Z",
+      "Title": "Nano Banana 3 发布了，终于可以摆脱 Codex 里的智障 GPT image 了",
+      "Url": "https://www.v2ex.com/t/1263203",
+      "Project": null,
+      "Snippet": "又可以期待 Google 出杀招，Google Pro 订阅已经变成最有性价比的 Token Plan,集合网盘，AI，音视频，VPS，云端 A100.。。 ![](https://i.v2ex.co/UbiGcvw7.png)"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T16:37:11Z",
+      "Title": "我做的打字氛围小工具有 100 次下载啦 ～ 做了三款限定皮肤，送给 V 友",
+      "Url": "https://www.v2ex.com/t/1263202",
+      "Project": null,
+      "Snippet": "前阵子我做了个 Mac 打字氛围工具 Happy Typing 现在下载量超过 100 啦！很开心呀，我马上就做了三款限定皮肤当纪念： 1. 百封信 - 代表祝福 2. 百盏灯 - 代表追梦 3. 百响铃 - 代表理想 一次免费领取三款，领完可以一直用。活动到 **12 月 15 日 23:59（北京时间）**。 电脑端操作： 1. 下载应用：[Happy Typing 官网](https://happytyping.welllived.cn/) 2. 领取皮肤：[打开活动页，领取三款皮肤](https://my.welllived.cn/#/product/happy-typing/bund..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T16:34:11Z",
+      "Title": "做了一个全英文的英语听力小站",
+      "Url": "https://www.v2ex.com/t/1263201",
+      "Project": null,
+      "Snippet": "我自己的英语情况大概是：读文章没什么问题，但一听正常语速就跟不上。字幕一开就变成\"读\"，一关又完全听不懂。 所以业余做了一个小网站：https://immerses.uk 它做的事很简单： 短篇故事和随笔，都是真人朗读，按难度分级 默认不显示原文，只听 听不懂时，可以只看当前这一句（Peek），不用整篇摊开 一键重播这一句，或者跳到上一句、下一句 点任意一个词，看它在这句话里的简单英文解释 它刻意不做的事： 没有中文翻译，没有背单词，没有打卡、积分和测验。整个界面都是英文，因为我想要的就是一个\"只有英语\"的环境。 想请大家帮忙： 如果你的英语大概在\"能读、听不太懂\"这个水平，可以挑一篇听几分钟..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T16:32:58Z",
+      "Title": "在日本 USDT，C2C 怎么避税",
+      "Url": "https://www.v2ex.com/t/1263200",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T16:18:32Z",
+      "Title": "GTX 1660 6G 榨干了跑 qwen4:35b-a3b 的效果",
+      "Url": "https://www.v2ex.com/t/1263199",
+      "Project": null,
+      "Snippet": "这个是 Q2 的，感觉已经榨干了极限了,本来能达到 25tok/s 的但是我哪个读入速度跟不上，就降低了下 tok/s 提升了下读入速度,配置如下,gif 一直传不上来就传 B 站了 https://i.imgur.com/QZu8leg.png https://www.bilibili.com/video/BV126CbzSEEm/"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T15:51:40Z",
+      "Title": "Rust 版本的 Pi 已经有 40+款扩展插件了，快来让 rpi 收录你的仓库，获得更多 star",
+      "Url": "https://www.v2ex.com/t/1263198",
+      "Project": null,
+      "Snippet": "Rust 版本的 Pi 已经有 40+款扩展插件了，快来让 rpi 收录你的仓库，获得更多 star 扩展列表： 如何收录: 欢迎大家来投稿！ - 官网 - 文档 - 仓库"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T13:14:45Z",
+      "Title": "造了 Gemini/chatgpt 网页版控制电脑的 mcp 桌面版轮子 怎么做社区冷启动 自信超过 github 的 9 成开源项目",
+      "Url": "https://www.v2ex.com/t/1263171",
+      "Project": null,
+      "Snippet": "解决之前很多人要用 Tailscale 或者 cf 的命令行的问题 点开始就能获取一个 可以让 agent 控制的 shell 和模拟键鼠 但是 x 发帖几乎没有流量怎么办 冷启动根本起不来 想要一些 star 和关注 但是不好做效果 github ssesweb/local-mcp 项目 支持中日英多语言 以及 mac 和 win，我很自信这个超过 github 的多数轮子 但真的不知道怎么推流 求大佬教我！！！"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T11:41:26Z",
+      "Title": "Agent 跑自动测验，我被锁飞出自己电脑",
+      "Url": "https://www.v2ex.com/t/1263155",
+      "Project": null,
+      "Snippet": "> 正常使用电脑，回来突然发现人脸、PIN、密码全部无法解锁，以为电脑中毒或出现致命 bug。折腾许久进入后发现是 Playwright 有一些致命的逻辑，把我直接锁出了自己的账户，如果安全策略设严了甚至能导致永久无法登进电脑。下面是我事后和 agent 的排查与复盘记录。 这是一起非常典型的“后台自动化测试触发操作系统底层安全策略”的连环事故。下面为你完整复盘当时的时间线、你的真实经历、排查过程中的转折、底层原理，以及最终做了哪些修复与兜底。 --- ### 一、事情的起因与你的真实经历（2026-12-08 凌晨时间线） 当时你电脑（主机 `[REDACTED]`，Windows 11 2..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T11:17:55Z",
+      "Title": "新鲜的 HappyWan 第一批社区评分出来了",
+      "Url": "https://www.v2ex.com/t/1263151",
+      "Project": null,
+      "Snippet": "目测视频生成领域已经干到第一了，https://highworth.ai/zh/models/happywan"
+    }
+  ]
+}

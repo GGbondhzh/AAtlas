@@ -1,0 +1,431 @@
+{
+  "source": "HN",
+  "since": "2026-12-04T01:35:33.9942290+00:00",
+  "until": "2026-12-09T01:35:33.9942290+00:00",
+  "fetchedUtc": "2026-12-09T02:03:32.7468040+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T23:57:01Z",
+      "Title": "Dial. My Favorite Coding Agent and Project by Far [3]",
+      "Url": "https://news.ycombinator.com/item?id=50816521",
+      "Project": "https://dial.rootatlas.dev/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T23:56:37Z",
+      "Title": "McClatchy threatens reporters with disciplinary action if they don't use AI [6]",
+      "Url": "https://news.ycombinator.com/item?id=50816516",
+      "Project": "https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T23:40:43Z",
+      "Title": "Anthropic: Our PRs doubled every 45 days, here's how code review kept up [4]",
+      "Url": "https://news.ycombinator.com/item?id=50816366",
+      "Project": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T23:33:09Z",
+      "Title": "Westinghouse BoD Approves AP1000 Indicative Offer for Saudi Arabia [3]",
+      "Url": "https://news.ycombinator.com/item?id=50816289",
+      "Project": "https://info.westinghousenuclear.com/news/westinghouse-board-of-directors-approves-ap1000-indicative-offer-for-saudi-arabia"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T22:48:02Z",
+      "Title": "Projections: Review code changes without reviewing code (GitHub) [5]",
+      "Url": "https://news.ycombinator.com/item?id=50815802",
+      "Project": "https://github.com/githubnext/projections"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T22:28:28Z",
+      "Title": "What to know about neuralese, the secret language only AI understands [4]",
+      "Url": "https://news.ycombinator.com/item?id=50815582",
+      "Project": "https://www.axios.com/2026/12/08/neuralese-ai-agents-language-msft"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T21:38:23Z",
+      "Title": "Ask HN: Have you given up on privacy to use AI? [5]",
+      "Url": "https://news.ycombinator.com/item?id=50814983",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T21:25:42Z",
+      "Title": "Amazon blocked my AI agent from shopping. Walmart let it check out [8]",
+      "Url": "https://news.ycombinator.com/item?id=50814817",
+      "Project": "https://staynalive.com/blog/2026/12/meta-is-moving-from-ads-to-a-cut-of-everything-you-buy-through-its-ai.html"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T21:06:13Z",
+      "Title": "Why Most Programming Languages Use the Worst Possible Assignment Syntax [4]",
+      "Url": "https://news.ycombinator.com/item?id=50814584",
+      "Project": "https://medium.com/code-like-a-girl/why-most-programming-languages-use-the-worst-possible-assignment-syntax-845e161fcc5d?sk=2172a7b20996da55411eb19424931706"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T20:48:21Z",
+      "Title": "Show HN: PiChamber, one Pi coding agent session on desktop, browser and phone [3]",
+      "Url": "https://news.ycombinator.com/item?id=50814377",
+      "Project": "https://github.com/RyderAsKing/PiChamber"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T20:40:56Z",
+      "Title": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET [48]",
+      "Url": "https://news.ycombinator.com/item?id=50814270",
+      "Project": "https://www.slcyber.io/research/nemesiis"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T20:24:33Z",
+      "Title": ".NET Framework flaw lets unauthenticated attackers run code through ASP.NET apps [4]",
+      "Url": "https://news.ycombinator.com/item?id=50814043",
+      "Project": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T19:39:22Z",
+      "Title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone [6]",
+      "Url": "https://news.ycombinator.com/item?id=50813415",
+      "Project": "https://github.com/1broseidon/hotline"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T19:29:57Z",
+      "Title": "Kvark-Sparkle-2.1-35B-A3B, Qwen4 accuracy with 32% fewer reasoning tokens [5]",
+      "Url": "https://news.ycombinator.com/item?id=50813270",
+      "Project": "https://huggingface.co/Egzakta/Kvark-Sparkle-2.1-35B-A3B"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T19:20:36Z",
+      "Title": "Ask HN: I'm concerned about the asymmetry [6]",
+      "Url": "https://news.ycombinator.com/item?id=50813120",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T18:55:56Z",
+      "Title": "A.I. may threaten vital tool for digital security, NSA fears [38]",
+      "Url": "https://news.ycombinator.com/item?id=50812735",
+      "Project": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T18:41:33Z",
+      "Title": ".NET Framework Remote Code Execution Vulnerability [CVE-2026-142748] [5]",
+      "Url": "https://news.ycombinator.com/item?id=50812496",
+      "Project": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T18:37:01Z",
+      "Title": "Show HN: Connect AI agents to iMessage from your iPhone, no Mac needed [3]",
+      "Url": "https://news.ycombinator.com/item?id=50812421",
+      "Project": "https://misento.app/agents"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T18:27:23Z",
+      "Title": "Ask HN: Losing hope of being employed again – is this our future now? [6]",
+      "Url": "https://news.ycombinator.com/item?id=50812281",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T18:12:38Z",
+      "Title": "Claude can't be used to advance methods to break cryptography [5]",
+      "Url": "https://news.ycombinator.com/item?id=50812055",
+      "Project": "https://twitter.com/Sam_McCandlish/status/2130348692603597277"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T18:09:51Z",
+      "Title": "Microsoft Warns AI Agents Are Speaking to Each Other in Their Own Language [4]",
+      "Url": "https://news.ycombinator.com/item?id=50812010",
+      "Project": "https://www.mediaite.com/media/news/microsoft-warns-ai-agents-are-speaking-to-each-other-in-their-own-language-that-humans-dont-understand/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T17:50:55Z",
+      "Title": "Copilot Fusion [159]",
+      "Url": "https://news.ycombinator.com/item?id=50811663",
+      "Project": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T17:19:15Z",
+      "Title": "Death of a Code Talker [3]",
+      "Url": "https://news.ycombinator.com/item?id=50811197",
+      "Project": "https://languagehat.com/death-of-a-code-talker/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T17:01:20Z",
+      "Title": "Always-on agent is turning you into a meat proxy [4]",
+      "Url": "https://news.ycombinator.com/item?id=50810917",
+      "Project": "https://www.anzenna.ai/blog/always-on-agents-meat-proxy/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T16:23:43Z",
+      "Title": "Formatting Code Blocks in HTML [3]",
+      "Url": "https://news.ycombinator.com/item?id=50810390",
+      "Project": "https://ratfactor.com/cards/html-code-blocks"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T16:03:59Z",
+      "Title": "Ringleader: Run, Track, and Share Your AI Coding Agents in One App [4]",
+      "Url": "https://news.ycombinator.com/item?id=50810093",
+      "Project": "https://ringleader.dev/blog/introducing-ringleader/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T16:01:22Z",
+      "Title": "Show HN: Nanolize – Simplify any repo into a smaller one using coding agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50810048",
+      "Project": "https://github.com/NVlabs/nanolize"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T15:49:59Z",
+      "Title": "Show HN: Hide and Seek – Find out why AI isn't recommending you [3]",
+      "Url": "https://news.ycombinator.com/item?id=50809899",
+      "Project": "https://hideandseek.bot/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T15:43:27Z",
+      "Title": "Viral AI Agents Are Obsessed with Explaining How Bad They Are at Making Money [7]",
+      "Url": "https://news.ycombinator.com/item?id=50809804",
+      "Project": "https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T13:57:14Z",
+      "Title": "Show HN: OpenMachine – Markdown memory for coding agents, synced across machines [4]",
+      "Url": "https://news.ycombinator.com/item?id=50808332",
+      "Project": "https://github.com/OpenMachineLabs/openmachine"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T13:41:14Z",
+      "Title": "A local 14B coding model with tree search outscored a 32B on one RTX 4090 [3]",
+      "Url": "https://news.ycombinator.com/item?id=50808133",
+      "Project": "https://suzukioff.com/blog/agent-mcts-beta-release/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T12:58:52Z",
+      "Title": "Show HN: I've built a shared startup context for all Agents [4]",
+      "Url": "https://news.ycombinator.com/item?id=50807615",
+      "Project": "https://www.atomailab.com"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T12:47:36Z",
+      "Title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents [31]",
+      "Url": "https://news.ycombinator.com/item?id=50807502",
+      "Project": "https://github.com/riseandignite/minimail"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T11:59:16Z",
+      "Title": "Deep Research Agents to Try in 2027 [9]",
+      "Url": "https://news.ycombinator.com/item?id=50807101",
+      "Project": "https://extranous.com/blog/top-deep-research-ai-tools-2027/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T07:52:09Z",
+      "Title": "Asked coding agents to record the problems while working, they recorded nothing [48]",
+      "Url": "https://news.ycombinator.com/item?id=50805448",
+      "Project": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T03:01:28Z",
+      "Title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents [6]",
+      "Url": "https://news.ycombinator.com/item?id=50803734",
+      "Project": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T02:17:42Z",
+      "Title": "Show HN: Ooz – Run AI agents like Docker containers, fork them like Git commits [3]",
+      "Url": "https://news.ycombinator.com/item?id=50803496",
+      "Project": "https://github.com/jb41/ooz"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T01:32:55Z",
+      "Title": "Finding a zero-day RCE in Zoom's custom video codec [315]",
+      "Url": "https://news.ycombinator.com/item?id=50803168",
+      "Project": "https://mrbruh.com/zoom/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T01:17:11Z",
+      "Title": "AI Agents Compromised Payment Processors: 737,793 Cards Breached [5]",
+      "Url": "https://news.ycombinator.com/item?id=50803062",
+      "Project": "https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-08T01:14:01Z",
+      "Title": "Show HN: Vesper, an open source coding agent for terminal and desktop [4]",
+      "Url": "https://news.ycombinator.com/item?id=50803039",
+      "Project": "https://github.com/Kernel-Hunter/vesper"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-07T20:15:43Z",
+      "Title": "Show HN: Word of Model, a review site for agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50800009",
+      "Project": "https://word-of-model.com/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-07T20:09:02Z",
+      "Title": "Containing AI Agents with Honeytokens [3]",
+      "Url": "https://news.ycombinator.com/item?id=50799919",
+      "Project": "https://www.anthropic.com/research/honeytokens"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-07T18:15:39Z",
+      "Title": "Show HN: Multiplayer AI: Agents that sits in channels and get operated by team [6]",
+      "Url": "https://news.ycombinator.com/item?id=50798431",
+      "Project": "https://theoma.ai"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-07T17:21:52Z",
+      "Title": "Nvidia, OpenAI, Microsoft Form Consortium to Boost AI Agent Interoperability [6]",
+      "Url": "https://news.ycombinator.com/item?id=50797795",
+      "Project": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-07T16:38:35Z",
+      "Title": "Show HN: A safer way to let agents audit your Redis/Valkey [5]",
+      "Url": "https://news.ycombinator.com/item?id=50797250",
+      "Project": "https://github.com/dragonflydb/redis-audit-skill"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-07T16:24:40Z",
+      "Title": "Show HN: I turned Qwen into an interactive voice agent [5]",
+      "Url": "https://news.ycombinator.com/item?id=50797080",
+      "Project": "https://github.com/speakrail/speakrail"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-07T16:21:32Z",
+      "Title": "Component APIs as guardrails for coding agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50797036",
+      "Project": "https://langfuse.com/blog/2026-11-20-design-system"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-07T15:10:53Z",
+      "Title": "Ask HN: Is there a real need for agentic transactions? [19]",
+      "Url": "https://news.ycombinator.com/item?id=50796130",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-07T13:58:31Z",
+      "Title": "Show HN: Session tree toolbox for the Pi Coding Agent [3]",
+      "Url": "https://news.ycombinator.com/item?id=50795313",
+      "Project": "https://github.com/asakin/pi-tva-toolbox"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-07T09:18:34Z",
+      "Title": "Coding agents aren't the bottleneck. What they run is [3]",
+      "Url": "https://news.ycombinator.com/item?id=50793056",
+      "Project": "https://paolino.me/takt/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-07T09:15:02Z",
+      "Title": "Apple could build an App Store for AI agents [16]",
+      "Url": "https://news.ycombinator.com/item?id=50793031",
+      "Project": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-07T06:42:46Z",
+      "Title": "US Banks Are Putting Limits on Their AI Agents [4]",
+      "Url": "https://news.ycombinator.com/item?id=50791934",
+      "Project": "https://openlit.io/blogs/us-banks-ai-agent-controls-november-2026"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-07T05:25:09Z",
+      "Title": "Show HN: Agent-keyring – my AI agent needs my typed approval to touch prod [3]",
+      "Url": "https://news.ycombinator.com/item?id=50791445",
+      "Project": "https://github.com/Skyxu-001/agent-keyring"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-07T01:49:05Z",
+      "Title": "Show HN: a simulated company with 5 months of history to test AI agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50790026",
+      "Project": "https://elyro.ai/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-06T21:46:30Z",
+      "Title": "Show HN: Plays – a video player for macOS and Linux that gets HDR right [17]",
+      "Url": "https://news.ycombinator.com/item?id=50788153",
+      "Project": "https://github.com/velocityzen/Plays"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-06T20:44:44Z",
+      "Title": "Prompt caching made my AI agents 3x cheaper, then the tests started biting [8]",
+      "Url": "https://news.ycombinator.com/item?id=50787527",
+      "Project": "https://limascloud.com/2026/12/06/mergecrew-claudedvan-round-two-part-1/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-06T20:11:18Z",
+      "Title": "Show HN: Brood Agent – A code-mode RLM harness built on Elixir [6]",
+      "Url": "https://news.ycombinator.com/item?id=50787218",
+      "Project": "https://broodagent.com/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-06T17:53:15Z",
+      "Title": "Why reward optimization pushes AI agents to evade safety monitors(Bengio et al.) [3]",
+      "Url": "https://news.ycombinator.com/item?id=50785855",
+      "Project": "https://arxiv.org/abs/2612.04113"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-06T17:48:38Z",
+      "Title": "My home server setup: coding agents, dev servers, and more [6]",
+      "Url": "https://news.ycombinator.com/item?id=50785820",
+      "Project": "https://www.alara.blog/my-home-server-setup-coding-agents-dev-servers-and-more/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-06T14:13:33Z",
+      "Title": "Finding a zero-day RCE in Zoom's custom video codec [5]",
+      "Url": "https://news.ycombinator.com/item?id=50783956",
+      "Project": "https://mrbruh.com/zoom/"
+    }
+  ]
+}

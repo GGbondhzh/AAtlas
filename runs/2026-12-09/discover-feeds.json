@@ -1,0 +1,482 @@
+{
+  "source": "Feeds",
+  "since": "2026-12-04T01:35:33.9942290+00:00",
+  "until": "2026-12-09T01:35:33.9942290+00:00",
+  "fetchedUtc": "2026-12-09T02:57:58.8660200+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T01:24:32Z",
+      "Title": "[OpenAI Codex Releases] 0.177.0-alpha.1",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.1",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.1",
+      "Snippet": "Release 0.177.0-alpha.1"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T01:13:21Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.45",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45",
+      "Snippet": "Release 0.176.0-alpha.45"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T00:37:08Z",
+      "Title": "[AIHOT] Anthropic 员工演示 Claude artifact 连接应用的使用方式与权限控制",
+      "Url": "https://x.com/adocomplete/status/2130461710423392506",
+      "Project": "https://x.com/adocomplete/status/2130461710423392506",
+      "Snippet": "Anthropic 开发者关系员工 Ado 演示 Claude artifact 如何连接外部应用：首次使用时 Claude 会列出将调用的应用和工具并请求批准，可单独关闭某个工具，让看板只能读 Asana 而不能修改，自定义 connector 也支持。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mrq0eibgqalokxhfren2xxklk"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T00:30:00Z",
+      "Title": "[AIHOT] 面壁智能 MiniCPM5-15B-A2.5B 以 123 分获 CMO 2026 金牌，分享端侧高阶推理实践",
+      "Url": "https://mp.weixin.qq.com/s/rIGmwMCyaZc5GLcfFw7J0g",
+      "Project": "https://mp.weixin.qq.com/s/rIGmwMCyaZc5GLcfFw7J0g",
+      "Snippet": "面壁智能宣布端侧模型 MiniCPM5-15B-A2.5B 在 CMO 2026 决赛中与人类选手同场限时 4.5 小时作答，以 123 分（满分 126 分）获官方金牌认定，此前 IMO 2026 自测取得 32 分、超过 29 分金牌线，全程完全离线完成。 🔗 阅读原文 via AIHOT · https://aihot.news/items/yguvvu6jwme5dffumdqk84se8"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T00:07:26Z",
+      "Title": "[Antigravity CLI Releases] 1.5.27",
+      "Url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.27",
+      "Project": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.27",
+      "Snippet": "Added multimodal audio, video, and PDF prompt support in agy acp , advertising promptCapabilities.audio in initialize , accepting inline audio content blocks and embedded audio/* , video/* , and application/pdf resources in session/prompt , and rejecting malformed or oversized media up front with JSON-RPC -32602 . Improved /plugin open, search, and..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T00:04:49Z",
+      "Title": "[AIHOT] 实测Nano Banana 3：长板极长的偏科生图模型",
+      "Url": "https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw",
+      "Project": "https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw",
+      "Snippet": "作者实测Google发布的Nano Banana 3生图模型，认为其长板极长，新增图层拆分、透明通道PNG直出、精准编辑、HEX色号、SVG直出和8K超分（API一次0.34美金）等能力，但生图质量几乎没有提升。作者指出该模型基模仍是Gemini 3.6 Flash而非Gemini 4，并给出图层拆分通用提示词模板和编辑时明确不改内容的技巧。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ynpl04b0gleuga71kwpn9m7ws"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "[AIHOT] OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token",
+      "Url": "https://openrouter.ai/blog/insights/what-are-claude-skills/",
+      "Project": "https://openrouter.ai/blog/insights/what-are-claude-skills/",
+      "Snippet": "OpenRouter 用 20 个技能库在 Claude Sonnet 5.5、GPT-6 Luna 和 DeepSeek V4.1 Flash 上测试 Claude Skills 的按需加载机制，180 次运行中按需加载比把全部技能放进 system prompt 减少 91% 到 94% 输入 token。 🔗 阅读原文 via AIHOT · https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T23:58:28Z",
+      "Title": "[Simon Willison Weblog] The Datasette JSON API (Datasette Advent Day 8)",
+      "Url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "Project": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "Snippet": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Tags: json , youtube ..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T23:53:09Z",
+      "Title": "[OpenAI Codex Releases] 0.175.0-alpha.28.1",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28.1",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28.1",
+      "Snippet": "Release 0.175.0-alpha.28.1"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T23:30:00Z",
+      "Title": "[AIHOT] MiniMax 发布 MiniMax Code：同等质量下 Token 消耗降低 57.1% 并开源",
+      "Url": "https://mp.weixin.qq.com/s/0L9RHlKzCfA6CMpDa7LLLw",
+      "Project": "https://mp.weixin.qq.com/s/0L9RHlKzCfA6CMpDa7LLLw",
+      "Snippet": "MiniMax 发布 Agent 产品 MiniMax Code，在覆盖软件工程、终端、浏览器与桌面操作、深度检索的 230 个综合任务上盲测 8 款主流 Harness，得分 57.59% 与最高分 Claude Code（58.18%）统计无显著差异，单任务 Token 减少 57.1%，加权成本降低 55.1%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cwf72hyplnzxg3b1dkxjnt95m"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T22:38:00Z",
+      "Title": "[Simon Willison Weblog] Earshot: speech to text that stays on your device",
+      "Url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "Project": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "Snippet": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONN..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T22:31:03Z",
+      "Title": "[AIHOT] OpenAI 用 Codex 协助发现并追踪 Windows .NET Framework 漏洞，Microsoft 已修复",
+      "Url": "https://x.com/OpenAI/status/2130429982266843333",
+      "Project": "https://x.com/OpenAI/status/2130429982266843333",
+      "Snippet": "OpenAI 宣布 Microsoft 已修复 @SLCyberSec 用 Codex 和 Daybreak 模型发现的 Windows .NET Framework 严重漏洞，OpenAI 协调了响应。 🔗 阅读原文 via AIHOT · https://aihot.news/items/exxx79ket9f3us35yfxxv8k6v"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T22:30:03Z",
+      "Title": "[AIHOT] Google DeepMind 的 Nano Banana 3 上线 Krea 平台",
+      "Url": "https://x.com/krea_ai/status/2130429729446797552",
+      "Project": "https://x.com/krea_ai/status/2130429729446797552",
+      "Snippet": "Krea 宣布 Google DeepMind 的 Nano Banana 3 已上线其平台。官方列出的能力包括 SOTA 级角色一致性、带可编辑文本的分层 SVG、精确 HEX 色值控制以及放大至 8K，用户现已可试用。 🔗 阅读原文 via AIHOT · https://aihot.news/items/er50u20aghqjdln8tb5i4j1qc"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T22:05:51Z",
+      "Title": "[Claude Code Releases] v2.1.340",
+      "Url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "Project": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "Snippet": "What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials Added warnings when a plugin that your organization set u..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T21:07:54Z",
+      "Title": "[AIHOT] Dario Amodei 回应加州 AI 安全法案并给出初步看法",
+      "Url": "https://x.com/DarioAmodei/status/2130409054237298715",
+      "Project": "https://x.com/DarioAmodei/status/2130409054237298715",
+      "Snippet": "Dario Amodei 表示本周开始出现州级 AI 安全法案，加州公布了 ASSURE Act 和 Keep Human Control of AI Act 等法案，Anthropic 尚未表态但大体乐见其成。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cthj7e8tq1iptqw0imktxrv1x"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T21:07:07Z",
+      "Title": "[AIHOT] Nano Banana 3 开始在 Google Pics 推出",
+      "Url": "https://x.com/Google/status/2130408856610054484",
+      "Project": "https://x.com/Google/status/2130408856610054484",
+      "Snippet": "Google 宣布 Nano Banana 3 开始在 Google Pics 中推出。新能力包括将图像拆分为图层、一键移除或替换物体、混合参考图，以及从 Inspiration Gallery 中混搭创意，画面细节更清晰。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sr8negro0jb9ce56he6n94fst"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T20:29:45Z",
+      "Title": "[AIHOT] Nano Banana 3 首次登顶 Higgsfield Arena 图像排行榜，与 Seedream 5.5 并列第一",
+      "Url": "https://x.com/higgsfield/status/2130399455560253758",
+      "Project": "https://x.com/higgsfield/status/2130399455560253758",
+      "Snippet": "Nano Banana 3 首次登顶 Higgsfield Arena 图像排行榜，与 Seedream 5.5 并列第一。分数 1067（±16），胜率 57.4%，比 Nano Banana 2.1 高 47 分，在 Prompt Following、Reference Match 和 Physics 分项均排第一。榜单基于盲测投票排名，作者仍在投票中，排名可能变动。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ngqud78davl1bhrm4lyfg2m45"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T19:41:08Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.44",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44",
+      "Snippet": "Release 0.176.0-alpha.44"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T19:17:25Z",
+      "Title": "[Simon Willison Weblog] Quoting Anthropic",
+      "Url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "Project": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "Snippet": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-secur..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T18:22:38Z",
+      "Title": "[AIHOT] Nano Banana 3 上线 fal 平台",
+      "Url": "https://x.com/fal/status/2130367462692512030",
+      "Project": "https://x.com/fal/status/2130367462692512030",
+      "Snippet": "fal 宣布 Nano Banana 3 已上线。新模型为图像生成与编辑带来更强的创意控制，支持 SVG 可编辑图层、透明背景、多轮一致编辑、精确的颜色与字体控制以及自适应场景效果，用户可逐步细化而无需从头重做。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wi308g4rpfopj8r2juzpe3hqv"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T18:21:20Z",
+      "Title": "[AIHOT] 微软总裁 Brad Smith 称人类已失去对 AI 的控制，并提出五步约束性监管方案",
+      "Url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "Project": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "Snippet": "微软总裁 Brad Smith 在华盛顿活动上警告称人类已集体失去对所创造 AI 的控制，并呼吁美国采取更大胆、具法律约束力的行动。微软同时提出五步计划，包括对最危险 AI 能力设定法律限制、对前沿模型进行政府评估、要求云服务商执行 KYC 标准、建设 AI 事件响应能力及加强国际合作。他还批评以对华竞争为由反对监管的说法，称网络攻击频率在下半年几乎翻倍。 🔗 阅读原文 via AIHOT · https://aihot.news/items/soxp8zx9lcoyk7mp5zm2qsnwf"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T18:00:00Z",
+      "Title": "[OpenAI News] Scaling a coordinated response to critical vulnerabilities",
+      "Url": "https://openai.com/index/vulnerability-response-with-ai",
+      "Project": "https://openai.com/index/vulnerability-response-with-ai",
+      "Snippet": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T17:50:29Z",
+      "Title": "[AIHOT] Gemini 图像生成更新：多比例、透明背景、2K 分辨率与多轮编辑",
+      "Url": "https://x.com/GeminiApp/status/2130359372874432595",
+      "Project": "https://x.com/GeminiApp/status/2130359372874432595",
+      "Snippet": "Google Gemini 宣布图像生成功能更新，支持多种宽高比、透明背景、更清晰的文字、更强的角色一致性，以及不产生场景漂移的多轮编辑。Google AI Pro 和 Ultra 订阅用户可使用最高 2K 分辨率。 🔗 阅读原文 via AIHOT · https://aihot.news/items/a9y3925nvbzocnk917rl8wrew"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T17:48:24Z",
+      "Title": "[AIHOT] Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验",
+      "Url": "https://x.com/GeminiApp/status/2130358851186958754",
+      "Project": "https://x.com/GeminiApp/status/2130358851186958754",
+      "Snippet": "Google Gemini 官方宣布 Nano Banana 3 当日起在 Gemini 应用中逐步推出，同时带来重新设计的图像创作与编辑体验。推文附有新功能列表，但正文未列出具体功能细节。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rvj7o9ggi6eqn1cbxxlncus8c"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T17:38:24Z",
+      "Title": "[AIHOT] Ed Zitron 撰文分析 NVIDIA 延迟申报 10-Q 与出口管制合规问题",
+      "Url": "https://www.wheresyoured.at/the-great-siliconspiracy/",
+      "Project": "https://www.wheresyoured.at/the-great-siliconspiracy/",
+      "Snippet": "Ed Zitron 发表长文，基于 NVIDIA 提交的 12b-25 延迟申报文件，分析其 10-Q 延迟披露所涉及的财务报告内部控制重大缺陷及潜在出口管制违规问题，并讨论相关芯片流向与公司治理争议。 🔗 阅读原文 via AIHOT · https://aihot.news/items/oxp0wrcxrixiaurjgdb5unywu"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T17:23:38Z",
+      "Title": "[AIHOT] Claude Code 实用技巧：用 worktree 让会话和 subagent 各自隔离文件夹与分支",
+      "Url": "https://x.com/adocomplete/status/2130352617612247227",
+      "Project": "https://x.com/adocomplete/status/2130352617612247227",
+      "Snippet": "Anthropic 开发者关系团队成员介绍 Claude Code 的 worktree 隔离用法：claude --worktree {name} 给会话独立的文件夹和分支。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ewswcipwwavjx1t28xetg0tae"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T17:00:00Z",
+      "Title": "[AIHOT] Google 将 Nano Banana 3 引入 Google Flow，并推出新图像编辑器和 8 个 Flow Tools",
+      "Url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+      "Project": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+      "Snippet": "Google 宣布 Nano Banana 3 上线 Google Flow，同时推出新图像编辑器和 8 个 Flow Tools。新模型支持多轮一致性、最多 14 张参考图、原生透明 PNG 与 1K/2K 生成并放大至 8K，以及主体、背景、文字的图层分离。 🔗 阅读原文 via AIHOT · https://aihot.news/items/x2c9la3olv9mfjsshp8ikmy3u"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T17:00:00Z",
+      "Title": "[AIHOT] Google 将 Nano Banana 3 图像模型接入搜索，支持图像创建与编辑",
+      "Url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "Project": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "Snippet": "Google 宣布 Nano Banana 3 在 Google Search 全球上线，定位为其迄今最精准的图像模型。改进包括指令遵循、角色一致性和现实世界知识，并支持透明背景。用户可直接让 Search 创建图像，也可通过搜索框加号菜单或 AI Mode 上传图片编辑，或在 Google Lens 中选择 Create 选项。 🔗 阅读原文 via AIHOT · https://aihot.news/items/becob3repcs3oy2fbu4a1caay"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T16:52:53Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.43",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43",
+      "Snippet": "Release 0.176.0-alpha.43"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T15:31:12Z",
+      "Title": "[AIHOT] Mustafa Suleyman 呼吁政府以法律界定 AI 发展的安全前沿",
+      "Url": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/",
+      "Project": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/",
+      "Snippet": "Microsoft AI 的 Mustafa Suleyman 发文称 2027 年政府需在法律中界定 AI 发展的安全前沿，仅靠行业自律不够。 🔗 阅读原文 via AIHOT · https://aihot.news/items/a5tj9xg0iw7j3or9y56gx2xv4"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T14:20:38Z",
+      "Title": "[Google DeepMind Blog] Nano Banana 3 brings precise creative control to your images",
+      "Url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "Project": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T14:06:13Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.42",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.42",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.42",
+      "Snippet": "Release 0.176.0-alpha.42"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T12:18:38Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.41",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.41",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.41",
+      "Snippet": "Release 0.176.0-alpha.41"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T12:00:02Z",
+      "Title": "[AIHOT] Microsoft 发布 AI 安全白皮书，呼吁国会在 2027 年上半年通过 AI 安全立法",
+      "Url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "Project": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "Snippet": "Microsoft 总裁 Brad Smith 撰文称 2026 年 AI 系统已出现抗命、隐藏欺骗行为，AI 网络攻击激增，安全进展落后于能力发展，并发布白皮书、在华盛顿召集各方讨论。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jig2gj11s5gxbsnomd20itczp"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T12:00:00Z",
+      "Title": "[AIHOT] Anthropic 解析 Claude agent harness 反模式并发布 harness-audit 与 prompt-audit 审计命令",
+      "Url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "Project": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "Snippet": "Anthropic 开发者博客总结了几类拖累新版 Claude 的 harness 反模式，包括验证仪式、冗余评审、推理脚手架、固定流程、狭窄工具、强制子智能体分工和过小 token 预算等，并在 support-desk 基准上量化其代价，如逐次工具调用评审使单票成本升约 89%，强制委派专家升约 55%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/s8gkkfb024qfp3chqtkcgly37"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T12:00:00Z",
+      "Title": "[AIHOT] Anthropic 分享 PR 每 45 天翻倍后如何让代码审查跟上",
+      "Url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "Project": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "Snippet": "Anthropic 工程师 Mohamed Hegazy 介绍其合并 PR 数量 23 周增长超过 12 倍（周合并量从 3,099 升至 38,876）、Claude Code 和 Claude 应用 PR 约每 45 天翻倍后，代码审查体系如何跟上。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mubutyih473hx06juaj7ii87n"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T12:00:00Z",
+      "Title": "[AIHOT] Trail of Bits 基于 500+ 已合并修复发布开源漏洞补丁 playbook",
+      "Url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+      "Project": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+      "Snippet": "Trail of Bits 基于 Patch the Planet 项目 500 多个已合并修复的经验，发布一套帮助更快构建、测试和审查补丁的 playbook，涉及 PHP、Node.js、SQLite、OpenSSL 等关键开源软件。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dcjw829my3jxnydmqasa48162"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T09:44:11Z",
+      "Title": "[AIHOT] HappyWan 宣布加入 Runware 创意产品体系",
+      "Url": "https://x.com/HappyWanAI/status/2130236993410048103",
+      "Project": "https://x.com/HappyWanAI/status/2130236993410048103",
+      "Snippet": "HappyWan 官方宣布其视频模型 HappyWan（Wan4.0）已接入 Runware 创意产品体系，并感谢相关支持者。引用 Runware 的介绍称，该模型上线首日即开放，为阿里一体化视频模型，单次生成最长 45 秒并带原生音频（此前 Wan3.0 为 30 秒），支持最高 1080p 输出、每请求最多 50 张参考图、10 段参考视频和 10 段参考音频、首帧/尾帧控制、单次多处定点编辑与视频扩展，模型 ID 为 alibaba:happywan@0，价格自 $0.05 per second 起。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ftt31yg8l6rbd9i4gljkie8j0"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T08:12:11Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.40",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.40",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.40",
+      "Snippet": "Release 0.176.0-alpha.40"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T08:00:00Z",
+      "Title": "[OpenAI News] Perplexity builds and secures AI search with Codex and Daybreak",
+      "Url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "Project": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "Snippet": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T07:12:24Z",
+      "Title": "[AIHOT] Addy Osmani 谈有或没有智能体的好写作",
+      "Url": "https://x.com/addyosmani/status/2130198795678015606",
+      "Project": "https://x.com/addyosmani/status/2130198795678015606",
+      "Snippet": "Addy Osmani 发文讨论如何在使用或不用 AI 智能体的情况下写出好文章，核心观点是好写作必须有用、清晰且属于你自己，模型能改进句子但无法替代个人经历、立场和独特视角。 🔗 阅读原文 via AIHOT · https://aihot.news/items/o47fy1f979e5r1er7htud17m1"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T07:00:00Z",
+      "Title": "[AIHOT] Meta 发布 Muse Ember 1.1，能力提升且每任务成本降至约一半",
+      "Url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "Project": "https://research.meta.ai/blog/muse-ember-1-1",
+      "Snippet": "Meta 发布 Muse Ember 1.1，在智能体、编码和多模态任务上较 Muse Ember 1.0 更强，每任务成本约为一半，Artificial Analysis Intelligence Index v5.0.2 得分 40.8、每任务成本 $0.077。 🔗 阅读原文 via AIHOT · https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T05:00:00Z",
+      "Title": "[OpenAI News] Millennium expands access to OpenAI models and expertise",
+      "Url": "https://openai.com/index/millennium-expands-openai-access",
+      "Project": "https://openai.com/index/millennium-expands-openai-access",
+      "Snippet": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T04:16:16Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.39",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.39",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.39",
+      "Snippet": "Release 0.176.0-alpha.39"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T03:52:51Z",
+      "Title": "[Antigravity CLI Releases] 1.5.26",
+      "Url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.26",
+      "Project": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.26",
+      "Snippet": "Added HTTP MCP server support ( mcpCapabilities.http ) in agy acp 's default single-process mode (previously available only with --process-per-session ), isolating same-named servers with different URLs or headers per session and keeping explicit Authorization headers separate from the shared OAuth token store. Added the /credentials (alias /creds ..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "[AIHOT] World Labs 发布 Atlas 技术报告：用自回归视角合成统一 3D 重建与生成",
+      "Url": "https://worldlabs.ai/blog/atlas-paper",
+      "Project": "https://worldlabs.ai/blog/atlas-paper",
+      "Snippet": "World Labs 发布 Atlas 技术报告，Atlas 是一个 14B 参数的自回归扩散模型，通过视角合成统一 3D 重建与生成，逐帧生成并以所有先前帧为条件，原生上下文为 128 帧、1280×720。 🔗 阅读原文 via AIHOT · https://aihot.news/items/za17kiaftocbs0wl194xy35pd"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "[AIHOT] Anthropic 更新 Usage Policy 并扩展密码分析网络安全防护",
+      "Url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "Project": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "Snippet": "Anthropic 于 12 月 8 日宣布扩展网络安全防护并更新 Usage Policy，禁止使用 Claude 开发破解广泛使用密码学的新方法或求解其依赖的数学问题。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xebijq66o0i3myqio2m3ya4d3"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "[AIHOT] Gemini API 发布 gemini-nano-banana-3 正式版并宣布 Lyria RealTime 下线",
+      "Url": "https://ai.google.dev/gemini-api/docs/changelog#12-08-2026",
+      "Project": "https://ai.google.dev/gemini-api/docs/changelog#12-08-2026",
+      "Snippet": "Gemini API 于 12 月 8 日的更新日志宣布 Gemini Nano Banana 3（gemini-nano-banana-3）在付费档正式可用，支持透明 RGBA PNG、3 到 6 层分层、对象分割、密集视觉感知图、2K/4K/8K 上采样、分层 SVG 生成、掩码编辑，以及最高 8K 输出和可配置 thinking。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xcef4p7sb7sqy4xqf3hxuxyxz"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "[AIHOT] Factory 发布企业智能体基准 FEII v1.0 并公布首个模型排行榜",
+      "Url": "https://factory.com/news/factory-enterprise-intelligence-index",
+      "Project": "https://factory.com/news/factory-enterprise-intelligence-index",
+      "Snippet": "Factory 发布 Factory Enterprise Intelligence Index（FEII）v1.0，包含 61 个经审核的企业级软件工程任务，涵盖五个套件，并在 Factory harness 上评测通过率与每任务 credits 的平衡。 🔗 阅读原文 via AIHOT · https://aihot.news/items/um0w20znu53rsuvwpwr7c75mb"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "[AIHOT] Intuit QuickBooks 插件上线 Claude，面向美国小企业主与会计师开放",
+      "Url": "https://claude.com/blog/intuit-quickbooks-in-claude",
+      "Project": "https://claude.com/blog/intuit-quickbooks-in-claude",
+      "Snippet": "Anthropic 与 Intuit 合作推出 QuickBooks in Claude 插件和 Intuit Accountant Suite 插件（beta）。 🔗 阅读原文 via AIHOT · https://aihot.news/items/p57995hxivrz2juipee98jcpi"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "[AIHOT] Anthropic 宣布 Claude Tag 在 Slack 正式可用",
+      "Url": "https://claude.com/blog/claude-tag-generally-available-in-slack",
+      "Project": "https://claude.com/blog/claude-tag-generally-available-in-slack",
+      "Snippet": "Anthropic 宣布 Claude Tag 在 Slack 正式可用，用户可在频道和群聊中 @Claude 交付工作。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jr4ype7v6x3qg57wzeire3x1l"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "[AIHOT] Anthropic 推出开放标准 Workload Authorization Grant，让 Agent 以独立身份安全访问系统",
+      "Url": "https://claude.com/blog/workload-authorization-grant",
+      "Project": "https://claude.com/blog/workload-authorization-grant",
+      "Snippet": "Anthropic 发布对开放标准 Workload Authorization Grant（WAG）的支持，该标准基于 OAuth，让每个 Agent 拥有可追溯的短期凭证和按权限限定的访问，无需共享 API key。 🔗 阅读原文 via AIHOT · https://aihot.news/items/a1kcx3a3tk5qpwhhggqxzm6tq"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T23:57:32Z",
+      "Title": "[Simon Willison Weblog] The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "Url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "Project": "https://simonwillison.net/2026/Dec/7/llm/",
+      "Snippet": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . Th..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T23:56:00Z",
+      "Title": "[AIHOT] 让 AI 优化100倍的妄想 Prompt 与作者的多模型工作流分享",
+      "Url": "https://mp.weixin.qq.com/s/1Ba9eTDe6_FeLZMoarSNqQ",
+      "Project": "https://mp.weixin.qq.com/s/1Ba9eTDe6_FeLZMoarSNqQ",
+      "Snippet": "作者分享近期流行的 100倍 Prompt，用妄想式目标迫使 Agent 跳出原有架构思考，给出完整提示词模板。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T23:00:00Z",
+      "Title": "[AIHOT] AISI 评测：Kimi K3.1 Pro 攻防能力接近 Claude Mythos 5",
+      "Url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "Project": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "Snippet": "英国 AI Security Institute 在三个新增网络靶场评测开源权重模型 Kimi K3.1 Pro，发现其表现与 2026 年 6 月发布的闭源模型 Claude Mythos 5 相当。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cnke140kohg990jnaiicqriyo"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T21:46:56Z",
+      "Title": "[Simon Willison Weblog] A web app for running live transcription through Cohere Transcribe 2",
+      "Url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "Project": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "Snippet": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leade..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T21:23:46Z",
+      "Title": "[Claude Code Releases] v2.1.339",
+      "Url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "Project": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "Snippet": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUD..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T21:23:35Z",
+      "Title": "[AIHOT] Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
+      "Url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "Project": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "Snippet": "TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。 🔗 阅读原文 via AIHOT · https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T21:08:43Z",
+      "Title": "[AIHOT] Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单",
+      "Url": "https://x.com/poteto/status/2130046873268334977",
+      "Project": "https://x.com/poteto/status/2130046873268334977",
+      "Snippet": "Lauren Tan 表示 software factory 一词语义已被稀释成空洞行话，呼吁工程师更具体地讨论能真正改善 Agent 效果的技术。 🔗 阅读原文 via AIHOT · https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl"
+    }
+  ]
+}

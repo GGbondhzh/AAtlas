@@ -1,0 +1,12 @@
+{"url":"https://claude.dev/blog/our-prs-doubled-every-45-days/","source":"Feeds","status":"read","note":"Anthropic code review scaling: outcome-based evals from incidents/reverts, review only new changes, group patterns; author claims; selected"}
+{"url":"https://claude.com/changelog/cyber-safeguards-cryptanalysis","source":"Feeds","status":"read","note":"Usage Policy bans novel cryptanalysis; <0.006% Opus sessions; /feedback for false positives; footer only"}
+{"url":"https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges","source":"Feeds","status":"read","note":"AISI cyber ranges: Kimi K3.1 Pro ~ Mythos 5; offensive cyber only, not coding; footer only"}
+{"url":"https://github.com/stablyai/orca","source":"GitHub Trending","status":"parked","reopen":"attended session compares Orca quota display with tools/quota.ps1, or user asks for multi-agent desktop app","note":"MIT, ~167k stars, runs fleets on own Claude Code/Codex subs, shows limits and reset times; not installed unattended"}
+{"url":"https://github.com/NVlabs/nanolize","source":"Show HN","status":"parked","reopen":"third-party report of rewrite cost or macOS support without bwrap appears","note":"Apache-2.0, agent rewrites repo to nano version, author claims -45.3% tokens; HN only author comment; rewrite cost unstated"}
+{"url":"https://github.com/majbal87/silent-hill-rust-remaster","source":"Reddit","status":"seen","note":"GPL-3.0 28 stars; README has no Claude/agent workflow; Reddit post not opened (partial)"}
+{"url":"https://dial.rootatlas.dev/","source":"HN","status":"rejected","note":"marketing page only, no benchmarks, curl|sh install"}
+{"url":"https://github.com/Tongyi-MAI/MobileWorld-Safety","source":"HF Daily Papers","status":"seen","note":"title only; HF source partial, not opened"}
+{"url":"https://www.atomailab.com","source":"HN","status":"seen","note":"title only, shared startup context Show HN"}
+{"url":"https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/","source":"HN Broad","status":"seen","note":"title only, personal essay"}
+{"url":"https://github.com/rohitg00/ai-engineering-from-scratch","source":"GitHub Trending","status":"seen","note":"title only, tutorial"}
+{"url":"https://research.meta.ai/blog/muse-ember-1-1","source":"Feeds","status":"seen","note":"title and AIHOT snippet only, model release"}
