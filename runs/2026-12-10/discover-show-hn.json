@@ -1,0 +1,431 @@
+{
+  "source": "Show HN",
+  "since": "2026-12-05T03:59:41.7956690+00:00",
+  "until": "2026-12-10T03:59:41.7956690+00:00",
+  "fetchedUtc": "2026-12-10T04:00:14.4392960+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-10T03:18:51Z",
+      "Title": "Show HN: Programmable Tooltip for Mac – Select text on any app and take action",
+      "Url": "https://news.ycombinator.com/item?id=50833056",
+      "Project": "https://github.com/tanin47/programmable-tooltip"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-10T03:03:39Z",
+      "Title": "Show HN: HimitsuObfuscator – a stable C/C++ obfuscator built on LLVM 17",
+      "Url": "https://news.ycombinator.com/item?id=50832931",
+      "Project": "https://github.com/HimitsuShell/HimitsuObfuscator"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-10T03:03:16Z",
+      "Title": "Show HN: Benchmarking six Java AI agent libs on scripted local server",
+      "Url": "https://news.ycombinator.com/item?id=50832927",
+      "Project": "https://github.com/standardapplied/helios-benchmark"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-10T02:52:08Z",
+      "Title": "Show HN: FunSoundboard – A free online meme soundboard and custom board maker",
+      "Url": "https://news.ycombinator.com/item?id=50832841",
+      "Project": "https://www.funsoundboard.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-10T02:35:08Z",
+      "Title": "Show HN: WorldIslands, a geography game where you grow an island as you learn",
+      "Url": "https://news.ycombinator.com/item?id=50832701",
+      "Project": "https://worldislands.org"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-10T02:25:28Z",
+      "Title": "Show HN: A 2.4M lipsync model that runs in the browser",
+      "Url": "https://news.ycombinator.com/item?id=50832616",
+      "Project": "https://research.callable.com.ai/lipsync/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-10T02:23:31Z",
+      "Title": "Show HN: A daily trivia game where rarer right answers score higher",
+      "Url": "https://news.ycombinator.com/item?id=50832583",
+      "Project": "https://rarestdaily.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-10T02:20:48Z",
+      "Title": "Show HN: 2,880 live-verified free public APIs and $0-token AI endpoints",
+      "Url": "https://news.ycombinator.com/item?id=50832555",
+      "Project": "https://nexaiz.com/free-apis"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-10T01:54:12Z",
+      "Title": "Show HN: Yeet – Trigger Mac Antigravity Agent from iOS Share and Translate",
+      "Url": "https://news.ycombinator.com/item?id=50832312",
+      "Project": "https://yeet.xheldon.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-10T01:44:11Z",
+      "Title": "Show HN: Batchplan – plan many robot arms at once, on GPUs without CUDA",
+      "Url": "https://news.ycombinator.com/item?id=50832216",
+      "Project": "https://github.com/natsuku-lab/batchplan"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-10T01:40:25Z",
+      "Title": "Show HN: Live-program synths and effects in JavaScript inside Logic and Ableton",
+      "Url": "https://news.ycombinator.com/item?id=50832172",
+      "Project": "https://github.com/inkandswitch/universal-plugin"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-10T01:18:21Z",
+      "Title": "Show HN: I built a trading terminal style FIRE simulation suite",
+      "Url": "https://news.ycombinator.com/item?id=50831958",
+      "Project": "https://nixieterminal.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-10T01:04:04Z",
+      "Title": "Show HN: Paste one URL into Claude Code and it gets its own Linux machine",
+      "Url": "https://news.ycombinator.com/item?id=50831844",
+      "Project": "https://mcp.hermitbox.dev"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-10T00:59:23Z",
+      "Title": "Show HN: Let Claude read your small-business books (read-only MCP and OAuth)",
+      "Url": "https://news.ycombinator.com/item?id=50831799",
+      "Project": "https://github.com/bizbooks-pro/bizbooks-pro-mcp"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-10T00:56:54Z",
+      "Title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+      "Url": "https://news.ycombinator.com/item?id=50831784",
+      "Project": "https://canaryfile.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-10T00:55:26Z",
+      "Title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
+      "Url": "https://news.ycombinator.com/item?id=50831767",
+      "Project": "https://earthskip.com/?place=starbase&trace=hn"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T23:53:22Z",
+      "Title": "Show HN: Sacramento Urban Layers",
+      "Url": "https://news.ycombinator.com/item?id=50831139",
+      "Project": "https://urban-sac.parisosuch.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T23:47:11Z",
+      "Title": "Show HN: MyHN – HN Personalised with Jev",
+      "Url": "https://news.ycombinator.com/item?id=50831073",
+      "Project": "https://myhn.mertdev.dev/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T23:38:48Z",
+      "Title": "Show HN: Plasmite 2.0 – Schemaless IPC for agent swarms and small devices",
+      "Url": "https://news.ycombinator.com/item?id=50830951",
+      "Project": "https://github.com/sandover/plasmite"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T23:28:15Z",
+      "Title": "Show HN: Paper Trail – Open benchmark of 19 LLMs, harnesses and context layers",
+      "Url": "https://news.ycombinator.com/item?id=50830815",
+      "Project": "https://baliseresearch.com/paper-trail/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T23:26:51Z",
+      "Title": "Show HN: BoltOS kernel: an x86-64 hobby kernel",
+      "Url": "https://news.ycombinator.com/item?id=50830791",
+      "Project": "https://github.com/adriantips/boltkernel"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T22:59:07Z",
+      "Title": "Show HN: Mizan 1.5 – Zero-dep local-first MCP hub and multi-agent OS (Node 24)",
+      "Url": "https://news.ycombinator.com/item?id=50830425",
+      "Project": "https://github.com/csa7mdm/mizan"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T22:55:57Z",
+      "Title": "Show HN: Tutki – LaTeX editor with sub-second compile and agentic support",
+      "Url": "https://news.ycombinator.com/item?id=50830378",
+      "Project": "https://tutki.app/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T22:31:50Z",
+      "Title": "Show HN: QuiltPatternMaker – Browser quilt studio with 1\" calibrated PDFs",
+      "Url": "https://news.ycombinator.com/item?id=50830058",
+      "Project": "https://quiltpatternmaker.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T22:28:30Z",
+      "Title": "Show HN: PureQoin – Post Quantum Cryptocurrency",
+      "Url": "https://news.ycombinator.com/item?id=50830010",
+      "Project": "https://60devminutes.substack.com/p/can-ai-build-a-post-quantum-cryptocurrency"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T21:04:12Z",
+      "Title": "Show HN: Asc-MCP – let your coding agent ship your iOS app to the App Store",
+      "Url": "https://news.ycombinator.com/item?id=50828821",
+      "Project": "https://github.com/pofky/asc-mcp"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T19:51:36Z",
+      "Title": "Show HN: BoxCop – Open-source local guardrails for AI coding agents on macOS",
+      "Url": "https://news.ycombinator.com/item?id=50827829",
+      "Project": "https://github.com/LIT-Protocol/boxcop"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T18:41:05Z",
+      "Title": "Show HN: Injectguard – catch prompt injections hidden in your repo's agent files",
+      "Url": "https://news.ycombinator.com/item?id=50826717",
+      "Project": "https://github.com/engineer948/injectguard"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T18:28:11Z",
+      "Title": "Show HN: Shmem – open-source memory for coding agents, shareable with your team",
+      "Url": "https://news.ycombinator.com/item?id=50826505",
+      "Project": "https://github.com/second-moment-ai/shmem"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T17:38:34Z",
+      "Title": "Show HN: Mogmux, a 6-up Zellij grid for AI coding agents",
+      "Url": "https://news.ycombinator.com/item?id=50825758",
+      "Project": "https://mogmux.pdl.wtf/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T17:10:51Z",
+      "Title": "Show HN: TrendRepo – Track real-time GitHub repo velocity and AI agent skills",
+      "Url": "https://news.ycombinator.com/item?id=50825392",
+      "Project": "https://trendrepo.web.app/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T16:59:48Z",
+      "Title": "Show HN: Taiji OS – A lightweight operating system for AI agents",
+      "Url": "https://news.ycombinator.com/item?id=50825217",
+      "Project": "https://taiji-os.huggingai.cn/#browser"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T16:30:30Z",
+      "Title": "Show HN: Celesketch – Have your agent draw your app's architecture in 3D",
+      "Url": "https://news.ycombinator.com/item?id=50824736",
+      "Project": "https://www.celesketch.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T16:27:13Z",
+      "Title": "Show HN: Partite Mesh – a managed agent platform written in Go",
+      "Url": "https://news.ycombinator.com/item?id=50824680",
+      "Project": "https://github.com/partite-ai/mesh"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T16:14:59Z",
+      "Title": "Show HN: The coding agent for LLMs that run on your own machine. Warm KV fcache",
+      "Url": "https://news.ycombinator.com/item?id=50824459",
+      "Project": "https://github.com/francescobianco/opencola"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T15:50:45Z",
+      "Title": "Show HN: Ormem – Long-term memory for AI agents, 94% on LongMemEval",
+      "Url": "https://news.ycombinator.com/item?id=50824112",
+      "Project": "https://ormem.app/api.html"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T15:33:27Z",
+      "Title": "Show HN: AegisVault – encrypted iPhone vault with offline AI document search",
+      "Url": "https://news.ycombinator.com/item?id=50823855",
+      "Project": "https://masum8711.github.io/AegisVault-Sites/security.html"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T15:32:15Z",
+      "Title": "Show HN: Opsllama – a local SRE agent for diagnosing K8s and cloud",
+      "Url": "https://news.ycombinator.com/item?id=50823839",
+      "Project": "https://github.com/opsllama/opsllama"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T15:14:56Z",
+      "Title": "Show HN: Redstart – Android and web client for local ACP agents over Tailscale",
+      "Url": "https://news.ycombinator.com/item?id=50823578",
+      "Project": "https://github.com/bradwestness/redstart"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T15:09:42Z",
+      "Title": "Show HN: Hydor, keep your agents' memory when you switch models",
+      "Url": "https://news.ycombinator.com/item?id=50823507",
+      "Project": "https://github.com/algoprog/hydor"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T14:39:27Z",
+      "Title": "SHOW HN: AGENTCode IDE – AI Agents Friendly IDE",
+      "Url": "https://news.ycombinator.com/item?id=50823131",
+      "Project": "https://github.com/kantorarthur/AGENTCode-IDE"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T14:24:02Z",
+      "Title": "Show HN: Antevoro A proactive macOS agent that works ahead of you",
+      "Url": "https://news.ycombinator.com/item?id=50822951",
+      "Project": "https://antevoro-web.pages.dev/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T14:16:06Z",
+      "Title": "Show HN: Breather – A pause before YouTube videos dive in",
+      "Url": "https://news.ycombinator.com/item?id=50822843",
+      "Project": "https://github.com/tejush1998/breather"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T14:05:34Z",
+      "Title": "Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL",
+      "Url": "https://news.ycombinator.com/item?id=50822726",
+      "Project": "https://github.com/yourappspace/yourappspace-mcp"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T14:01:45Z",
+      "Title": "Show HN: Scopelint is a Zero-dependency CLI to stop AI agents over-reading repos",
+      "Url": "https://news.ycombinator.com/item?id=50822678",
+      "Project": "https://github.com/zoeark-labs/scopelint"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T13:47:05Z",
+      "Title": "Show HN: TileOrg – macOS window manager that tracks coding agents per project",
+      "Url": "https://news.ycombinator.com/item?id=50822515",
+      "Project": "https://www.tileorg.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T12:52:55Z",
+      "Title": "Show HN: Onbox, a customer support agent you set up from Claude Code",
+      "Url": "https://news.ycombinator.com/item?id=50821990",
+      "Project": "https://www.onbox.ing/en"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T12:41:56Z",
+      "Title": "Show HN: Antwork – Open-source social media scheduler for AI agents",
+      "Url": "https://news.ycombinator.com/item?id=50821895",
+      "Project": "https://github.com/polynode-co/antwork"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T10:25:45Z",
+      "Title": "Show HN: Obvious in Retrospect AI Skill",
+      "Url": "https://news.ycombinator.com/item?id=50820839",
+      "Project": "https://github.com/dunctk/obvious-in-retrospect"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T09:33:25Z",
+      "Title": "Show HN: LiteMatte – Lightweight real-time background removal for video calls",
+      "Url": "https://news.ycombinator.com/item?id=50820494",
+      "Project": "https://github.com/discipulab/LiteMatte"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T08:44:51Z",
+      "Title": "Show HN: Agent War Room – run Claude and Gemini agents as a capped team on Mac",
+      "Url": "https://news.ycombinator.com/item?id=50820180",
+      "Project": "https://github.com/hffgzktbcc-blip/agent-war-room"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T08:18:19Z",
+      "Title": "Show HN: AgentPulse – web analytics that tells people apart from AI agents",
+      "Url": "https://news.ycombinator.com/item?id=50819987",
+      "Project": "https://useagentpulse.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T07:02:33Z",
+      "Title": "Show HN: Rankpup|AI SEO agent that deletes links it cannot verify",
+      "Url": "https://news.ycombinator.com/item?id=50819380",
+      "Project": "https://rankpup.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T06:59:10Z",
+      "Title": "Show HN: ponytail-sec – security review skills for AI coding agents",
+      "Url": "https://news.ycombinator.com/item?id=50819355",
+      "Project": "https://github.com/andypitcher/ponytail-sec"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T06:53:57Z",
+      "Title": "Show HN: Formal – Lean 4 proof checking for coding agents, written in Rust",
+      "Url": "https://news.ycombinator.com/item?id=50819321",
+      "Project": "https://yamafaktory.github.io/formal/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T05:41:31Z",
+      "Title": "Show HN: Fastest, most accurate multi-modal search",
+      "Url": "https://news.ycombinator.com/item?id=50818868",
+      "Project": "https://icelab.sh"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T05:02:35Z",
+      "Title": "Show HN: Anna. Your people and your agents. One messenger",
+      "Url": "https://news.ycombinator.com/item?id=50818624",
+      "Project": "https://annaos.org/show"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T04:54:12Z",
+      "Title": "Show HN: CoMemor- Stop coding agents from re-debugging the same repo errors",
+      "Url": "https://news.ycombinator.com/item?id=50818566",
+      "Project": "https://comemor.tech/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T03:07:22Z",
+      "Title": "Show HN: Zero-framework 2026 US eBay fee and binary-search break-even solver",
+      "Url": "https://news.ycombinator.com/item?id=50817908",
+      "Project": "https://feeprofitcalculator.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-09T02:20:41Z",
+      "Title": "Show HN: Talking to physical eInk NFC tags as a way to steer agents calmly",
+      "Url": "https://news.ycombinator.com/item?id=50817569",
+      "Project": "https://spell.host/s/dope/"
+    }
+  ]
+}

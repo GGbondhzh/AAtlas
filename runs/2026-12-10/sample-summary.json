@@ -1,0 +1,31 @@
+{
+  "since": "2026-12-05T03:59:41.7956690+00:00",
+  "until": "2026-12-10T03:59:41.7956690+00:00",
+  "fetchedUtc": "2026-12-10T04:11:17.7965390+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "succeeded": [
+    "Show HN",
+    "HF Daily Papers",
+    "V2EX",
+    "HN",
+    "HN Broad",
+    "YouTube",
+    "Lobsters",
+    "Feeds",
+    "GitHub Trending",
+    "skills.sh Trending",
+    "Trendshift"
+  ],
+  "partial": [
+    "Reddit"
+  ],
+  "failed": [],
+  "partialNotes": [
+    "Reddit r/LocalLLaMA page 0: 响应状态代码未指示成功: 422 (Unprocessable Entity)。",
+    "Reddit r/ClaudeCode page 8: 响应状态代码未指示成功: 422 (Unprocessable Entity)。"
+  ],
+  "targeted": false,
+  "complete": false
+}

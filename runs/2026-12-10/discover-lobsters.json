@@ -1,0 +1,47 @@
+{
+  "source": "Lobsters",
+  "since": "2026-12-05T03:59:41.7956690+00:00",
+  "until": "2026-12-10T03:59:41.7956690+00:00",
+  "fetchedUtc": "2026-12-10T04:10:57.7369990+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Lobsters",
+      "TimeUtc": "2026-12-09T03:39:36Z",
+      "Title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad [18]",
+      "Url": "https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting",
+      "Project": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+    },
+    {
+      "Source": "Lobsters",
+      "TimeUtc": "2026-12-08T00:14:13Z",
+      "Title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm [20]",
+      "Url": "https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n",
+      "Project": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+    },
+    {
+      "Source": "Lobsters",
+      "TimeUtc": "2026-12-08T00:11:48Z",
+      "Title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching [18]",
+      "Url": "https://lobste.rs/s/biy6xo/understanding_is_compression_problem",
+      "Project": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+      "Snippet": "Abstract: > To discover what deep learning is missing, let’s see how far we can go with deep learning missing. > We present ALEXNOT: a minimalist experiment in pure-symbolic AI — no neural nets — to tackle ARC-AGI, > a test of fluid reasoning. AlexNot is a discrete program inductor, inspired by Glob..."
+    },
+    {
+      "Source": "Lobsters",
+      "TimeUtc": "2026-12-07T11:15:07Z",
+      "Title": "Test of 19 LLMs for compliance with AGENTS.md to stop AI-slop [1]",
+      "Url": "https://lobste.rs/s/l0g9fr/test_19_llms_for_compliance_with_agents_md",
+      "Project": "https://blog.goose.love/posts/agents-md-benchmarks/"
+    },
+    {
+      "Source": "Lobsters",
+      "TimeUtc": "2026-12-06T11:46:49Z",
+      "Title": "Intel Xe3 vs Apple M2 bfloat16 gap [23]",
+      "Url": "https://lobste.rs/s/k23mxz/intel_xe3_vs_apple_m2_bfloat16_gap",
+      "Project": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/"
+    }
+  ]
+}

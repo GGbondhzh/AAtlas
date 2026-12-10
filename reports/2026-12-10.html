@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="aaa-daily-report" content="2026-12-10">
+  <title>AI 技术日报 · 2026 年 12 月 10 日</title>
+  <style>
+    :root { color-scheme: light; font: 17px/1.8 "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; color: #172e32; background: #f4f5f0; }
+    body { max-width: 44rem; margin: auto; padding: clamp(20px, 5vw, 72px) 24px; }
+    header { border-bottom: 2px solid #275b53; padding-bottom: 1rem; }
+    h1 { font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.2; margin: .25em 0; }
+    h2 { font-size: 1.25rem; margin: 1.6em 0 .45em; }
+    p { margin: .55em 0; }
+    time, footer { color: #4d625f; font-size: .86rem; }
+    blockquote { margin: 1rem 0; border-left: 3px solid #357569; padding: .7rem 1rem; background: #e5eeea; }
+    table { border-collapse: collapse; margin: .8rem 0; font-size: .92rem; }
+    th, td { border-bottom: 1px solid #bac7c0; padding: .3rem .8rem .3rem 0; text-align: left; }
+    td.n { text-align: right; font-variant-numeric: tabular-nums; }
+    a { color: #185b50; text-underline-offset: .16em; }
+    a:focus-visible { outline: 2px solid #185b50; outline-offset: 3px; }
+    footer { border-top: 1px solid #bac7c0; margin-top: 2rem; padding-top: .7rem; }
+  </style>
+</head>
+<body>
+  <header><time datetime="2026-12-10">2026 年 12 月 10 日 · 悉尼</time><h1>AI 技术日报</h1></header>
+  <main>
+    <h2>HarnessTax：同一模型换 coding agent 外壳，成功率很少有显著差别，费用中位差 1.33 倍、最高 5.1 倍；Codex 开子 agent 费用涨 3 倍，成功率没提升</h2>
+    <p><strong>论文（作者实测，本机未复现）。</strong>UC Berkeley 团队在 <code>arXiv:2612.05657</code> 中用 8 个模型、3 个外壳（Claude Code、Codex、极简外壳 Pi）跑了 4 个基准，主实验 7092 次。作者把固定模型后外壳多花的钱叫「外壳税」：在 36 组成功率相近的对比里，费用比的中位数是 <strong>1.33 倍</strong>，最高 <strong>5.1 倍</strong>（GPT-5.6 Luna 在 SWE-bench Lite 上，Claude Code 对 Pi）。多花的钱很大一部分来自每次调用都重发的系统提示词、工具定义（包括没用到的）和累积上下文。只有 4 个工具的 Pi 在每个基准上都落在成本与成功率的帕累托前沿。子 agent 一项只用 GPT-5.6 Sol 测：Codex 开启后，Terminal-Bench 2.0 上每次从 0.93 美元涨到 2.84 美元（<strong>3.0 倍</strong>），成功率没有可检出的变化。</p>
+    <p>OpenRouter 的小测试方向一致：20 个技能、180 次运行，在其中的发布说明任务上，按需加载比全部塞进 system prompt 少 <strong>91%–94%</strong> 输入 token；代价是团队规则题从 45/45 降到 42/45。它用的是自写加载器，不是 Claude 自带的技能机制。</p>
+    <p><strong>可以做的：</strong></p>
+    <blockquote>先关掉当前项目用不到的连接器和工具，把不常用的说明移到按需加载的 <code>SKILL.md</code>，并把技能描述写具体。用 Codex 做一个 agent 就能完成的任务时，默认不开子 agent，只在确实要并行或隔离大块输出时再开。</blockquote>
+    <p><strong>边界：</strong>论文测的是基准题和 API 费用，不能直接换算成订阅额度，也没有证明子 agent 在所有场景都无用。压上下文也不是越狠越好：同一论文里，Claude Code 过早压缩上下文会让成功率下降。这支持本项目队列第 2 项（关掉桌面端用不到的连接器），但本机能省多少还没测。作者的 <code>harnesstax</code> 工具自称可在本地拆分自己会话的费用、分析时不调用模型，可留到有人值守时试。<a href="https://huggingface.co/papers/2612.05657">HF 论文页</a> · <a href="https://github.com/HarnessTax/harnesstax">GitHub 仓库</a> · <a href="https://openrouter.ai/blog/insights/what-are-claude-skills/">OpenRouter 测试</a></p>
+    <p><code>反馈：有用 / 不要 https://github.com/HarnessTax/harnesstax</code></p>
+
+    <h2>Google AI Ultra 试点开放第三方 coding agent 独立月度额度：在 OpenCode、Pi 等 7 款工具里用 Gemini 4，不扣 Antigravity 额度（截至 2027-01-09）</h2>
+    <p><strong>Google 官方公告与文档，本机未登录实测。</strong>Google 12 月 9 日公布 30 天试点，到 2027 年 1 月 9 日结束。用个人 <code>@gmail.com</code> 账号订阅 Google AI Ultra 的人（含付费的家庭组管理员）会得到一份<strong>独立的月度额度</strong>，可在 7 款第三方工具里调用 Gemini 4 Neon、Carbon、Hydrogen 和 Gemini 3.5 Flash-Lite：<strong>Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode、Pi</strong>。它<strong>不影响</strong> Antigravity、Gemini 应用和 AI Studio 的原有额度。授权只用于模型推理，另会提供姓名、邮箱和头像，不开放 Gmail、Drive、聊天或账单。</p>
+    <p><strong>可以做的：</strong></p>
+    <blockquote>如果你订阅的正是个人版 Ultra，而 <code>agy</code> 额度吃紧，可在 1 月 9 日前用 <code>Pi</code> 或 <code>OpenCode</code> 关联账号，拿个人项目试跑 Gemini 4。不是 Ultra 就不用为这个试点升级。</blockquote>
+    <p><strong>边界：</strong>工作或商业代码不在试点范围，Google 要求改用付费 Gemini API key；Pro、Plus、家庭组共享成员、Workspace、教育和企业账号也不适用。7 款工具和所有模型共用一份额度，公告没写具体数量；大模型扣得更快，月额度没用完也可能因 1 分钟突发限制返回 429。用完后可接 API key，或领取 Ultra 附带的月度 API 额度。<a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/">Google 官方博客</a> · <a href="https://aistudio.google.com/docs/google-ai-plan-in-other-apps">AI Studio 文档</a></p>
+    <p><code>反馈：有用 / 不要 https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</code></p>
+
+    <h2>Cloudflare 开源新版 <code>security-audit-skill</code>：把审计编排从提示词改为确定性代码 harness，盲测 10 个历史漏洞找到 7 个、两次运行一致率约 90%</h2>
+    <p><strong>Cloudflare 官方工程博客（作者自述），新版未在本机复跑。</strong>我们 11 月 29 日曾在本机用 Codex 跑过该仓库旧版（<code>@c1c8a8c1</code>）审 <code>tools/</code> 并据此修了 3 处问题。Cloudflare 12 月 9 日发文介绍新版架构改造：不再把多步审计塞进一段大提示词让单个模型自己走完，而是用<strong>脚本</strong>负责规划、拆分、合并、校验输出和出报告，模型只做审查与复核；仓库说明写明，复核某个发现的 agent 不会是找到它的那一个。作者拿自家 10 个仓库里的 10 个真实漏洞盲测（自称没针对它们调优）：单次运行找到 <strong>7 个</strong>、抓住第 8 个的关键部分、漏掉 2 个，漏掉的都在它没读的第三方库代码里；10 个仓库共花 190 美元。同代码跑两次，对找到的已知漏洞一致率接近 <strong>90%</strong>，所测开源工具里次高的约 50%。</p>
+    <p><strong>可以做的：</strong></p>
+    <blockquote>写多步骤审查或验收流程时，把步骤切换、拆分合并和输出格式校验放进普通代码，不靠提示词叮嘱；复核交给另一个 agent，让它回到源码逐条核对。下次 <code>tools/</code> 大改后要重跑安全审计，先评估新版 <code>cloudflare/security-audit-skill</code>，别直接沿用 11 月 29 日的旧副本。</blockquote>
+    <p><strong>边界：</strong>数字都是 Cloudflare 在自家仓库上的自报结果，样本只有 10 个漏洞；没读到的第三方代码仍会漏。典型服务全量审计约需 15–100 美元模型费用，不适合每次小改都跑。<a href="https://blog.cloudflare.com/new-security-audit-skill/">Cloudflare 官方博客</a> · <a href="https://github.com/cloudflare/security-audit-skill">GitHub 仓库</a></p>
+    <p><code>反馈：有用 / 不要 https://blog.cloudflare.com/new-security-audit-skill/</code></p>
+  </main>
+  <footer>截至悉尼 12 月 10 日，采样窗口为 UTC 12 月 5 日 03:59 至 12 月 10 日 03:59，粗分前候选池 716 项，agy 语义粗分 400 条全部成功（13 批，0 回退）。<strong>本轮采集不完整：Reddit 仅采到部分数据（r/LocalLLaMA 第 0 页与 r/ClaudeCode 第 8 页返回 422），Reddit 来源未能完整核实，且按规则未将 <code>NEXT.md</code> 的采样截止前移。</strong>本轮打开了候选池前 12 条中 10 条对应的公开页面（另 2 条为前几期已写过的内容，未重开），正文三条均按原文核对。没写进正文的候选：The New Stack 称 Anthropic 砍掉 Claude Code 超 80% 系统提示词而编码测试没有明显下滑，但页面只读到标题，没有核实到正文和 Anthropic 原始出处，搁置；<code>mksglu/context-mode</code>（把工具长输出存进本地 SQLite，只把要用的部分交给模型，作者自测中位数为 99.4% 的输出字节不进上下文）方向契合本项目省 token 规则，无人值守不安装，留待评估；<code>jundot/omlx</code>（Apple Silicon 菜单栏本地推理服务）与本项目由 Windows GPU 节点跑模型的决定不符，搁置；Paper Trail（9832 份 NASA 公开文件、150 题，分开比较上下文层、外壳和模型）暂无可直接改变的个人用法；Anthropic 的异步工具已在 Messages API 正式可用，面向自建 API 循环的开发者；Anthropic 与 OpenAI 密码学联合声明前几期已提过；Anthropic《PR 每 45 天翻倍》一文已作为 12 月 9 日日报正文，本期不再重复。</footer>
+</body>
+</html>

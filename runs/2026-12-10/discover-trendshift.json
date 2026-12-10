@@ -1,0 +1,186 @@
+{
+  "source": "Trendshift",
+  "since": "2026-12-05T03:59:41.7956690+00:00",
+  "until": "2026-12-10T03:59:41.7956690+00:00",
+  "fetchedUtc": "2026-12-10T04:11:17.7919730+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "tiann/iDroid [Trendshift #1]",
+      "Url": "https://trendshift.io/repositories/405157",
+      "Project": "https://github.com/tiann/iDroid"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "Misakago/langcore-live2d-studio: Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill) [Trendshift #2]",
+      "Url": "https://trendshift.io/repositories/404940",
+      "Project": "https://github.com/Misakago/langcore-live2d-studio"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "zed-industries/gpui: A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 [Trendshift #3]",
+      "Url": "https://trendshift.io/repositories/375054",
+      "Project": "https://github.com/zed-industries/gpui"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "XiaomingX/ai-money-maker-handbook: ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights. [Trendshift #4]",
+      "Url": "https://trendshift.io/repositories/51662",
+      "Project": "https://github.com/XiaomingX/ai-money-maker-handbook"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "bilalgursen/liquid-glass: Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics. [Trendshift #5]",
+      "Url": "https://trendshift.io/repositories/373023",
+      "Project": "https://github.com/bilalgursen/liquid-glass"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 [Trendshift #6]",
+      "Url": "https://trendshift.io/repositories/319451",
+      "Project": "https://github.com/ccch1mneyyy/dsh-Go"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "dataelement/dsh-desktop: DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版 [Trendshift #7]",
+      "Url": "https://trendshift.io/repositories/151712",
+      "Project": "https://github.com/dataelement/dsh-desktop"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "Ray-lea/Argus: 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. [Trendshift #8]",
+      "Url": "https://trendshift.io/repositories/310031",
+      "Project": "https://github.com/Ray-lea/Argus"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "KKKKhazix/khazix-skills: 数字生命卡兹克开源的 AI Skills 合集 | Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Claude Code, Codex & 40+ agents [Trendshift #9]",
+      "Url": "https://trendshift.io/repositories/26738",
+      "Project": "https://github.com/KKKKhazix/khazix-skills"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "magnitudedev/magnitude: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. [Trendshift #10]",
+      "Url": "https://trendshift.io/repositories/79752",
+      "Project": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "skuza-oss/vodka: VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza [Trendshift #11]",
+      "Url": "https://trendshift.io/repositories/405394",
+      "Project": "https://github.com/skuza-oss/vodka"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "githubnext/projections: Review code changes (without reviewing code) [Trendshift #12]",
+      "Url": "https://trendshift.io/repositories/395013",
+      "Project": "https://github.com/githubnext/projections"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "PurpleDoubleD/locally-uncensored: The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. [Trendshift #13]",
+      "Url": "https://trendshift.io/repositories/110981",
+      "Project": "https://github.com/PurpleDoubleD/locally-uncensored"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything [Trendshift #14]",
+      "Url": "https://trendshift.io/repositories/399204",
+      "Project": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "Dgkncn/g1-acq-plus: 🚨【今日更新：目前貌似只有土区 Ultra 5x 还可以开，20x 等口子都已经封堵，还在发掘中，等待新的方案出来】Google One 隐藏优惠模块 — @zixunclub [Trendshift #15]",
+      "Url": "https://trendshift.io/repositories/377666",
+      "Project": "https://github.com/Dgkncn/g1-acq-plus"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "spin311/epic-free-games-claim: Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0). [Trendshift #16]",
+      "Url": "https://trendshift.io/repositories/197999",
+      "Project": "https://github.com/spin311/epic-free-games-claim"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. [Trendshift #17]",
+      "Url": "https://trendshift.io/repositories/26256",
+      "Project": "https://github.com/stablyai/orca"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "facebookresearch/universal-brain: Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS [Trendshift #18]",
+      "Url": "https://trendshift.io/repositories/405002",
+      "Project": "https://github.com/facebookresearch/universal-brain"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. [Trendshift #19]",
+      "Url": "https://trendshift.io/repositories/358399",
+      "Project": "https://github.com/Koimsurai/Arke"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "langbot-app/LangBot: Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow [Trendshift #20]",
+      "Url": "https://trendshift.io/repositories/15848",
+      "Project": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "AtomicBot-ai/Atomic-Chat: Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. Join our Discord: https://discord.com/invite/8wGSsvmg4V [Trendshift #21]",
+      "Url": "https://trendshift.io/repositories/101337",
+      "Project": "https://github.com/AtomicBot-ai/Atomic-Chat"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "uizze/uizze: Design skills for coding agents. [Trendshift #22]",
+      "Url": "https://trendshift.io/repositories/300579",
+      "Project": "https://github.com/uizze/uizze"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "RitOnchain/awesome-claude-trading: Curated list of awesome Claude trading resources. [Trendshift #23]",
+      "Url": "https://trendshift.io/repositories/403809",
+      "Project": "https://github.com/RitOnchain/awesome-claude-trading"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "AtomicBot-ai/atomic-engine: Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install for Windows and Linux, OpenAI/Anthropic API on localhost. [Trendshift #24]",
+      "Url": "https://trendshift.io/repositories/398974",
+      "Project": "https://github.com/AtomicBot-ai/atomic-engine"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "hindsightai/hindsight: Hindsight: Agent Memory That Learns [Trendshift #25]",
+      "Url": "https://trendshift.io/repositories/15603",
+      "Project": "https://github.com/hindsightai/hindsight"
+    }
+  ]
+}

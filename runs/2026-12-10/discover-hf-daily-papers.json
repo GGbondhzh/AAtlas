@@ -1,0 +1,431 @@
+{
+  "source": "HF Daily Papers",
+  "since": "2026-12-05T03:59:41.7956690+00:00",
+  "until": "2026-12-10T03:59:41.7956690+00:00",
+  "fetchedUtc": "2026-12-10T04:00:19.5291090+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-10T00:00:00Z",
+      "Title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+      "Url": "https://huggingface.co/papers/2612.00978",
+      "Project": "https://github.com/kairos-agi/kairos32"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-10T00:00:00Z",
+      "Title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+      "Url": "https://huggingface.co/papers/2612.13082",
+      "Project": "https://github.com/qhjqhj00/OpticsLab"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-10T00:00:00Z",
+      "Title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+      "Url": "https://huggingface.co/papers/2612.13699",
+      "Project": "https://github.com/lxysl/TWMI-Bench"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-10T00:00:00Z",
+      "Title": "Exploring Visual Representations for World-Action Models",
+      "Url": "https://huggingface.co/papers/2612.12528",
+      "Project": "https://github.com/robbyant-research/VR4WAM"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-10T00:00:00Z",
+      "Title": "Coding2Anything",
+      "Url": "https://huggingface.co/papers/2612.11844",
+      "Project": "https://github.com/OpenDCAI/Coding2Anything"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-10T00:00:00Z",
+      "Title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+      "Url": "https://huggingface.co/papers/2612.13820",
+      "Project": "https://github.com/FacePhys/PsyPhys-Bench"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-10T00:00:00Z",
+      "Title": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
+      "Url": "https://huggingface.co/papers/2612.01540",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-10T00:00:00Z",
+      "Title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "Url": "https://huggingface.co/papers/2612.13678",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-10T00:00:00Z",
+      "Title": "Interactive Monitoring: Can Questioning Mitigate Misbehavior?",
+      "Url": "https://huggingface.co/papers/2611.40052",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-10T00:00:00Z",
+      "Title": "Learning Variable Length Visual Tokens for Efficient Vision Language Models",
+      "Url": "https://huggingface.co/papers/2612.06803",
+      "Project": "https://github.com/Yusen-Peng/VLVLM"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-10T00:00:00Z",
+      "Title": "ReCAST: Long-Horizon Multi-Turn Image Editing via Sequential Resampling",
+      "Url": "https://huggingface.co/papers/2612.14085",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-10T00:00:00Z",
+      "Title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+      "Url": "https://huggingface.co/papers/2612.14021",
+      "Project": "https://github.com/allenai/RobotDLSS"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-10T00:00:00Z",
+      "Title": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models",
+      "Url": "https://huggingface.co/papers/2612.14271",
+      "Project": "https://github.com/FreeGround/FreeGround"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-10T00:00:00Z",
+      "Title": "Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets",
+      "Url": "https://huggingface.co/papers/2612.14317",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-10T00:00:00Z",
+      "Title": "Effective Lead Time and Decomposition Leakage in Data-Driven Forecasts of Solar Activity Indices",
+      "Url": "https://huggingface.co/papers/2612.13495",
+      "Project": "https://github.com/tardellirs/solar-forecast-leakage"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+      "Url": "https://huggingface.co/papers/2612.09310",
+      "Project": "https://github.com/AMAP-ML/ECOS"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+      "Url": "https://huggingface.co/papers/2612.11567",
+      "Project": "https://github.com/INTOSYN/aritheia"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+      "Url": "https://huggingface.co/papers/2612.09708",
+      "Project": "https://github.com/zgcagi/ZGCM-1.5"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "Url": "https://huggingface.co/papers/2612.12838",
+      "Project": "https://github.com/aiming-lab/RSI-Exam"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+      "Url": "https://huggingface.co/papers/2612.12517",
+      "Project": "https://github.com/adventists-ai/sophon-realtime"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "Url": "https://huggingface.co/papers/2612.11712",
+      "Project": "https://github.com/dyfcalid/code-any-shape"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+      "Url": "https://huggingface.co/papers/2612.13005",
+      "Project": "https://github.com/naver-ai/metro-mesh"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "Url": "https://huggingface.co/papers/2612.00568",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
+      "Url": "https://huggingface.co/papers/2612.11880",
+      "Project": "https://github.com/VAST-AI-Research/EdenLive"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation",
+      "Url": "https://huggingface.co/papers/2612.09674",
+      "Project": "https://github.com/facebookresearch/fuxi"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+      "Url": "https://huggingface.co/papers/2612.13700",
+      "Project": "https://github.com/TaobaoTmall-AlgorithmProducts/WearAct"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "Url": "https://huggingface.co/papers/2612.13675",
+      "Project": "https://github.com/zyy182/OSCP"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+      "Url": "https://huggingface.co/papers/2612.06285",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "Url": "https://huggingface.co/papers/2612.13684",
+      "Project": "https://github.com/AmphionTeam/AmphionLive"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+      "Url": "https://huggingface.co/papers/2612.11333",
+      "Project": "https://github.com/Alexios-hub/StreamAPD"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+      "Url": "https://huggingface.co/papers/2612.11416",
+      "Project": "https://github.com/om-ai-lab/VLX-Decide"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "Improving Hybrid Attention for Efficient Autoregressive Video Generation",
+      "Url": "https://huggingface.co/papers/2612.13428",
+      "Project": "https://github.com/2en1th2/video-hybrid-attention"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+      "Url": "https://huggingface.co/papers/2612.13637",
+      "Project": "https://github.com/VisionXLab/FORGE-Bench"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "Url": "https://huggingface.co/papers/2612.05657",
+      "Project": "https://github.com/HarnessTax/harnesstax"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
+      "Url": "https://huggingface.co/papers/2612.13358",
+      "Project": "https://github.com/pacer12321/F2Edit"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+      "Url": "https://huggingface.co/papers/2612.12957",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+      "Url": "https://huggingface.co/papers/2612.10395",
+      "Project": "https://github.com/agentos-openlab/researchclaweval-arena"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+      "Url": "https://huggingface.co/papers/2612.08340",
+      "Project": "https://github.com/actava-ai/verticalexploit"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+      "Url": "https://huggingface.co/papers/2612.02290",
+      "Project": "https://github.com/CognitiveAISystems/GigaEvo-Robotics"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+      "Url": "https://huggingface.co/papers/2612.10884",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "Nanolize Code with Agents",
+      "Url": "https://huggingface.co/papers/2612.10354",
+      "Project": "https://github.com/NVlabs/nanolize"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
+      "Url": "https://huggingface.co/papers/2612.10531",
+      "Project": "https://github.com/yangruoliu/MoPlan"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
+      "Url": "https://huggingface.co/papers/2611.39809",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+      "Url": "https://huggingface.co/papers/2612.10424",
+      "Project": "https://github.com/KD-TAO/ParaOmniAgent"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection",
+      "Url": "https://huggingface.co/papers/2612.05684",
+      "Project": "https://github.com/hehaojin/Punctum"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?",
+      "Url": "https://huggingface.co/papers/2612.00957",
+      "Project": "https://github.com/RoboSimReady/code"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
+      "Url": "https://huggingface.co/papers/2612.11071",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "MIRAGE: Unlocking Proactive Video Understanding from Image Streams",
+      "Url": "https://huggingface.co/papers/2612.11602",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons",
+      "Url": "https://huggingface.co/papers/2612.10365",
+      "Project": "https://github.com/RedRoman/Omni-H3-AV"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "MoTIF: Motion, Trajectory, and Identity Factorization for Multi-Subject Video Generation",
+      "Url": "https://huggingface.co/papers/2612.10066",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+      "Url": "https://huggingface.co/papers/2612.04831",
+      "Project": "https://github.com/LongmemOS/longmemos-benchmarks"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning",
+      "Url": "https://huggingface.co/papers/2612.11154",
+      "Project": "https://github.com/VoyageWang/SAGE"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-08T00:00:00Z",
+      "Title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
+      "Url": "https://huggingface.co/papers/2612.10511",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-07T00:00:00Z",
+      "Title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "Url": "https://huggingface.co/papers/2612.04464",
+      "Project": "https://github.com/SecondAct-AI/ORGWorld"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-07T00:00:00Z",
+      "Title": "CodeV: Taming Video Generation via Agentic Coding",
+      "Url": "https://huggingface.co/papers/2612.07890",
+      "Project": "https://github.com/robingg1/CodeV"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-07T00:00:00Z",
+      "Title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+      "Url": "https://huggingface.co/papers/2612.07628",
+      "Project": "https://github.com/SNU-VGILab/pokeworld"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-07T00:00:00Z",
+      "Title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+      "Url": "https://huggingface.co/papers/2612.03822",
+      "Project": "https://github.com/OpenDCAI/GameFactory-3A"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-07T00:00:00Z",
+      "Title": "Asynchronous Agentic Poisoning",
+      "Url": "https://huggingface.co/papers/2612.06851",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-07T00:00:00Z",
+      "Title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+      "Url": "https://huggingface.co/papers/2612.06392",
+      "Project": "https://github.com/HKU-MMLab/VideoPkg"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-07T00:00:00Z",
+      "Title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "Url": "https://huggingface.co/papers/2612.07271",
+      "Project": "https://github.com/Tongyi-MAI/MobileWorld-Safety"
+    }
+  ]
+}

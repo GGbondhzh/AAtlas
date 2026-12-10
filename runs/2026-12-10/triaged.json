@@ -1,0 +1,636 @@
+{
+  "triagedUtc": "2026-12-10T04:17:52.4150550+00:00",
+  "mergedUtc": "2026-12-10T04:11:19.0059480+00:00",
+  "mode": "llm",
+  "agent": "agy",
+  "poolBeforeCap": 716,
+  "droppedBarePrereleases": 7,
+  "inputCount": 400,
+  "validCount": 400,
+  "fallbackCount": 0,
+  "chunksTotal": 13,
+  "callsMade": 13,
+  "chunksBisected": 0,
+  "chunksFailed": 0,
+  "calls": [
+    {
+      "n": 1,
+      "items": 28,
+      "sec": 27.2,
+      "exit": 0,
+      "valid": 28,
+      "ok": true
+    },
+    {
+      "n": 2,
+      "items": 31,
+      "sec": 35.6,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 3,
+      "items": 30,
+      "sec": 25.5,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 4,
+      "items": 32,
+      "sec": 29.7,
+      "exit": 0,
+      "valid": 32,
+      "ok": true
+    },
+    {
+      "n": 5,
+      "items": 35,
+      "sec": 29.4,
+      "exit": 0,
+      "valid": 35,
+      "ok": true
+    },
+    {
+      "n": 6,
+      "items": 34,
+      "sec": 29.9,
+      "exit": 0,
+      "valid": 34,
+      "ok": true
+    },
+    {
+      "n": 7,
+      "items": 31,
+      "sec": 25.0,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 8,
+      "items": 31,
+      "sec": 25.6,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 9,
+      "items": 29,
+      "sec": 27.2,
+      "exit": 0,
+      "valid": 29,
+      "ok": true
+    },
+    {
+      "n": 10,
+      "items": 35,
+      "sec": 28.9,
+      "exit": 0,
+      "valid": 35,
+      "ok": true
+    },
+    {
+      "n": 11,
+      "items": 34,
+      "sec": 38.1,
+      "exit": 0,
+      "valid": 34,
+      "ok": true
+    },
+    {
+      "n": 12,
+      "items": 35,
+      "sec": 33.8,
+      "exit": 0,
+      "valid": 35,
+      "ok": true
+    },
+    {
+      "n": 13,
+      "items": 15,
+      "sec": 23.6,
+      "exit": 0,
+      "valid": 15,
+      "ok": true
+    }
+  ],
+  "top": [
+    {
+      "Id": "T039",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Official Google pilot giving AI Ultra subscribers Gemini 4 quota in coding agents.",
+      "Entities": [
+        "Google AI Ultra",
+        "Gemini 4",
+        "OpenCode"
+      ],
+      "Key": "blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "TimeUtc": "2026-12-09T22:38:06Z",
+      "Title": "Google AI Ultra plan in eligible coding agents [76]",
+      "Snippet": "Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jtlb30g27wqyt8d2ost34n8b6",
+      "Url": "https://news.ycombinator.com/item?id=50830140",
+      "Project": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "Sources": [
+        "Feeds",
+        "HN Broad",
+        "HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T155",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Open empirical benchmark comparing 19 LLMs, agent harnesses, and context layers.",
+      "Entities": [
+        "Paper Trail"
+      ],
+      "Key": "baliseresearch.com/paper-trail",
+      "TimeUtc": "2026-12-09T23:28:15Z",
+      "Title": "Show HN: Paper Trail – Open benchmark of 19 LLMs, harnesses and context layers",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50830815",
+      "Project": "https://baliseresearch.com/paper-trail/",
+      "Sources": [
+        "Show HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T049",
+      "Track": "tool",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Cloudflare code-harness audit skill finding 7/10 blind-test vulns with 90% consistency.",
+      "Entities": [
+        "Cloudflare",
+        "security-audit-skill"
+      ],
+      "Key": "blog.cloudflare.com/new-security-audit-skill",
+      "TimeUtc": "2026-12-09T20:27:24Z",
+      "Title": "[AIHOT] Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个",
+      "Snippet": "Cloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，无需专用安全模型即可运行。盲测 10 个自家已修复漏洞找到 7 个，每次全量审计成本约 $15 到 $100，同代码两次运行一致率约 90%，高于所测开源工具的约 50%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt",
+      "Url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "Project": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T012",
+      "Track": "research",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Empirical study with code quantifying how much agent harnesses affect coding performance.",
+      "Entities": [
+        "HarnessTax"
+      ],
+      "Key": "gh:harnesstax/harnesstax",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "Snippet": "",
+      "Url": "https://huggingface.co/papers/2612.05657",
+      "Project": "https://github.com/HarnessTax/harnesstax",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T275",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Joint Anthropic/OpenAI disclosure of AI-discovered internet encryption weaknesses.",
+      "Entities": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "Key": "madrobot.blog/2026/12/05/anthropic-openai-ai-found-encryption-weaknesses",
+      "TimeUtc": "2026-12-05T18:05:47Z",
+      "Title": "Anthropic and OpenAI say their unreleased AI found weaknesses in the encryption that protects the internet [r/ClaudeAI 552]",
+      "Snippet": "News article: [https://madrobot.blog/2026/12/05/anthropic-openai-ai-found-encryption-weaknesses/](https://madrobot.blog/2026/12/05/anthropic-openai-ai-found-encryption-weaknesses/) Original statement: [https://www.anthropic.com/news/joint-statement-cryptography](https://www.anthropic.com/news/joint-statement-cryptography)",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ydo3dy/",
+      "Project": "https://madrobot.blog/2026/12/05/anthropic-openai-ai-found-encryption-weaknesses/",
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T328",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "First-party Anthropic writeup on scaling code review as PR volume doubles.",
+      "Entities": [
+        "Anthropic"
+      ],
+      "Key": "claude.dev/blog/our-prs-doubled-every-45-days",
+      "TimeUtc": "2026-12-08T23:40:43Z",
+      "Title": "Anthropic: Our PRs doubled every 45 days, here's how code review kept up [5]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50816366",
+      "Project": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "Sources": [
+        "HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T300",
+      "Track": "tool",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Apple Silicon LLM server with continuous batching and SSD caching.",
+      "Entities": [
+        "omlx"
+      ],
+      "Key": "gh:jundot/omlx",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "jundot/omlx: LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar [+1097 stars this week]",
+      "Snippet": "",
+      "Url": "https://github.com/jundot/omlx",
+      "Project": "https://github.com/jundot/omlx",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T377",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Official Google AI Ultra pilot opening subscription access to third-party coding agents.",
+      "Entities": [
+        "Google AI Ultra"
+      ],
+      "Key": "aistudio.google.com/docs/google-ai-plan-in-other-apps",
+      "TimeUtc": "2026-12-09T20:03:36Z",
+      "Title": "Google AI Ultra pilot for third-party coding agents [3]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50828029",
+      "Project": "https://aistudio.google.com/docs/google-ai-plan-in-other-apps",
+      "Sources": [
+        "HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T265",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Rigorous empirical benchmark showing 91-94% token savings with on-demand skills.",
+      "Entities": [
+        "OpenRouter",
+        "Claude Skills"
+      ],
+      "Key": "openrouter.ai/blog/insights/what-are-claude-skills",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "[AIHOT] OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token",
+      "Snippet": "OpenRouter 用 20 个技能库在 Claude Sonnet 5.5、GPT-6 Luna 和 DeepSeek V4.1 Flash 上测试 Claude Skills 的按需加载机制，180 次运行中按需加载比把全部技能放进 system prompt 减少 91% 到 94% 输入 token。 🔗 阅读原文 via AIHOT · https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi",
+      "Url": "https://openrouter.ai/blog/insights/what-are-claude-skills/",
+      "Project": "https://openrouter.ai/blog/insights/what-are-claude-skills/",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T231",
+      "Track": "tool",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Local plugin offloading coding agent tool outputs via SQLite FTS5.",
+      "Entities": [
+        "context-mode",
+        "Claude Code",
+        "Codex"
+      ],
+      "Key": "gh:mksglu/context-mode",
+      "TimeUtc": "2026-12-10T03:59:41Z",
+      "Title": "mksglu/context-mode: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. [+114 stars today]",
+      "Snippet": "",
+      "Url": "https://github.com/mksglu/context-mode",
+      "Project": "https://github.com/mksglu/context-mode",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T222",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Anthropic launches async tools in Messages API and Claude Managed Agents.",
+      "Entities": [
+        "Anthropic",
+        "Claude",
+        "Messages API"
+      ],
+      "Key": "claude.com/blog/async-tools",
+      "TimeUtc": "2026-12-09T00:00:00Z",
+      "Title": "[AIHOT] Anthropic 在 Messages API 推出异步工具，Claude 等待工具时可持续工作",
+      "Snippet": "Anthropic 发布异步工具（async tools），在 Messages API 正式可用，Claude Managed Agents（公测）中也支持。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ovxoycyqk19dgpxctzeitg4ft",
+      "Url": "https://claude.com/blog/async-tools",
+      "Project": "https://claude.com/blog/async-tools",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T158",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Empirical finding showing 80% system prompt cut without coding regression.",
+      "Entities": [
+        "Anthropic",
+        "Claude Code"
+      ],
+      "Key": "thenewstack.io/anthropic-claude-harness-audit",
+      "TimeUtc": "2026-12-08T22:43:57Z",
+      "Title": "Anthropic cut over 80% of Claude Code’s system prompt without a measurable drop on coding tests [r/ClaudeCode 585]",
+      "Snippet": "",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ygajmw/",
+      "Project": "https://thenewstack.io/anthropic-claude-harness-audit/",
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    }
+  ],
+  "crossSourceEntities": [
+    {
+      "entity": "codex",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "reddit",
+        "trendshift",
+        "v2ex",
+        "youtube"
+      ],
+      "platformCount": 7
+    },
+    {
+      "entity": "claude code",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "reddit",
+        "trendshift",
+        "youtube"
+      ],
+      "platformCount": 6
+    },
+    {
+      "entity": "anthropic",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 4
+    },
+    {
+      "entity": "claude",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 4
+    },
+    {
+      "entity": "mcp",
+      "platforms": [
+        "github",
+        "hn",
+        "v2ex",
+        "youtube"
+      ],
+      "platformCount": 4
+    },
+    {
+      "entity": "openai",
+      "platforms": [
+        "feeds",
+        "hn",
+        "reddit",
+        "youtube"
+      ],
+      "platformCount": 4
+    },
+    {
+      "entity": "antigravity",
+      "platforms": [
+        "hn",
+        "reddit",
+        "v2ex"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "gemini 4",
+      "platforms": [
+        "feeds",
+        "hn",
+        "youtube"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "meta",
+      "platforms": [
+        "github",
+        "hn",
+        "trendshift"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "microsoft",
+      "platforms": [
+        "feeds",
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "opencode",
+      "platforms": [
+        "feeds",
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "ai studio",
+      "platforms": [
+        "reddit",
+        "youtube"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "amazon",
+      "platforms": [
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "celesketch",
+      "platforms": [
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "chatgpt",
+      "platforms": [
+        "feeds",
+        "v2ex"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "cursor",
+      "platforms": [
+        "github",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "gemini",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "google ai ultra",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "hermes",
+      "platforms": [
+        "hn",
+        "v2ex"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "hindsight",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "hugging face",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "langbot",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "locally-uncensored",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "nanolize",
+      "platforms": [
+        "hf",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "nvidia",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "orca",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "universal brain model",
+      "platforms": [
+        "hn",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "yeet",
+      "platforms": [
+        "hn",
+        "v2ex"
+      ],
+      "platformCount": 2
+    }
+  ],
+  "suspiciousInstructions": []
+}

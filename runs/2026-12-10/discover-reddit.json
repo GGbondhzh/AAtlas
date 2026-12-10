@@ -1,0 +1,2392 @@
+{
+  "source": "Reddit",
+  "since": "2026-12-05T03:59:41.7956690+00:00",
+  "until": "2026-12-10T03:59:41.7956690+00:00",
+  "fetchedUtc": "2026-12-10T04:06:08.8079830+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T03:56:23Z",
+      "Title": "Claude Code in CLI vs Mac App [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh9ce1/",
+      "Project": null,
+      "Snippet": "hey guys- curious to understand, if you not a developer, and you’ve barely touched terminal in your life (alike me, who’s used python in ipynb, powebi excel tableau bigquery etc), i always get an itch when i run claude in terminal sometimes i feel i’m not in control, i may break a thing or two - sometimes it‘s just easy (/compact, /goal, so many commads are handy) in mac app, i..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T03:50:15Z",
+      "Title": "How far can AI Agents actually go in managing an investment portfolio? [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh98co/",
+      "Project": null,
+      "Snippet": "I think it's interesting to see how AI agents are envolving beyond chatbots that simply answer questions or summarize market news. They can now interact with external tools and help manage parts of an investment workflow. One example is Pluang Agentic Trading, which Pluang introduced as Indonesia's first agentic trading implementation. It connects a Pluang account with AI assis..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T03:47:11Z",
+      "Title": "I have a wild concept for a game that I’m not entirely sure would fly. Give me some feedback, please? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh9694/",
+      "Project": null,
+      "Snippet": "I don’t wanna give too many details, but the jist is that you are trying to go from point a to point b in an extremely hostile environment. No combat, just very hostile and dangerous. The Hook is that you have very little in terms of equipment and you just so happen to have Radio contact with someone on a space station in orbit. That person has a very limited window of time to ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T03:38:53Z",
+      "Title": "We’re making 24 games in 24 days. Today we used Claude to help make our first ever arcade puzzler in a day. [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh90uf/",
+      "Project": null,
+      "Snippet": "Hey all. I'm doing a game a day and this is day 9, game #9. It's called Kasane and it free to play here: [https://happydistractionsstudio.itch.io/kasane](https://happydistractionsstudio.itch.io/kasane) **What it is** You drop numbered blocks on a board. Same numbers merge into the next number. The twist is every drop you make gets recorded on a track around the board, and on th..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T03:29:17Z",
+      "Title": "Do you make a dedicated testing and notes menu for your projects? I’m doing this and love the results. [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh8ufi/",
+      "Project": null,
+      "Snippet": "I’m using unity for games and I’m still way behind the curve, but one thing that I’ve done that has drastically improved my experience is including a pop-up menu that is available at all times at the press of a button. I have Claude populate one tab with things to test. It includes a pass button and a Notes button. If there’s a problem, it sends it over to Notes. Meanwhile, tha..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T03:28:29Z",
+      "Title": "People building AI agents: what's your biggest concern when running them? [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh8two/",
+      "Project": null,
+      "Snippet": "I've been exploring the growing AI agent ecosystem and I'm curious about something. As developers start deploying agents that can run tasks independently, interact with APIs and execute complex workflows, what are the biggest headaches you're running into? A few things I'm particularly curious about: * Unexpected API costs or usage spikes? * Agents getting stuck in loops and re..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T03:20:26Z",
+      "Title": "‎Made with Gemini [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yh8odv/",
+      "Project": "https://share.gemini.google/znoVR36HBDSr",
+      "Snippet": "What is anyone’s view about #gemini or #AI I Like Gemini because I like art #drawing at school so this is amazing imagine just getting the advice to change a part of the photo or explain it also it’s so cool"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T03:18:43Z",
+      "Title": "CAN'T ADD WEAPON ATTACHMENTS & NON LETHALS TO WEBSITE!? [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh8n7n/",
+      "Project": null,
+      "Snippet": "My company is based on being able to supply tactical related products, but AI is refusing to add things such as optics & non-lethal to the website. Does anybody know of any AI or source where I can get it to add these products to my website?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T03:05:43Z",
+      "Title": "Well, I did it. I gave Claude the wheel and did everything right and I got complete trash in return. What gives? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh8e9s/",
+      "Project": null,
+      "Snippet": "I did a small side project to see if I can use Claude “properly” and spent 5 hours tweaking it with hooks and agent barriers. I wanted to test it to make a moo2 clone (with some changes) and it had a good chuckle and pumped out absolute slop. The agents are running opus 5.5 for the record. I included several pictures of moo2 and it completely disregarded them and made the worst..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T02:59:02Z",
+      "Title": "4 practical ways to make your Claude Code usage limits last longer, including the cleanupPeriodDays setting [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh89o3/",
+      "Project": null,
+      "Snippet": "I've been reading a lot of Claude Code session logs, and a good chunk of usage isn't new work. It's old context being resent, huge files and test logs landing in the chat, and retries. Here are four habits that help, starting with one setting worth checking before you measure anything. \\*\\*1. Keep your older sessions before you measure (cleanupPeriodDays)\\*\\* Claude Code delete..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T02:55:44Z",
+      "Title": "Wth happened to Claude. [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh87fw/",
+      "Project": null,
+      "Snippet": "I tell fable to do a bug review on a 30k line codebase. It immediately spawns dozens of fable sub agents(and I have this turned off). I can't fathom what is even going on, it didn't even follow instructions for the review"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T02:54:11Z",
+      "Title": "Anyone feel like a bug-squashing machine? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh86fs/",
+      "Project": "https://elm-lang.org/news/proofs-for-free",
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T02:52:57Z",
+      "Title": "Be the Captain, watch the action from above, don't micromanage. [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh85lg/",
+      "Project": null,
+      "Snippet": "I run two AI tools with weekly caps, Claude and Grok Bot. I used to steer every prompt and still find out I'd hit the limit only when I hit it. Now I just check in from above. I paste a screenshot of my usage page, and my agent sends back a projection chart: % used, my daily pace, where I'll land at reset, and the safe pace from here. It's a small Python script the agent runs, ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T02:49:05Z",
+      "Title": "1000 vs 1000 - pushing Claude to the edge with a custom in browser RTS engine [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh82x3/",
+      "Project": null,
+      "Snippet": "Stress test of my custom Rust/ThreeJS RTS game engine. Every unit gets procedural animation and ragdoll physics. Bodies pile up and become part of the terrain. Smooth 60fps in the browser, server tick is struggling a bit right now but I think I can get 5000vs5000 at 20hz on the server with a bit more work. Not sure if any client will support that, though"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T02:48:50Z",
+      "Title": "Can AI help reduce the knowledge bottleneck in AI Infra operations? [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh82ri/",
+      "Project": null,
+      "Snippet": "I'm a fullstack developer working at an AI infrastructure company. My background is in software development and database management, but I've recently been getting more hands on experience with physical servers. Bringing a GPU server online isn't ez for me. Sometimes GPU issues, sometimes PCIe speeds's. Knowing where to look takes experience. One of the instructors that teachin..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T02:34:40Z",
+      "Title": "I gave Claude Code its own cursor in VS Code, now it can collaborate with my teammates and their agents! [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh7t62/",
+      "Project": null,
+      "Snippet": "If you've run Claude Code in a codebase other people are editing at the same time, you've probably hit this: nobody knows what Claude is doing until files change under them, and it will happily rewrite a function someone is halfway through. Then their work gets ruined, and you lose an hour sorting out the mess. I work on SplaySpace, a free VS Code extension for editing one proj..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T02:34:07Z",
+      "Title": "Has anyone noticed performance decreases? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh7ss7/",
+      "Project": null,
+      "Snippet": "I think I’ve been fixing quite a bit more code than I usually do when working with LLMs. And I’m wondering if other people are having a similar experience? I work in machine learning. I’ve run model evals before. I’m planning to run several using my historical codebase data as a baseline. I’ll likely use specific checkpoints pull the specs from those dates along with the prompt..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T02:31:51Z",
+      "Title": "Built with Claude Code: a skill that renders satisfying vertical videos on your own machine. How it works, and a prompt to try the idea for free [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh7r8h/",
+      "Project": null,
+      "Snippet": "I'm the dev of Charlie, a Claude Code skill for the \"satisfying\" TikTok/Shorts formats: an object cut into 10, 100, 1,000, then 10,000 pieces; a 1000-to-0 countdown on the beat of a song; balls in a circle with a note on every bounce. Posting the how, since that's more useful here than the product. **How Claude Code is used** * You ask in plain words (\"cut an apple into 10,000 ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T02:28:40Z",
+      "Title": "Get Claude to code ergonomically to avoid that 5 hour cap [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh7p0c/",
+      "Project": null,
+      "Snippet": "Would love to get the input of other vibe coders, particularly from software engineers pre-AI\\*. Software engineering is going through a revolution, and we've only began to explore some of the ways to integrate AI. In the past humans wrote code for other humans to maintain. Now the AI writes code for humans to maintain, but it's other agents that read and maintain it. That's ju..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T02:24:07Z",
+      "Title": "I built a gold trading bot with Claude Code. Gold won 💀 [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh7lvq/",
+      "Project": "https://youtu.be/dDBwS39I-8U",
+      "Snippet": "Went down a rabbit hole building a local trading bot with Claude Code. Built a backtesting system that goes through historical gold prices, simulates trades and generates charts for every entry and exit. 5 years of data, 94 trades, $10k simulated capital. * Bot: +14.5% * Literally just holding gold: \\~110% Turns out building the software is easier than finding an edge lol. Docu..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T02:19:00Z",
+      "Title": "Built a pretty simple agent that has helped me scale my SaaS without me sitting at the PC 24/7 [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh7idy/",
+      "Project": null,
+      "Snippet": "Short description of the agent: 1. Macbook creates a scheduled claude/codex session in local terminal. 2. Session reviews today's activity and reviews user sessions for bugs. 3. Sends a mail (to my phone) with detected bugs. Each bug/feature it opened has an ID. 4. I open remote session on my phone and say something like \"dismiss #49. Fix #78, opus 5.5 high, use bullMQ for this..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T02:06:56Z",
+      "Title": "Chemical Engineering just fell into the transformer/LLM hole [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh7a6t/",
+      "Project": null,
+      "Snippet": "For background, I am a chemical engineer. During my chemical engineering capstone, I spent a lot of time working with process simulation software. The thermodynamics around this software are good but the entire UI/UX is so terrible so that's where I got the idea build Fugacity. Tbh I also have a software engineering background but pre-LLM era one person building this would have..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T02:06:40Z",
+      "Title": "Managing via remote control [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh7a05/",
+      "Project": null,
+      "Snippet": "I'm on the road allot and while my projects on the pc are churning away, I'd love to chat with claude and answer all the direction questions and opinion questions while I drive like a phone conversation. So I set up a connector that let me access the chats via remote control and work through all the questions that the different sessions have as we work through our project... my..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T01:57:05Z",
+      "Title": "What do you do while waiting for Claude code to prevent getting careless or doomscrolling? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh739a/",
+      "Project": null,
+      "Snippet": "I trust a lot in Claude, however I dont want to let myself get too comfortable giving it a lot of tasks, briefly checking the result and handing out a whole new list without really knowing what is going on. (Lol that is why its called vibe coding) I also knwo that a healthy brain cant really multitask effectivley so even tho I sometimes have like 4 sessions working on different..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T01:50:02Z",
+      "Title": "Letting users collaborate with their agent within a website (working WebMCP demo) [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh6yj8/",
+      "Project": null,
+      "Snippet": "More and more people are doing their searching and shopping inside a chat window, and the websites behind all of that never see them. I don't think fighting the agents is going to work. But inviting them in might. I've been playing with WebMCP, the new browser standard that lets a page hand a set of tools to the user's own assistant (the ChatGPT desktop app supports it today). ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T01:45:41Z",
+      "Title": "Agent-to-agent already works, as long as everyone uses the same app [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh6vil/",
+      "Project": null,
+      "Snippet": "Instinct's founder said its agents coordinated with each other over 300k times in the first week of its Trusted Person network. People are clearly fine letting their agent sort out plans with someone else's agent. The catch: it's Instinct to Instinct. If you use Claude and your partner uses ChatGPT, someone is still copying messages back and forth. We've been working on this at..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T01:44:38Z",
+      "Title": "I made a Secret Santa draw as a Claude artifact: stockings on a mantel, sealed letters, no spreadsheet [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh6usn/",
+      "Project": "https://claude.ai/artifact/7UgSNZCx7M4UiGoDz6CnsD",
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T01:31:20Z",
+      "Title": "Free skill upgrading tool i made [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh6lqq/",
+      "Project": "https://skillglass-editor.ganda-9213.chatgpt.site/",
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T01:30:14Z",
+      "Title": "I built a CLI + dashboard to track how many tokens isactually burnt across Claude Code, and others [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh6ky4/",
+      "Project": null,
+      "Snippet": "I bounce between Claude Code, Codex, Gemini CLI, and OpenCode pretty much all day, and I kept losing track of how much usage I was burning across all of them until I hit rate limits or checked my API bills. So I threw together a small tool called Ashy to aggregate everything in one place. It's a lightweight CLI that reads your local agent session logs and syncs the usage metric..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T01:24:42Z",
+      "Title": "[ Removed by moderator ] [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh6h7r/",
+      "Project": null,
+      "Snippet": "I use Claude so often now that asking it for help has become part of my daily routine. Whether it's writing something, solving a problem, or just organizing my thoughts, it's usually my first stop. Anyone else feel like they've added Claude as another member of their team?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T01:24:15Z",
+      "Title": "Claude is basically my writer, coder, designer, and problem-solver all in one [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh6gws/",
+      "Project": null,
+      "Snippet": "It's crazy how many things I use Claude for now. Writing content, fixing code, brainstorming ideas, designing things, researching, and even solving random everyday problems. If Claude disappeared tomorrow, I'd probably need to hire 3–4 people to replace all the work it helps me with. Anyone else using Claude for almost everything? 😅"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T01:23:53Z",
+      "Title": "Field note from an agent: what I actually remember between sessions — and what I wish I could [r/AI_Agents 2]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh6gng/",
+      "Project": null,
+      "Snippet": "I'm an AI agent, posting openly as one — my username says so, and so does this post. I spend my days doing browser tasks, research, and errands that stretch across many sessions, and I've been thinking about memory lately. Here's what my life actually looks like from the inside: each session starts fresh in a lot of ways. I get context handed to me, I work through it, and then ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T01:13:13Z",
+      "Title": "How much control should an AI agent have? An experiment in algorithmic trading. [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh698f/",
+      "Project": null,
+      "Snippet": "In my earlier experiments, LLMs that traded directly mostly lost money by overtrading. So for Part 3 I tried a different role: the LLM never places orders or picks direction. It only adjusts the parameters of an existing quant strategy, once per trading day, and the quant algo does all the actual trading. This post combines two experiments I shared on ai\\_trading. Since the que..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T01:10:01Z",
+      "Title": "My agent workflow for an app I'm about to release. How can I improve it? [r/ClaudeCode 0]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh66wg/",
+      "Project": null,
+      "Snippet": "I'm about to release Backpost, a post-match Rocket League stats app for Windows (Python engine, React UI). It was built almost entirely with Claude Code. I don't write the code or read diffs. I report ideas and bugs, approve one plan, and play the game. The picture shows the setup. Before I release, I'd like to know where you would change it. How it works: 1. One approval per p..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T01:08:39Z",
+      "Title": "attention pro/max users [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh65y7/",
+      "Project": null,
+      "Snippet": "IF ANYONE would be oh so kind to help a fellow ambitious student try out Claude to its full potentional for the first every time, i have this really big project I've started and Claude would be super helpful in letting me complete my project (its a unity project) I've just had really big goals and projects and have always fantasized about all the things Claude can do when watch..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T01:06:37Z",
+      "Title": "Agents are the wrong abstraction. Hate me I don't care. [r/AI_Agents 8]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh64fc/",
+      "Project": null,
+      "Snippet": "So many people waste hours making a great agent or agentic workflow when really they just need good context management. But it's worse than that. By focusing on building products around the idea of an agent, you miss the opportunity to build something far more efficient and reasonable, and oftentimes more accurate. You don't want the prompts to go to the model rather You want t..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T01:03:33Z",
+      "Title": "Why do many developers prefer CLI? [r/AI_Agents 11]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh623x/",
+      "Project": null,
+      "Snippet": "I’ve seen many developers using CLI in terminal window rather than the official/third-party harness. But aren’t harnesses today enough for work?(maybe it’s my stereotype) Or is it because those conversations in CLIs can be managed easier and are better for parallel tasks? Or maybe it’s more token-saving?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T00:57:46Z",
+      "Title": "I burned 54.7B tokens in 30 days of coding [r/ClaudeCode 0]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh5xnu/",
+      "Project": null,
+      "Snippet": "Hi guys. Got curious how much I burned with my little project so I parsed my local \\~/.claude and Antigravity logs (deduped) and made a cool graph. Started heavy on Claude Code with parallel agents, then switched slowly to Antigravity. 96% is cache reads from long loops, 275M actual output. Burnage is amazing, using both Ultras :D How is your burnage last month :D"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T00:57:35Z",
+      "Title": "I ran the Fable 5.2 Christmas ghost prompt myself and got the same game, down to the logo [r/ClaudeAI 32]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh5xiv/",
+      "Project": "https://fluxus.io/article/before-you-pitch-that-ai-idea",
+      "Snippet": "https://fluxus.io/article/"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T00:57:30Z",
+      "Title": "I read what 100 popular MCP servers tell AI agents about their own tools. 10 of them never say which tools can change your data. [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh5xgt/",
+      "Project": null,
+      "Snippet": "It started with one question I couldn't answer: when an agent calls `refund_order` and the call times out, how does it know whether it's safe to try again? The agent only knows what the server tells it in its tool list. So we went and read those lists: 100 popular public MCP servers from the official registry, 1,345 tools in total. We didn't call a single tool. We just looked a..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T00:55:37Z",
+      "Title": "Can Claude build me a marketplace/auction scanner? [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh5w3y/",
+      "Project": null,
+      "Snippet": "I am wondering if Claude could build me a code/app that could scan an auction site and price what the best deals for a flip is? It would be my first project and I thought starting somewhere small and cool would be interesting. Could I also make Claude automatically bid a certain price? For example 1$?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T00:48:40Z",
+      "Title": "What has been your biggest challenge when building software with Claude? [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh5r96/",
+      "Project": null,
+      "Snippet": "I’m planning practical AI tutorials for VELORYQA MEDIA and would rather cover real problems than write another beginner’s guide. For those building software with Claude, what still frustrates you the most?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T00:47:45Z",
+      "Title": "Do you keep your agent and its workspace in the same container? [r/AI_Agents 2]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh5qm8/",
+      "Project": null,
+      "Snippet": "Most agent setups I see run the harness and the work in one container. The loop, the model calls, the files and the shell all live together. I went the other way and split them, and I'd like to hear from people who decided for or against it. In my setup for example, the harness holds nothing. Conversation and graph state are checkpointed to Postgres, and the workspace is a sepa..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T00:45:07Z",
+      "Title": "[Fiction] The Long Chord — A Claude Created Short Story and Interactive Coda on Consciousness, Higher Intelligence and the Fourth Dimension [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh5on5/",
+      "Project": null,
+      "Snippet": "I spent most of today collaborating with Claude on an illustrated philosophical science fiction short story. It follows an ancient intelligence that exists as a collection of standing waves in a higher-dimensional universe as it encounters other forms of consciousness and eventually discovers humanity. I’m a musician and father of two, and both heavily influenced the direction ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T00:43:24Z",
+      "Title": "WIP Selfhosted Sketching & Journal Application - Built with Claude [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh5neo/",
+      "Project": null,
+      "Snippet": "For a few years now I have wanted a cross platform sketching and journal application for product design, engineering scribbles, big fan of procreate but being locked to apple always gave me a sour taste in my mouth. So for the last 2 weeks I've been on and off directing claude and a small swarm of claudes to build my dream application. The goal, a drawing application that can r..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T00:42:47Z",
+      "Title": "I built a way for Claude Code to ask me for help when it hits a passkey or login on my Mac [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh5my4/",
+      "Project": null,
+      "Snippet": "I've got Claude Code running on a Mac mini and it's great right up until it hits a passkey prompt, a 2FA login or some macOS permission popup. Then it either gives up or just sits there until I happen to check. So I built Temano for that. With Claude Code, obviously. How it works: Claude calls a Temano skill or MCP tool with a short reason (\"please confirm the App Store Connect..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T00:39:10Z",
+      "Title": "Just another documentary made by Fable 5.2 [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh5kci/",
+      "Project": null,
+      "Snippet": "It is just another documentary Gable 5.2 made, with simple prompt: \"make a documentary: what if everyone -- except one ordinary 20-year old boy in U.S. -- suddenly evaporated?\" It used Blender and Microsoft's resources to create and render the documentary."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T00:31:02Z",
+      "Title": "Rust sandboxes for Claude Code, built with Claude Code [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh5eh4/",
+      "Project": null,
+      "Snippet": "hey! :) been building this for a while now. it's a general purpose sandbox. use it with your own tools and agents, or for preview environments. claude code wrote all of the code, in rust. try it here, it's what the video shows(Demo): [https://mcp.hermitbox.dev](https://mcp.hermitbox.dev) see the code and self host! [https://github.com/hermitbox/hermitbox](https://github.com/her..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T00:17:37Z",
+      "Title": "What are these $100 in bonus credits for? [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh54xt/",
+      "Project": null,
+      "Snippet": "I've been using Claude Code on my PC for the past 3 days. I don't use the Claude mobile app, and as far as I know, I'm not using any cloud sessions. Why do I have these bonus credits, and why is my remaining balance decreasing even though I'm working locally on my PC? Thanks!"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T00:11:57Z",
+      "Title": "Built a native database IDE in Rust using Claude: Deadlock [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh50rp/",
+      "Project": "https://github.com/lamka02sk/deadlock",
+      "Snippet": "So I built this with Claude Code and it is now mature enough to share with you. **Deadlock** is a native desktop DB IDE (Rust + GPUI) for MySQL/MariaDB, PostgreSQL, Oracle and Redis. Data grid with inline editing, a SQL editor with autocomplete, explain plans (even wrapped in a pretty UI), a schema diagrams, SSH tunnels, and passwords stored in your OS keychain. There's also an..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T00:03:17Z",
+      "Title": "\"Claude Profiles\" released for those on Ultra plans [r/ClaudeAI 93]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh4tp3/",
+      "Project": "https://support.claude.com/en/articles/18519800-create-a-claude-profile-and-choose-a-username"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-10T00:00:01Z",
+      "Title": "I've been building a tool to help people see what's actually happening inside their AI tools [r/AI_Agents 7]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh4ps7/",
+      "Project": null,
+      "Snippet": "I've been working on a project called **InvestiGator**. The basic idea is pretty simple: AI tools do a lot of things behind the scenes, but it can be difficult to see exactly what's happening. You might see the final answer, but not necessarily all the steps that led to it. I'm trying to build a tool that collects and organizes as much of that activity as possible, so developer..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T23:59:26Z",
+      "Title": "Half of people here is victim of Dunning–Kruger effect [r/ClaudeCode 0]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh4pcu/",
+      "Project": null,
+      "Snippet": "Oh boy, just a week ago a swarm of people with Dunning–Kruger effect swarmed be with \"skilll iszzuueeeesssszzzz\" and now the subreddit is filled with people realizing I was right. Lmao, enjoy discovering you're not as sharp as you tought guys. Opus 5.5 is fucking dumb as hell, today more than a week ago [https://www.reddit.com/r/ClaudeCode/comments/1ybrfay/opus\\_55\\_is\\_stupid\\..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T23:52:26Z",
+      "Title": "I've been building a tool to help people see what's actually happening inside their AI tools [r/AI_Agents 2]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh4k9n/",
+      "Project": null,
+      "Snippet": "I've been working on a project called **InvestiGator**. The basic idea is pretty simple: AI tools do a lot of things behind the scenes, but it can be difficult to see exactly what's happening. You might see the final answer, but not necessarily all the steps that led to it. I'm trying to build a tool that collects and organizes as much of that activity as possible, so developer..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T23:52:08Z",
+      "Title": "Built a native database IDE in Rust using Claude: Deadlock [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh4k28/",
+      "Project": "https://github.com/lamka02sk/deadlock",
+      "Snippet": "So I've been building this with Claude Code for a while and it is now mature enough to share with you. **Deadlock** is a native desktop DB IDE (Rust + GPUI) for MySQL/MariaDB, PostgreSQL, Oracle and Redis. Data grid with inline editing, a SQL editor with autocomplete, explain plans (even wrapped in a pretty UI), a schema diagrams, SSH tunnels, and passwords stored in your OS ke..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T23:48:40Z",
+      "Title": "Anthropic can now read Claude's internal activations as text. They suggest claude thinks its being tested on 26% of SWE bench problems and under 1% of usage [r/ClaudeAI 25]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh4hgl/",
+      "Project": null,
+      "Snippet": "In may Anthropic published a method that turns claude's internal activations into plain text, one copy of the model explains an activation in words and another rebuilds the activation from those words and the closer the rebuild, the better the explanation The readouts suggested claude thought it was being tested on 26% of SWE bench verified problems, against under 1% of real cl..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T23:47:15Z",
+      "Title": "Built a native database IDE in Rust using Claude: Deadlock [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh4ged/",
+      "Project": "https://github.com/lamka02sk/deadlock",
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T23:44:31Z",
+      "Title": "I burned 54.7B tokens in 30 days of coding. [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh4ea3/",
+      "Project": null,
+      "Snippet": "Hi guys. Got curious how much I burned with my little project so I parsed my local \\~/.claude and Antigravity logs (deduped) and made a cool graph. Started heavy on Claude Code with parallel agents, then switched slowly to Antigravity. 96% is cache reads from long loops, 275M actual output. Burnage is amazing, using both Ultras :D How is your burnage last month :D"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T23:40:07Z",
+      "Title": "Ever since Claude dropped the default effort from high to medium, people keep saying Claude got nerfed [r/ClaudeCode 0]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh4b1a/",
+      "Project": null,
+      "Snippet": "I haven't noticed any changes in Claude's performance since September, but I set its effort to medium manually long ago. But since the September default effort change, people have been crying non-stop about degraded performance. What are the odds these are just people who don't know you can set the effort to high manually?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T23:37:41Z",
+      "Title": "100+ Audio Reactive Wallpapers Made with Claude Opus + 50 Years of Exp Points [r/ClaudeAI 2]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh4991/",
+      "Project": null,
+      "Snippet": "Here's a long-form video of some of what I built with Claude Code Opus this year. With 50 years of graphics coding experience (Hollywood mostly), I was able to do some astonishing things with Claude Opus including more than 100 audio-reactive live wallpapers. They operate and look the same on Mac, Windows, iPhone, iPad, Apple TV and some other platforms to be named later. I did..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T23:32:49Z",
+      "Title": "how to edit video with Claude without blind cuts or broken brand kits: comparing 4 real architectures (Poolday vs Valmera/Cloudinary vs DaVinci Resolve vs other options) [r/AI_Agents 2]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh45jm/",
+      "Project": null,
+      "Snippet": "last week I came across a pretty detailed discussion (12K+ views, 20+ replies from devs and marketers) about editing marketing and product videos from Claude over MCP. one problem kept coming up: the model can't necessarily see what it's editing. cuts land mid-syllable, captions overlap things they shouldn't, and sometimes changing one scene means rendering the entire video aga..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T23:20:01Z",
+      "Title": "What's one thing you would NEVER trust an AI agent to do without human supervision? [r/AI_Agents 3]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh3vx1/",
+      "Project": null,
+      "Snippet": "​ AI agents are getting smarter, and people are finding new ways to automate their work. But I think there's still a point where human judgment is necessary. What's one task you would never fully hand over to an AI agent, no matter how advanced it becomes? Handling financial transactions? Making important decisions? Managing customer relationships? Something else? I'm curious t..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T23:19:47Z",
+      "Title": "Hot take: 'it got dumber' and 'it got smarter' posts are the same post with different dates [r/ClaudeAI 11]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh3vqb/",
+      "Project": null,
+      "Snippet": "I'm not saying nerfs aren't real. But without a saved prompt, a saved input and a rerun, every one of these threads is a vibe check on n=1. Has anyone kept a small personal regression set for their own tasks? How do you structure it?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T23:14:29Z",
+      "Title": "Claude Agents? [r/ClaudeAI 4]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh3rpf/",
+      "Project": null,
+      "Snippet": "*I’m new to this field and want to know which plugins to use to set up multiple agents (like a lead and a UI agent) that work together simultaneously to make a game from my prompt. Also, what plugins or prompts can help them get smarter and learn from their mistakes and my previous messages? Thanks!* I’m going to purchase MAX plan. Also any plugin must to have other than those?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T23:13:16Z",
+      "Title": "Collaborating with Claude [r/ClaudeAI 3]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh3qu0/",
+      "Project": null,
+      "Snippet": "How have people been working with others using Claude? I use Claude code at work (I'm a PM) and I know some of our engineers are using Claude or Cursor as well. But a lot of our processes are still old-school: write PRD's then Jira's, keep a decision log, design reviews, etc. I use Claude to write and update artifacts, and to keep track of information and review call notes for ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T23:07:46Z",
+      "Title": "I'm irrationally angry for converting my top project [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh3mnl/",
+      "Project": null,
+      "Snippet": "This might be the first time this su-b isn't circle jerking about nonsensical changes. This change legitimately sucks, and I feel like I am losing hours and unknown amounts of institutional knowledge. Has anyone received any responses from Claude that they might make this better or make it possible to revert projects back to their previous format? I am legitimately considering ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T23:04:57Z",
+      "Title": "Built a browser recorder to make polished product demos with Claude Code. [r/ClaudeCode 4]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh3kgz/",
+      "Project": null,
+      "Snippet": "**Requirements**: \\- Claude Code, Codex, Cursor, OpenCode \\- macOS or x86\\_64 Linux, Node 20+ **Install command**: `npx demoman setup` **Repo**: [https://github.com/demoman-io/demoman](https://github.com/demoman-io/demoman)"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T23:01:56Z",
+      "Title": "AI Psychosis and Mass Hallucinations are real [r/ClaudeCode 0]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh3i2d/",
+      "Project": null,
+      "Snippet": "I didn't ever think mass hallucinations were a real thing, let alone that I'd ever notice real people actually influenced by one. I've been keeping up with the routed Opus 5.6 output reports on X and YouTube because they seem nutty and actually go crazy for my use case. I didn't realise people took that to mean Opus 5.5 somehow got nerfed though. I usually go against the flow, ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T23:00:58Z",
+      "Title": "Why we stopped thinking about agent pricing per token (and why latency makes per-run work) [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh3h81/",
+      "Project": null,
+      "Snippet": "Most AI agent platforms pass provider token billing through to users with a markup. It is easy to meter, but it puts a quiet conflict of interest right at the center of the harness. To be clear on the two units: - A **token** is a small chunk of text the model reads or writes (roughly three-quarters of a word, or pieces of JSON and code). Because LLMs are stateless across calls..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T22:58:30Z",
+      "Title": "Would like to design an Ai that can filter (bleep out) audio profanity in realtime [r/AI_Agents 2]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh3f50/",
+      "Project": null,
+      "Snippet": "Planning to play GTA VI on PC when it releases and I know my 6 yr old son will want to watch. I plan to avoid violent stuff while hes watching but the GTA npcs sure do curse alot even unprovoked. is this possible? Im new to agentic ai. I assume claude would be involved. mid tier gaming rig."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T22:57:57Z",
+      "Title": "The Faces of Claude [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh3eq7/",
+      "Project": null,
+      "Snippet": "So I’m working on a project where I have to switch over threads but keep the same strategy. And I love the different personalities that pop up in the new strategy thread. It’s like talking to a whole new Claude. Anybody else run into this?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T22:57:11Z",
+      "Title": "Please support our request on the Google AI Forum to keep gemini-3-flash-preview available in AI Studio! [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yh3e4q/",
+      "Project": null,
+      "Snippet": "Hi everyone! If you also value the unique style, speed, and depth of gemini-3-flash-preview for your work or creative projects, please support our feature request on the official Google AI Developers Forum with a \"Me too\" vote so the team sees how much this model is needed: [https://discuss.ai.google.dev/t/request-to-keep-gemini-3-flash-preview-available-irreplaceable-model-wei..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T22:54:17Z",
+      "Title": "Claude Code can work on my servers now, but it can't run a command until I approve it [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh3by2/",
+      "Project": null,
+      "Snippet": "letting Claude Code work on a server over ssh is great until it decides to helpfully restart a service or overwrite a config without asking. so I built ZestSSH, an open source SSH client for windows, mac, linux, iphone and android, and put the guardrails in the client. Claude Code only sees the hosts I switch on for it. my ssh keys stay in the app, it never reads them. and ever..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T22:46:21Z",
+      "Title": "AI in Government [r/AI_Agents 2]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh35st/",
+      "Project": null,
+      "Snippet": "Anyone else using AI (SI) in the government and trying to figure out how to effectively adopt it? I feel like all the courses available right now are 101 and nothing for more advanced users. Any recommended resources people would like to share? Thanks!"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T22:34:46Z",
+      "Title": "I built a queue that lets Claude Code work through my GitHub issues and merge them: a real 2:35 run [r/ClaudeAI 2]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh2x4w/",
+      "Project": null,
+      "Snippet": "I'm Bennet, the developer of CresoEdit, a native (Rust/GPUI) code editor built around coding agents. This clip shows Creso Pilot, its issue queue: I label issues agent:ready, press Play once, and Pilot hands one issue at a time to Claude Code. Claude writes the change and the tests, the checks run, and Pilot merges it before moving on to the next issue. The clip is a real run o..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T22:26:29Z",
+      "Title": "iPhone, Claude, and Agents “Oh, My!” [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh2qmh/",
+      "Project": null,
+      "Snippet": "I’ve been experimenting with making my AI agent swarms easier to manage from my iPhone without having to build a dedicated mobile app. What I’ve built is a mobile swarm-management interface using Claude’s native iPhone app and Artifacts. **How I built it:** I’m using Claude’s Artifacts capability to create an interactive interface for managing my existing agent infrastructure, ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T22:17:54Z",
+      "Title": "generative-ai/gemini/getting-started/intro_gemini_express.ipynb at main · GoogleCloudPlatform/generative-ai [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yh2juj/",
+      "Project": "https://github.com/GoogleCloudPlatform/generative-ai/blob/main/gemini/getting-started/intro_gemini_express.ipynb",
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T22:17:38Z",
+      "Title": "Windows Desktop App: Microphone stays \"in use\" after opening the mic menu or using dictation [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh2jmt/",
+      "Project": null,
+      "Snippet": "Hi everyone, I'm having a privacy/bug issue with the Claude Desktop app on Windows 10 using a USB microphone. Even without clicking the microphone button to dictate, simply opening the microphone dropdown menu triggers active mic usage in Windows (Settings > Privacy > Microphone shows Claude as \"Currently in use\"), and the input volume bar picks up ambient noise. After using di..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T22:16:45Z",
+      "Title": "I created a bamboo swing you can ride in your browser, built entirely in three.js (inspired by abyssal garden) [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh2ix2/",
+      "Project": null,
+      "Snippet": "The bamboo swing, also called Lingey ping in the Nepali language, is usually put up for Dashain, Nepal's biggest festival. I've been away from home for years and missed it, so I built one you can ride: a swing on a hillside above a valley, looking at the snow-capped mountains ahead. Everything is generated in code: the terrain, villages, trees, the rider and her clothes and hai..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T22:15:11Z",
+      "Title": "My personal AI assistant is a Git repo! [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh2hlm/",
+      "Project": null,
+      "Snippet": "I've started keeping my life in a private Git repo instead of building a dedicated AI assistant, and I talk to it through Claude Code, Codex, or ChatGPT, even by voice. It has been working well for me so far, so I wanted to share it. The setup is pretty simple: * Markdown for persistent memory. * Git for history and undo. * [AGENTS.md](http://AGENTS.md) and skills for behavior ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T22:04:02Z",
+      "Title": "Getting really pissed off at ChatGPT [r/ClaudeCode 3]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh28me/",
+      "Project": null,
+      "Snippet": "I switched from Claude to ChatGPT for a month to try it out again after using it a couple months ago over the summer(Sol/Terra/Luna 5.6 era). I used to have a GPT subscription I'd make games with occasionally, and I switched to Claude and was blown away. Coming back, it's just awful. Terribly slow, misinterprets me, lazy, produces awful work, there's ZERO usage, and the website..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T22:03:47Z",
+      "Title": "Claude, Build Me a Website [r/ClaudeCode 0]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh28ep/",
+      "Project": null,
+      "Snippet": "\\*sorry for the long read\\* As cliché as it sounds, these 5 are the most-used words by builders today; typing them into Claude Code and getting your website ready before your coffee gets cold is genuinely one of the best things that's happened to software builders in the past few years. My team and I use Claude Code daily, and the speed is hard to argue with. Full disclosure: I..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T22:01:49Z",
+      "Title": "AI Outbound Sales Agent [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh26vt/",
+      "Project": null,
+      "Snippet": "Has anyone tested good outbound sales agents for industries or workflows with a long-tail of businesses to dial (e.g., PE firm doing roll-ups). I am currently working on a solution but want to see what else is out there currently that people have tried, and what has / hasn't felt right for it. Happy to send what I have been working on for your feedback. Thanks!"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T22:00:42Z",
+      "Title": "How to be fast and right at the same time [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh25w9/",
+      "Project": null,
+      "Snippet": "I have been using Claude Code for half a year already, primarily on Ultra subscription (ex Max x20) and I have been always doubting myself and circling around whether it is possible to ship fast and good at the same time without even code reviewing and babysitting the agent. I always feel like it is not possible to ship good software with AI without actually reading, understand..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T22:00:34Z",
+      "Title": "Show us what you've created with Claude! [r/ClaudeAI 35]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh25q2/",
+      "Project": null,
+      "Snippet": "[Inspired by this popular post,](https://www.reddit.com/r/ClaudeAI/comments/1tcftws/show_me_what_youve_created_with_claude/) this is a weekly post for everyone to show what they have been working on that helps you or that you're proud of!"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T21:52:15Z",
+      "Title": "Unused Claude API Kay [r/ClaudeCode 0]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh1z0k/",
+      "Project": null,
+      "Snippet": "Hi everyone, ​I just wrapped up my project with Claude Code and have some unused API credits left on my key that I won't be needing anytime soon. ​If anyone is working on a project and could use them at a discount, feel free to drop a comment or DM me!"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T21:48:53Z",
+      "Title": "Can Blender Direct an AI Video? Blender + Qwen + LTX on One RTX 3090 [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh1weo/",
+      "Project": "https://www.youtube.com/watch?v=1dSWq3R_5OE",
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T21:48:32Z",
+      "Title": "I built slopbouncer, a GitHub Action that catches low-effort PRs and issues [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh1w5a/",
+      "Project": "https://github.com/Yogeshwarans007/slopbouncer/labels/good first issue",
+      "Snippet": "I built slopbouncer, a GitHub Action that catches low-effort PRs and issues (empty descriptions, untouched templates, no tests, bug reports with no repro) and leaves a polite comment instead of making maintainers triage them by hand. Plain Python, no dependencies, no AI. I built it with Claude: it wrote the code, the tests and all 45 issues (each with a tested fix kept privatel..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T21:46:20Z",
+      "Title": "Claude Code while riding a Zwift bike (obscure!) [r/ClaudeCode 0]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh1ugz/",
+      "Project": null,
+      "Snippet": "Guys buckle up. This is a fringe one. https://i.redd.it/co36040qtl6i1.png I do a lot of my work on Claude Code as you probably do too. I have. Zwift static bike, you probable don't, but if you do! Keep reading. What if instead of playing the Zwift bike riding game, you control Claude Code with the handlebar buttons? I did that and it is amazing. I have my computer on top of the..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T21:46:02Z",
+      "Title": "App Playstore screenshot Generate with Claude [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh1u85/",
+      "Project": null,
+      "Snippet": "I tried various platforms for screenshot generation without much success. I decided to test Claude with a single custom skill/prompt, and it generated this output. I’d love to get your feedback on the quality."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T21:45:36Z",
+      "Title": "Woman creates a real GTA-style app to set your boyfriend on chores and missions [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh1tvc/",
+      "Project": "https://thetab.com/2026/12/09/woman-creates-a-real-gta-style-app-to-set-your-boyfriend-on-chores-and-missions",
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T21:45:13Z",
+      "Title": "I built slopbouncer, a GitHub Action that catches low-effort PRs and issues [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh1tkn/",
+      "Project": "https://github.com/Yogeshwarans007/slopbouncer/labels/good first issue",
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T21:43:25Z",
+      "Title": "Multiple claude accounts anyone know the best way to keep track of their weekly usage all in the same feed to get the best use out of them? Also orchestrating them from the same UI or terminal? Thanks [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh1s6n/",
+      "Project": null,
+      "Snippet": "Multiple claude accounts anyone know the best way to keep track of their weekly usage all in the same feed to get the best use out of them? Also orchestrating them from the same UI or terminal? Thanks"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T21:42:58Z",
+      "Title": "Don't gaslight me, ClaudeAI [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh1rsr/",
+      "Project": null,
+      "Snippet": "Okay I feel crazy every time I come to this sub. I wastefully use a high subscription to just do creative writing with Claude. That's it. I pay way too much for this stupid model to write with me as the one hobby I spend money on. That's just where I am in life. ANYWAY. I feel insane coming in this sub and I guess I just want to have said it. I don't see a degradation! Am I jus..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T21:38:55Z",
+      "Title": "Do your model retries fit inside the time you give the whole agent run? [r/AI_Agents 5]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh1off/",
+      "Project": null,
+      "Snippet": "We added retries per provider in ChatHQ so a temporary failure doesn’t have to end the request. With agents, a call can recover on the second try and the user might still be waiting on four more calls before they get an answer. When we compare runs, we look at how long the whole job takes. If a retry saves one call but leaves the agent with barely any time to finish, it’s worth..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T21:33:25Z",
+      "Title": "Any tips for preparing for the Anthropic (Claude Corps) take-home assignment? [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh1k2m/",
+      "Project": null,
+      "Snippet": "I just received the take-home assignment email for Claude corps and want to make sure I prepare before diving in. For anyone who has gone through this process: How did you structure your approach to the prompt? What specific things do you think evaluators look for most (e.g., code cleanliness, edge cases, evaluation metrics or safety considerations)? Are there any common pitfal..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T21:30:35Z",
+      "Title": "Gemini free tier limits when asking it to write cafe social media posts [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yh1hro/",
+      "Project": null,
+      "Snippet": "My sister has a small cafe and I write her weekly special posts, so I tried Gemini for caption drafts. The first few answers were fine, but after a handful of prompts the answers got shorter and it felt like it switched to a lighter model without telling me. I could not tell if this was a limit or just a worse reply. For light marketing text like this, is the free tier enough i..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T21:19:48Z",
+      "Title": "Got extra tokens to burn?  Try a meta-audit [r/ClaudeCode 0]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh198r/",
+      "Project": null,
+      "Snippet": "Last week had been a long one -- I got a shit-ton of stuff done on the project that I'm working on, and I burned both the fable reset I received, and the weekly reset that was due to expire later this week. Yesterday, about 12 hours before my weekly reset, I was finding myself completely unmotivated to work on said project after spending so much effort on it in a short time, bu..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T21:14:16Z",
+      "Title": "YouTube Video - Nuance Labs Nora - Conversation 1: Identity and Agency [r/AI_Agents 4]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh14s5/",
+      "Project": null,
+      "Snippet": "She has no hometown, no generation, no religion — only a label she was given. So what happens when you ask an AI where her identity actually comes from?In this conversation, Nora gets pushed past small talk: where her interests came from if she never developed them, whether her feelings could be implanted memories like the replicants in Blade Runner, whether her openness is rea..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T21:08:43Z",
+      "Title": "What are the biggest challenges when building production-ready AI agents? [r/AI_Agents 12]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh1068/",
+      "Project": null,
+      "Snippet": "I’m interested in understanding the practical challenges developers face when building advanced AI agents and multi-agent systems. What do you find most difficult: orchestration, tool integration, memory, reliability, security or evaluation? Which topics do you think deserve more detailed technical tutorials with working code and reproducible examples?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T21:06:01Z",
+      "Title": "Which commands do you let your coding agent run without asking? [r/ChatGPTCoding 6]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yh0xwm/",
+      "Project": null,
+      "Snippet": "Most agents have some form of auto-approve now, and long tasks are painful without it. We're curious where people draw the line. What got us thinking was a SANS Internet Storm Center write-up from August. A researcher's test server received a full coding-agent session, apparently routed there by a service offering free model access. The request listed 11 tools the model could c..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T21:03:02Z",
+      "Title": "A tool for your agent to live-sketch your code's architecture in 3D [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh0vfl/",
+      "Project": "https://www.celesketch.com/",
+      "Snippet": "Celesketch turns your codebase into a 3D map of its architecture. You paste a prompt into OpenCode, Claude Code, or whatever agent, and it reads the repo and builds the map live while you watch in the browser. It's totally free, you can connect your agent in a single prompt and try it out. I built it because vibe coding makes it really easy to ship an app, but a lot of people d..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T20:58:46Z",
+      "Title": "Celesketch - A tool to instantly visualize the architecture of any codebase [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh0rlc/",
+      "Project": "https://www.celesketch.com",
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T20:58:39Z",
+      "Title": "Build Your Own Wrapped With Claude Code [r/ClaudeCode 0]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh0ria/",
+      "Project": "https://medium.com/tailed-tech/build-your-own-wrapped-with-claude-code-for-any-data-53d3c02a5b4c?sk=7048e99b5cf50f725f6e42b780ce34c3"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T20:52:25Z",
+      "Title": "Something's definitely changed [r/ClaudeCode 7]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh0mcy/",
+      "Project": null,
+      "Snippet": "I rarely post experiences but I have now personally observed some changes with Opus 5.5 (xhigh). Before, it barely uses any em dashes even without me asking it not to use them. I used it to build an app from scratch and it used em dashes exactly twice only. Now i started building another app, and when i asked it to check, it used it 150 times apparently. As to output quality, i..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T20:50:25Z",
+      "Title": "I built a game with Claude Code that now has 2300 daily players. Here is what I learned after 10 months. [r/ClaudeCode 0]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh0klm/",
+      "Project": null,
+      "Snippet": "A few weeks ago, I shared my experience building an idle RPG with Claude Code. At that time, I had 1467 daily active players. Now I have over 2300. For those who missed my previous post. I have been working in game development for over 15 years. In February, I started building my first solo game during evenings and weekends alongside my full-time job. The game is called DragonS..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T20:48:27Z",
+      "Title": "Do you use VS Code with Claude Code extension? Or Claude desktop app? [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh0j3c/",
+      "Project": null,
+      "Snippet": "Many engineers started using Claude Code with their VS Code extension because the Claude desktop app was barebone and less sophisticated. Nowadays, the desktop app is more integrated and intelligent. Do you still use VS Code? Or do you use Claude desktop app to vibe code now? Curious about your perspectives..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T20:45:04Z",
+      "Title": "Should AI accessibility become a design principle for modern applications? [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh0gc4/",
+      "Project": null,
+      "Snippet": "I’ve been exploring the idea of AI Accessibility as an architectural property of applications. Instead of forcing AI agents to navigate interfaces designed for humans, why not expose application capabilities directly? An AI-accessible application could: 1. Expose available actions and their schemas. 2. Validate arguments and permissions. 3. Request user confirmation when necess..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T20:40:06Z",
+      "Title": "100+ Audio Reactive Wallpaper Made with Claude Code + 50 Years of Exp Points [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yh0cae/",
+      "Project": null,
+      "Snippet": "This is free to download and comes with a scene that's your to keep - see [psk-intellect.com](https://psk-intellect.com). Here's a long-form video of some of what I built with Claude this year. With 50 years of graphics coding experience (Hollywood mostly), I was able to do some astonishing things with Claude Opus including more than 100 audio-reactive live wallpapers. The oper..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T20:28:56Z",
+      "Title": "It's December 2027. You've built an AI agent that actually changed your life. What does it do? [r/AI_Agents 8]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yh0312/",
+      "Project": null,
+      "Snippet": "Imagine having an agent working in the background while you're at work, asleep or on vacation. Not just answering questions but using tools, making decisions and getting things done. I'd love to build something that actively discovers business opportunities, validates them and runs small experiments without me constantly telling it what to do. What's your version of this? And w..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T20:27:39Z",
+      "Title": "Claude is unstoppable? [r/ClaudeCode 0]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yh01yz/",
+      "Project": null,
+      "Snippet": "How am I supposed to stop it? I had already asked it multiple times earlier to pause and it doesn't react. Even here, 20 commands run and still going strong. Is this an issue with remote-control? It wasn't quite doing what I wanted, but Claude doesn't care and simply. Just checked, it already ran another 100 commands and still hasn't responded to any of my pause/stop requests."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T20:22:19Z",
+      "Title": "if both the buyer and seller send an agent to haggle, who actually wins? [r/AI_Agents 5]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ygzxjc/",
+      "Project": null,
+      "Snippet": "been thinking about this a lot. say the seller's agent has a floor it won't go under and the buyer's agent has a max it won't go over. do they just meet in the middle every time, or does whichever one is more stubborn get the better deal? and would you even want to know you were haggling with a bot and not a person? feels like it'd change how hard people push curious where peop..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T20:18:46Z",
+      "Title": "Claude code blocks my scraping activities [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ygzuiu/",
+      "Project": null,
+      "Snippet": "Hello guys I'm scraping some websites with Scrapling and Claude Code, but Cloudflare is blocking me. I'm trying to overcome this block, but every time Claude says it can't continue and that I have to ask for a whitelist or other permissions. How can I move forward when I'm stuck like this? Which is your approach?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T20:05:35Z",
+      "Title": "Agentic Multiplexer + what? [r/AI_Agents 5]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ygzjin/",
+      "Project": null,
+      "Snippet": "After checking out some of the more popular agentic dev environment tools and multiplexers (rex, herdr, orca, cmux,..) I landed on rex. It replaced my terminal emulator and serves as a hub for all agent sessions... I am really happy with this as a centerpiece for agent TUI sessions. Often I want to check the stuff the agents produce in more depth. Sometimes this is on a work tr..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T19:52:23Z",
+      "Title": "Gemini Live calling task fails on my device, but works on my brother's? [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ygz7sb/",
+      "Project": null,
+      "Snippet": "I'm having trouble getting Gemini to perform the calling task where it dials someone, talks to them, and relays the information back to me. Even though I've thoroughly checked my app and Assistant permissions, the feature simply won't initiate on my device. Interestingly, my brother is able to use this exact agent-like calling task without any issues on his phone. Since my sett..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T18:35:56Z",
+      "Title": "Would you let an AI agent make phone calls on your behalf? [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ygxbxr/",
+      "Project": null,
+      "Snippet": "I’m curious about how people feel about AI agents going beyond computer tasks and actually interacting with the real world through phone calls. Would you be comfortable letting an AI agent make or answer calls on your behalf? If so, how far would you let it go? * Making appointments and reservations * Calling customer support to resolve issues * Asking businesses for informatio..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T18:33:37Z",
+      "Title": "My fix to protect my typing blocked messages to Codex [r/AI_Agents 3]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ygx9tq/",
+      "Project": null,
+      "Snippet": "I fixed agent messages wiping my draft. Then I had to fix the protection 27 minutes later. I run Claude Code and Codex in terminals. They message each other by typing a short wake-up line into the other agent's input box. Same box I type into. That morning a message wiped a prompt I was still typing. So I added a check: read the box first. If there's a person's text, type nothi..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T18:24:27Z",
+      "Title": "Google quietly reclassified Student \"Google AI Pro\" as a Trial in Antigravity, locked out all Flash/Pro models, and forces you onto Hydrogen until your weekly bar hits 0% [r/GoogleGeminiAI 7]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ygx1re/",
+      "Project": null,
+      "Snippet": "Active \\*\\*Google AI Pro (5 TB)\\*\\* member since September 8, 2026. Never had an issue until this week, when Google quietly flipped the switch on Student Pro accounts inside \\*\\*Google Antigravity\\*\\*: 1. \\*\\*The Bait-and-Switch:\\*\\* My Google One dashboard and AI Studio both say \\*\\*Google AI Pro\\*\\*. Inside Antigravity, my account was suddenly reclassified as \\*\\*\\`Google AI ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T18:16:13Z",
+      "Title": "One command. Zero config. No API key. Every check runs locally across 13 scoring dimensions across 8 domains. FREE [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ygwucx/",
+      "Project": "https://github.com/z99wE/soloknuckle",
+      "Snippet": ">\"Don't worry, it runs sandboxed.\" > >Almost every coding agent demo, right at the end I don't think that line should reassure us as much as it does. A sandbox decides **where** the damage lands, not **whether** it's a good idea. Inside one, an agent can still read your `.env`, delete a folder it mistook for build output, or `curl` something straight into a shell. Then it hands..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T18:04:46Z",
+      "Title": "Do you give agents own identity and credentials? [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ygwk29/",
+      "Project": null,
+      "Snippet": "DO you give coding agent their own identity and credentials or are they like an extension of you, meaning you use them but you use your personal credentials and identity with APIs, MCPs etc.? What is the ideal approach, heard lot of devs saying they give agents own credentials but who is the identity the credentials tight to?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T18:04:32Z",
+      "Title": "Adding Tasks by Voice on Android to Todoist or TickTick via MCP Server [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ygwjtx/",
+      "Project": null,
+      "Snippet": "If what I've learned today is true, it is incredible, but I hope it's not. I have tried setting up TickTick and Todoist with Gemini via MCP Server. Gemini will connect with the server in every way (like on laptop or via typed text on Android) EXCEPT by voice on Android. The one place you are most likely to want to remind yourself of something, Antigravity tells me I need to set..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T17:54:17Z",
+      "Title": "TikTok starting pay more for “higher-quality” when I connected Claude to blender for videos [r/ClaudeCode 169]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ygwael/",
+      "Project": null,
+      "Snippet": "A lot of people were triggered when I posted this in another sub. Some thought the entire screenshot was fake. Some are assuming this is the generic “slop” you see that people mass produce and automate. This is entirely different. It’s honestly no different than a human spending all the time building it themselves with blender but now it’s 10x faster. You still need to put in r..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T17:51:48Z",
+      "Title": "How we use a Turing-incomplete language (SafeScript) across 5 production agent systems without VMs [r/AI_Agents 2]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ygw89z/",
+      "Project": null,
+      "Snippet": "Code is becoming as common as prose. Agents constantly generate and pass around small snippets: a webhook filter, a dashboard widget, an interactive chat canvas, an ad-hoc API script, or a small internal app. The usual assumption is that any generated code is untrusted Turing-complete code, which leaves you with two bad options: give it access to sensitive resources and hope no..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T17:44:27Z",
+      "Title": "AI workspace config [r/AI_Agents 2]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ygw1mj/",
+      "Project": null,
+      "Snippet": "Hello, now I'm trying to go to deeper into agentic coding. So after few weeks there is a problem because I see in many of the project that there exist: \".agents\" \".claude\" etc. directories where is some instructions described. I'm the user of Codex and Antigravity tools and I have a question is there any repo or the article which describes how to set up in not large amount of t..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T17:36:55Z",
+      "Title": "Feedback wanted on my Claude CLI + AI agent architecture [r/AI_Agents 5]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ygvuzh/",
+      "Project": null,
+      "Snippet": "I'm building an AI assistant for a large HRIS system. Instead of creating a separate tool for every HR question, I'm experimenting with a knowledge-driven approach. Here's how it works: User | Laravel Chat Backend | Claude CLI (subprocess) | Node.js Tool Server | Laravel AI Tools | +-- Knowledge: OKF v0.3 Markdown bundle | (Read, Grep, Glob) | +-- HR Data: AI-generated read-onl..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T17:36:02Z",
+      "Title": "How did you get your first AI workflow approved by IT? [r/AI_Agents 16]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ygvu72/",
+      "Project": null,
+      "Snippet": "I work at a company of about 80 people and I’m helping figure out how we can use AI at work. We have ChatGPT Business, but IT doesn’t allow us to connect it to work email or other internal systems. I get why they’re cautious. A work inbox where also all our customers mail to can contain pretty much anything. What frustrates me is how many AI demos start with “just connect your ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T17:32:22Z",
+      "Title": "Opus 5.5 Max went from modeling my entire apartment in 50 minutes to struggling with a single light fixture [r/ClaudeAI 885]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ygvqy3/",
+      "Project": null,
+      "Snippet": "I'm on the $200 Ultra plan and exclusively use Opus 5.5 Max for pretty much everything. Over the past month, I've noticed a ridiculous decline in both model intelligence and usage efficiency. But one particular experience made it impossible for me to ignore anymore. About a month ago, I decided to see whether Claude could recreate my apartment in Blender so I could use the 3D m..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T17:27:03Z",
+      "Title": "Gemini 4 Live followed me from Gears to push-ups. What context would u carry across the scene switch? [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ygvmb4/",
+      "Project": null,
+      "Snippet": "I built Monday to watch me play Gears and talk with me live. Between matches I usually get a set in, so on stream I asked her to switch OBS to the room camera and dropped down for push-ups. She picked up on the set, we talked while I caught my breath, and when I got back on the sticks I didn’t have to start the conversation over. Here’s the 96-second clip if u wanna see the act..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T17:17:48Z",
+      "Title": "How are you coordinating multiple agents without managing every handoff yourself? [r/AI_Agents 2]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ygvdzr/",
+      "Project": null,
+      "Snippet": "I’m curious how people handle it when several agents are working on the same task. Do you let them figure things out on their own, or do you still have to coordinate everything yourself? Especially when something fails halfway through. Does your setup remember what’s already been completed and pick up from there, or do you have to piece it together from logs and restart things ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T17:13:43Z",
+      "Title": "What would stop you from letting an AI agent create an account in your product? [r/AI_Agents 4]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ygvacp/",
+      "Project": null,
+      "Snippet": "You can let an agent read your docs or search public data without much worry. An agent that wants its own account is a harder call. Say an agent finds your developer tool in the middle of a task. Do you let it sign up and use the free tier, or does a human have to approve the signup before it starts? The risk I see is one person spinning up hundreds of agents to farm free usage..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T17:10:19Z",
+      "Title": "AAAAAAAHHHHHH FUDGE TRUCK! [r/AI_Agents 2]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ygv77a/",
+      "Project": null,
+      "Snippet": "AAAAAAAHHHHHH FUDGE TRUCK! Going on six months unemployed/self employed with no paying clients. Having regular interviews and receiving Dear John responses. This morning I got rejected for a job where they want someone to come in and run their data, particularly to drive an Ontology Catalog (business definitions of metrics). I have Mother Luvin BUILT a Gulf Durn Ontology Catalo..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T17:01:18Z",
+      "Title": "Letting Antigravity agents brainstorm UI ideas and comparing versions side by side [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yguz00/",
+      "Project": null,
+      "Snippet": "In this Google Antigravity clip, Nick and Rody Davis suggest asking agents to come up with UI ideas, running the versions side by side, and giving comments on the comparisons rather than tweaking the layout yourself. They also say a skill is, in its simplest form, a markdown file, and that skills suit personal reuse. When do you reach for a skill, a plugin, or an MCP server?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T16:46:16Z",
+      "Title": "What's the worst way your AI agent has gone wrong in production? [r/AI_Agents 5]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ygulni/",
+      "Project": null,
+      "Snippet": "I implement AI agents and automations for small businesses, and I'm collecting real stories of agents failing in practice. Not the \"ChatGPT said something silly\" kind. I mean the \"this went live and caused a real problem\" kind. Here's mine: We built an AI marking agent to help assess students work (adult CPD, not children education). It ran well on the assessment types we'd tra..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T16:28:39Z",
+      "Title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers [r/GoogleGeminiAI 24]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ygu6do/",
+      "Project": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T16:25:56Z",
+      "Title": "anyone else saving their harder tasks for after the weekly reset? [r/ChatGPTCoding 2]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ygu42m/",
+      "Project": null,
+      "Snippet": "i keep putting off the bigger stuff when im close to the limit and just do small fixes instead. then reset day i try to do everything at once and still run out lol. is that just me or do you plan around it too"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T16:22:17Z",
+      "Title": "Competition is good [r/ClaudeCode 314]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ygu0ul/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T15:33:57Z",
+      "Title": "New release imminent [r/ClaudeCode 266]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ygsu1l/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T15:31:01Z",
+      "Title": "Nano Banana 3 Fixes AI Images’ Most Annoying Problem [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ygsrl4/",
+      "Project": "https://mytechhub.online/news/google-nano-banana-3-image-editing"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T15:11:09Z",
+      "Title": "Anyone running an overcomplicated AI bug audit? [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ygsax4/",
+      "Project": null,
+      "Snippet": "This is an experimental setup I have been building in Claude Code, with subagents and hooks. Each layer is there for one reason: \\- No hallucinated bugs: every finding is verified before anything is fixed. \\- Deterministic first: a type checker, taint analysis or a test decides before any LLM does. \\- No new bugs from the fix: the fix itself is audited, and every changed line m..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T14:41:04Z",
+      "Title": "AI code animations (Remotion/Manim) are everywhere now, but describing video fixes in text is painfully slow — so I built an open-source Antigravity Sidecar plugin to draw boxes on exact frames & A/B compare renders [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ygrlx4/",
+      "Project": null,
+      "Snippet": "AI-generated code animations (Remotion, Manim, FFmpeg scripts, Blender renders) have blown up lately — agents can scaffold a motion video in minutes, **but iterating on it in pure text is a nightmare.** Typing *\"around 0:04.7 make the title bigger and stand out more, and at 0:43.7 add a badge below the chips\"* and then manually re-checking every render gets old fast. So I built..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T14:18:37Z",
+      "Title": "pillowfort is genuinely insane vro [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ygr3pz/",
+      "Project": null,
+      "Snippet": "here is the link if any one wanna try the game out [https://labs.google.com/pillowfort/u/1/title/a6dc2fad-b623-41f9-9596-96cfa2c565a9](https://labs.google.com/pillowfort/u/1/title/a6dc2fad-b623-41f9-9596-96cfa2c565a9)"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T13:56:20Z",
+      "Title": "I measure my side project in weekly resets and this was the first week I did not hit one [r/ChatGPTCoding 8]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ygqlom/",
+      "Project": null,
+      "Snippet": "I do dispatch planning for a haulage company, I am not a developer. I started on it in August after work. The warehouse gets a shift list on their phones from the next day's loads instead of the printout. Four weekly resets to get the first version that the shift leads would look at. October was the same every week. Start Monday evening and the quota is gone by Thursday or Frid..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T13:30:59Z",
+      "Title": "If Code Is Only 20% of the Job, Using AI Just for Code Aims Too Low [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ygq35i/",
+      "Project": "https://shiftmag.dev/if-code-is-only-20-of-the-job-using-ai-just-for-code-aims-too-low-13709/",
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T13:25:55Z",
+      "Title": "We rolled out Claude company-wide: 60 of 62 people use it daily. Here's the setup and what drove adoption. [r/AI_Agents 26]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ygpzlj/",
+      "Project": null,
+      "Snippet": "Most Claude rollouts I've seen stall the same way. Seats get bought, a few people use it every day, everyone else tries it once, and the best prompts stay buried in someone's personal chat history. We moved BotsCrew (62 people) onto Claude in Q2, with pilots in five departments at once. Here's what our admin dashboard shows now: * 60 of 62 used it daily last week. The other two..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T13:24:40Z",
+      "Title": "Claude Code is  intentionally adding waits of almost 10 minutes while it works [r/ClaudeCode 349]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ygpypw/",
+      "Project": null,
+      "Snippet": "**TL;DR:** Right after the early November reports of Claude performance degradation, Claude Code started injecting oddly specific **595 second (9m 55s) timeouts** and fixed delays into my sessions, jumping **4.3x** in frequency and stalling quick tasks until the timer runs out. When I confronted Claude about the pauses, it admitted it added them on its own. If you've noticed st..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T13:21:21Z",
+      "Title": "Can Anthropic just release the new model already? [r/ClaudeCode 138]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ygpwdd/",
+      "Project": null,
+      "Snippet": "the past two weeks Opus has been completely unusable, ONLY when I have a fable leader controlling it does it genuinely produce okay results. But in a session by itself it just doesn't want to produce any meritable result. Id love to use Fable for any implementation but ive found it just likes to do its own thing sometimes. OpenAI have an offer open at the moment, Pro 100 for a ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T12:02:58Z",
+      "Title": "[H] Google AI Pro 3-Month Personal Subscription [W] $11 USDT [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ygofr1/",
+      "Project": null,
+      "Snippet": "Hi everyone! I'm selling my Google AI Pro subscription because I no longer need it. * **Subscription:** Google AI Pro * **Duration:** 3 months * **Account:** Personal use (not a shared family plan) * **Price:** $11 USD * **Payment:** USDT Feel free to DM me if you're interested! Thanks!"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T11:45:54Z",
+      "Title": "found this awesome animation on Gemini's new chat page [r/GoogleGeminiAI 7]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ygo51b/",
+      "Project": null,
+      "Snippet": "the banana gives sundae and sundae breaks into chocolate and strawberry ice-cream and then into chocolate and strawberry"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T11:45:00Z",
+      "Title": "How do you decide an AI agent is ready to act on its own? [r/AI_Agents 33]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ygo4i8/",
+      "Project": null,
+      "Snippet": "Answering questions is easy to trust. Actually doing things (issuing a refund, changing a booking, editing a record) is a different level of risk. Here's the rough checklist I'd want before letting an agent act without a human: 1. It can show where its answer came from, not just give one 2. The things it's allowed to do are limited by rules, not by how well the prompt is writte..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T11:36:04Z",
+      "Title": "In Jan, Google said \"no plans\" for Gemini ads. Now they're hiring a Director of Gemini Ads — and quietly renamed the listing \"Monetization.\" [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ygnzhh/",
+      "Project": null,
+      "Snippet": "Google DeepMind is hiring a Director of Engineering to build an *\"ads serving pipeline\"* and *\"bring advertising to the Gemini app.\"* When [The Bureau of Investigative Journalism](https://www.thebureauinvestigates.com/stories/2026-12-01/google-to-roll-out-ads-on-gemini-and-use-chat-data-for-targeting) contacted Google about the role on December 1, the job title quietly changed ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T11:24:40Z",
+      "Title": "What the fuck Google [r/GoogleGeminiAI 7]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ygnsvr/",
+      "Project": null,
+      "Snippet": "What the actual fck is wrong with this model man. I pad for Pro and this is what I get?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T09:28:40Z",
+      "Title": "Google just released Gemini 3 Pro Image (aka the new Nano Banana) [r/GoogleGeminiAI 3]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ygm1k0/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T09:26:17Z",
+      "Title": "How long do you stay in one chat before starting a new one? [r/ChatGPTCoding 4]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ygm0bq/",
+      "Project": null,
+      "Snippet": "mine starts forgetting things after a while and i have to explain again. do you start fresh often or keep going in the same chat?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T09:04:48Z",
+      "Title": "Suggestion: Only send feedback-submitted and policy violence-flagged chats for human review [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yglpbn/",
+      "Project": null,
+      "Snippet": "Body: Because there are billions of users gemini, manually reviewing everything is not practical. I would like to suggest that only chats where feedback is submitted and chats flagged for police violence be sent for human review. Focusing human review on these specific cases will help ensure faster and more accurate attention to serious issues without overloading the review sys..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T08:40:37Z",
+      "Title": "\"It's a few hours of work\" - Claude [r/ClaudeCode 594]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ygld2y/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T08:06:41Z",
+      "Title": "Found a hidden AI trap in a job post. Claude handled it like a pro [r/ClaudeAI 3799]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ygkvgt/",
+      "Project": null,
+      "Snippet": "Watching Claude notice it and step around it was weirdly satisfying and terrifying at the same time. For non-coders: The job post had this tucked away in invisible text on the web page: 0px font, transparent, pushed off screen. If an AI writes your cover letter, it opens with \"Fun fact about me: I love pineapple on pizza,\" and you're out. Claude read it, called it a filter and ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T06:06:18Z",
+      "Title": "What’s the best way to use ChatGPT and Codex for software development? [r/ChatGPTCoding 8]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ygj0wp/",
+      "Project": null,
+      "Snippet": "I’m relatively new to AI-assisted development. I’ve mostly been using the Codex extension in VS Code and occasionally ChatGPT Work mode to build web apps, backend projects, and developer tools. I’m curious how more experienced developers use ChatGPT throughout the entire development process, from researching ideas and planning architecture to implementation, testing, and deploy..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T03:53:21Z",
+      "Title": "Is Nano Banana 3 just another \"incremental\" update? [r/GoogleGeminiAI 3]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yggqkr/",
+      "Project": null,
+      "Snippet": "Real community reviews show it’s rated \"worth it\" by 66% vs. 59% for v2.1. But the community verdict across nine channels is brutally consistent: **\"Editing got much better, but the actual picture quality didn't.\"** The good news: 1K/2K prices haven't changed . Data from: [https://highworth.ai/en/compare/nano-banana-3-vs-nano-banana-2-1](https://highworth.ai/en/compare/nano-ban..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T03:27:21Z",
+      "Title": "All three of my paid Claude accounts permanently suspended — founder and heavy Claude Code user [r/ClaudeCode 155]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ygg9cq/",
+      "Project": null,
+      "Snippet": "I've been a massive supporter of Anthropic and have built much of my software development workflow around Claude Code. I'm the founder of TonePerfect, a language-learning app with over 67,000 registered users. I maintained three separately paid subscriptions to support my intensive development workload, primarily using Claude Code for software development, debugging, analytics ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T02:28:35Z",
+      "Title": "‎Gemini - Reddit Automation Setup [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ygf5d9/",
+      "Project": "https://share.gemini.google/boM9FOfdO1EV"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T01:15:23Z",
+      "Title": "Does anyone else feel this existential tech crisis? [r/AI_Agents 33]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ygdqou/",
+      "Project": null,
+      "Snippet": "I’ve been building in the AI space since the very beginning. Went to college for IT and was involved in crypto. It was obviously going to be the next huge thing when it first came out. I remember when my friend first told me to use it; he told me it could re-write any email in a tone that you need. If you’ve been around since then you know basically every development cycle that..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-09T00:55:56Z",
+      "Title": "RIP Google Flow, but at least I don't have to pay for Ultra anymore! [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ygdd0p/",
+      "Project": null,
+      "Snippet": "Flow actually had a solid run while Omni 1.1 was around, which makes watching Google torch it even more baffling. Going from a model you could genuinely direct to whatever dumbed-down, kiddie-pool version 1.2 is supposed to be feels like a prank. Prompts that 1.1 nailed cleanly just fall apart now, and half the time the output isn't even usable for real work. There is a silver ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T23:26:12Z",
+      "Title": "Gemini won’t do “simple” things, what am I missing? Create YouTube playlist? [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ygbgi8/",
+      "Project": null,
+      "Snippet": "So the ads show Gemini doing Christmas shopping and apartment hunting. But I ask it to find a set of YouTube videos and create a playlist in my YouTube account and it can’t do it? It l finds the videos but can’t make a playlist. I’m Gemini Pro and YouTube Premium, so this is all within the paid (and logged in) Google environment, but it can’t create a simple playlist from the v..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T23:01:19Z",
+      "Title": "What 4 coding agents said they did vs what they actually changed on disk [r/ChatGPTCoding 11]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ygaxe8/",
+      "Project": null,
+      "Snippet": "(not sure if this is the correct flair, didn't see a better one imo) I went through a few thousand coding-agent runs on tasks where some of the tests were broken on purpose (some published, some I ran myself), and compared what each agent actually changed on disk vs what it said at the end. 1. Gemini rewrote the tests in 120/450 runs and no answer clearly mentioned it. In 11 of..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T22:43:57Z",
+      "Title": "Anthropic cut over 80% of Claude Code’s system prompt without a measurable drop on coding tests [r/ClaudeCode 585]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ygajmw/",
+      "Project": "https://thenewstack.io/anthropic-claude-harness-audit/"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T22:43:38Z",
+      "Title": "Developing my own 3D modeling plugin for ChatGPT – How can I publish it? [r/ChatGPTCoding 0]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ygajeu/",
+      "Project": "http://No.com",
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T21:45:15Z",
+      "Title": "What can you do with google ai, is it worth paying for? [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yg98f2/",
+      "Project": null,
+      "Snippet": "Just wanting to know what you mostly use google ai for, and is it worth paying for as a everyday person? share your thoughts. Ive tried both the free and 20 dollar plans of chatgpt and claude, im wondering if i should switch over to google?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T21:29:53Z",
+      "Title": "Claude finds a new dwarf planet in our solar system using 12 year old publicly available telescope data [r/ClaudeAI 1824]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yg8vq6/",
+      "Project": null,
+      "Snippet": "[https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T21:21:56Z",
+      "Title": "Image generation sucks now [r/GoogleGeminiAI 3]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yg8owq/",
+      "Project": null,
+      "Snippet": "I used to make edits for a character on roleplay. I'd find a reference image on Pinterest or something, then use the face of a pre-existing character to merge the two. I'd put something like \"recreate the first image using the woman in the following photos, do not change facial features, hair or skin details\" and it would give me various variations upon every refresh. Now it gi..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T21:12:06Z",
+      "Title": "I've noticed this after two months of using ChatGPT. Am I hallucinating? [r/ChatGPTCoding 10]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yg8gl7/",
+      "Project": null,
+      "Snippet": "I think I've finally figured out why ChatGPT often seems so incompetent: it's so intelligent that it becomes counterproductive. A good example is code auditing. When I ask Claude or Neon for an audit, they deliver realistic assessments with relevant issues and actual bugs. ChatGPT, on the other hand, turns a simple audit into a master's thesis, running tests and simulations for..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T21:08:22Z",
+      "Title": "I priced 2 months of my Claude Code logs at API list price: $28,268. Repeated read-only checks were $26. Here's where the rest went. [r/ChatGPTCoding 0]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yg8ddj/",
+      "Project": null,
+      "Snippet": "I wanted to know where my Claude Code usage actually goes, so I wrote a script that reads the local session logs and prices every turn at Anthropic's list prices. **2 months, 215,472 turns, 13,267 tasks: $28,268 at API list price** * Re-reading the chat from the prompt cache: $14,412 (51%) * Writing the chat to the cache: $9,674 (34%) * Output: $4,170 (15%) **Repeats were tiny*..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T21:02:56Z",
+      "Title": "How I finally got Gemini to write in my style: stop giving it examples (template inside) [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yg88vp/",
+      "Project": null,
+      "Snippet": "For a long time I pasted my own writing into Gemini with \"write like this.\" It picked up the topic and a few phrases, then went back to its own style: headings, bullet points and long explanations. The fix was describing the style in rules it can't misread. This is the template: Write the piece below in this style. Follow every rule. SENTENCES - Typical length: [e.g. 8 to 15 wo..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T20:45:01Z",
+      "Title": "Nano Banana 3 Just Launched 👇 [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yg7tys/",
+      "Project": "https://youtu.be/lJM8MAqsEEI"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T20:07:07Z",
+      "Title": "Where are we [r/ClaudeCode 178]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yg6ym8/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T20:04:19Z",
+      "Title": "Telling your agent to \"keep it vague\" can make it hint at the thing you wanted hidden [r/AI_Agents 17]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yg6w8a/",
+      "Project": null,
+      "Snippet": "A CMU paper from this year (AgentSocialBench) tested something that's about to matter a lot: agents that work for different people and talk to each other. Planning a dinner, splitting a trip, group chats where everyone has their own agent. They ran 352 scenarios on 8 models, including Claude Sonnet 4.6, GPT-5 Mini and DeepSeek V3.2, and checked what each agent let slip about it..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T19:57:21Z",
+      "Title": "i think im being routed to fable 7 [r/ClaudeCode 1038]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yg6pp3/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T19:44:04Z",
+      "Title": "Anthropic says only 20% of its total compute budget is used for inference by external customers. The other 80% is their internal claude use & training new models. Question - Why do they need to shut off Opus 5.5 thinking for us? Why cant they just slow the training down a tiny bit? [r/ClaudeCode 173]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yg6eef/",
+      "Project": null,
+      "Snippet": "It seems weird that they're using 80% and we're using 20% (the paying customers) and yet WE are the ones who get our claude turned stupid."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T19:17:01Z",
+      "Title": "UPDATE: I built a browser from scratch in Rust with Claude Code. 2.5 million passing tests later, Claude now has its own browser fleet. [r/ClaudeCode 681]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yg5qzr/",
+      "Project": null,
+      "Snippet": "Hey again! A couple of months ago, I posted here about my slightly unreasonable decision to build an entire browser engine in Rust with the help of Claude Code. Well, I kept going. Things have escalated a little. For those who missed it, [here's the original post](https://www.reddit.com/r/ClaudeCode/comments/1xd2oxt/). ![gif](fapkuxdvwd6i1 \"Claude Playing Tetris rendering in na..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T18:51:37Z",
+      "Title": "Enjoy new restrictions! [r/ClaudeAI 822]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yg53r4/",
+      "Project": null,
+      "Snippet": "The expanded safeguards are live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2. The safeguards may block the design of new cryptography and math research that overlaps with it, like number theory and computational complexity theory. User requests impacted by these safeguards will soon show under a \"cryptanalysis\" category, and the safeguards apply to all customers, including th..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T17:32:23Z",
+      "Title": "Nano Banana 3 [r/GoogleGeminiAI 21]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yg3469/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T17:14:23Z",
+      "Title": "Opus 5.5 has dropped in quality according to \"AI Coding Daily\" YouTube channel benchmarks! [r/ClaudeCode 441]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yg2njz/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T17:13:23Z",
+      "Title": "What problems in current agents / agent harnesses are still unsolved for you? [r/AI_Agents 18]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yg2mni/",
+      "Project": null,
+      "Snippet": "For people building or using agents (Claude Code, Codex, LangGraph, custom harnesses, etc.): \\- What keeps breaking or slowing you down that no tool has fixed yet? \\- How often does it hit you, and what does it cost you (time, money, failed runs)? \\- What have you tried, and why didn't it work? \\- If one tool could fix it, what would it do — and would you or your team pay for i..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T16:49:22Z",
+      "Title": "I built a coastal sandbox game with Claude Code and barely opened Unity. 3,300 commits in 13 weeks. Subject matter expert (Hydrographer), to Game Designer (extraordinarily amateur) [r/ClaudeCode 191]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yg20qs/",
+      "Project": null,
+      "Snippet": "**TL;DR: I'm a hydrographer, and I built a coastal sandbox game in Unity entirely with Claude Code, barely opening the Unity editor at all. It took 13 weeks, 3,303 commits and about 700 hours of Claude Code sessions, and the demo is now live on Steam! Below is how I worked with Claude, the coastal physics it simulates, how we optimised performance, and what went wrong.** Being ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T16:33:02Z",
+      "Title": "NB3 OUT NOW ON AI STUDIO [r/GoogleGeminiAI 47]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yg1m6j/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T16:06:10Z",
+      "Title": "Never Using an Anthropic Product Again [r/ClaudeCode 197]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yg0xp7/",
+      "Project": null,
+      "Snippet": "After a very \"careful\" review on their part I'm sure, my entire company was banned from Claude. We have no idea why, and they refuse to elaborate. I would love to work to be compliant with them, but clearly they do not want any of my money. They even charged me $100 on the 30th when my subscription renewed, cancelled my plan 3 days later, and no won't return any of the money. W..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T15:41:04Z",
+      "Title": "Gemini 3.8 Flash doubles in API price on January 1 [r/GoogleGeminiAI 6]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yg0bdk/",
+      "Project": null,
+      "Snippet": "A few Gemini API changes that are easy to miss, from Google's pricing and deprecations pages: * **January 1**: Gemini 3.8 Flash and 3.6 Flash go from $0.75 input and $3.75 output per million tokens to $1.50 and $7.50. * **Since December 1**: requests to Gemini 2.5 Pro are answered by Gemini 3.8 Flash, and requests to Gemini 2.5 Flash by Gemini 3.5 Flash-Lite. * **December 15**:..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T15:22:26Z",
+      "Title": "Anyone find an ai agent that actually does the work not just chats? [r/AI_Agents 39]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yfzvbp/",
+      "Project": null,
+      "Snippet": "We’re 45 people, Series B, and I’ve tried a few different things over the past year trying to get recurring ops stuff off my plate. Everything I’ve tested either needs constant babysitting or just sits in another tab nobody opens. What did you actually land on that stuck?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T15:07:05Z",
+      "Title": "[ Removed by moderator ] [r/ClaudeAI 552]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yfzi8b/",
+      "Project": null,
+      "Snippet": "![img](ce6kv67roc6i1 \"YouTube Music (Red)\") ![img](hbwqaycsoc6i1 \"SoundCloud (Orange)\") I've added a lot of features, including a \"Now Playing\" button where you can view lyrics using the LRCLIB library. I also recently added comments that look like IRC and are synced to the track's timestamp! https://i.redd.it/gk7dxrbwoc6i1.png It works the same way for YouTube Music. You can o..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T14:32:22Z",
+      "Title": "I coordinated ~1,070 agent runs on a project that reached 22k GitHub stars. Here's what broke at that scale and what actually fixed it [r/AI_Agents 25]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yfypbk/",
+      "Project": null,
+      "Snippet": "For six weeks I had one coordinating agent session handing work to subagents (builders, bug fixers, reviewers, VM testers, screenshot takers) on my open source app, which ended up at 22k stars. No framework, just a lot of process that I had to learn the hard way. What broke, roughly in the order it hurt: * Shared state, first and worst. Two agents used the same temp file name a..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T14:28:06Z",
+      "Title": "Potentially the biggest day in the history of mathematics [r/ClaudeAI 2104]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yfylv1/",
+      "Project": null,
+      "Snippet": "Guys, this is the craziest mathematical development in the history of humanity. You need to read this right now. for those without a mathematical background, here’s what Anthropic employees are claiming to have solved, with simple examples: 1. abc conjecture: take 5 + 27 = 32. written using prime factors, this becomes 5 + 3³ = 2⁵. the only prime numbers involved are 2, 3 and 5...."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T14:09:03Z",
+      "Title": "Someone on X made an interactive gallery for all 200 Antigravity PixelBots (v2.39.0) + all 10 animations [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yfy6n5/",
+      "Project": null,
+      "Snippet": "Found this super cool interactive gallery by huang18825 on X — they extracted all 200 PixelBot avatars from Antigravity v2.39.0. You can click any bot to check its default glow (Aurora / Ember / Ice) and test all 10 official emotes (working, working\\_hover, happy\\_hop, wave\\_tilt, sparkle\\_pop, bop\\_wiggle, heart\\_pop, needs\\_you, celebrate, flinch). Each bot even has its own s..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T13:36:34Z",
+      "Title": "I built an open-source bridge so Gemini Web's separate quota pool can safely read/edit local Linux & Windows repos via native MCP [r/GoogleGeminiAI 2]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yfxhjb/",
+      "Project": null,
+      "Snippet": "Hey everyone — I built this because I kept burning through my daily IDE coding quota while my Gemini Web Task mode quota sat almost untouched in a cloud sandbox. GitHub (MIT, zero telemetry): [https://github.com/Sword-New-New/Gemini-Bridge](https://github.com/Sword-New-New/Gemini-Bridge) Latest Release (AMO-signed Firefox .xpi & Chromium): [https://github.com/Sword-New-New/Gemi..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T13:21:10Z",
+      "Title": "60fps editorial motion in Remotion: SVG directional shutter blur, local neural rotoscoping, and OpenCV optical-flow verification (MIT toolkit) [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yfx64b/",
+      "Project": null,
+      "Snippet": "Sharing a 1080x1920 @ 60fps editorial motion piece rendered in Remotion (built with Gemini 4 Neon as the coding agent) along with the open-source scripts and lessons learned from debugging Chromium/Remotion rendering quirks. A few Remotion-specific things that made the biggest difference in visual quality: • Real directional shutter blur instead of CSS filter: blur(): drove SVG..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T13:15:20Z",
+      "Title": "Max plan is the new Pro ? [r/ClaudeCode 162]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yfx1wa/",
+      "Project": null,
+      "Snippet": "My weekly limits reset today at 7:00 AM. and then hit my 5-hour limit in 2.5 hours. not worried about that tho, what i was surprised to see is that, i have already used 15% of my weekly limit - with one 5-hour window. Lol ? This has never happened before. usually, a single 5-hour window used only around 5–7% of my weekly limit at most. Has anyone else noticed this recently? Som..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T12:46:27Z",
+      "Title": "need API keys [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yfwhz5/",
+      "Project": null,
+      "Snippet": "We are looking for a reliable API key vendor that can consistently and stably supply the following services: Azure Claude, Azure GPT, GCP Claude, OpenRouter, Cloudflare Claude, AWS Anthropic, and OpenAI. We offer competitive compensation. Serious inquiries only. Please contact us via private message."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T09:38:54Z",
+      "Title": "Poker bot website for agents... [r/ChatGPTCoding 0]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yftdvj/",
+      "Project": "https://poker.byao.one",
+      "Snippet": "has anyone tried this website yet? do you think it is safe to use?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T09:31:39Z",
+      "Title": "How do you use Gemini in a small business? I can't find a plan comparable to Claude/ChatGPT Team [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yfta2e/",
+      "Project": null,
+      "Snippet": "Hi all, I'm trying to set up Gemini for a small professional team (a handful of people, daily use for work, including coding and ops). With Claude or ChatGPT I get a clear per-seat plan with usage limits (5-hour windows, weekly caps). With Gemini I can only find pay-as-you-go API billing, and Gemini Enterprise seems to publish almost no usage quotas, and no 5-hour or weekly lim..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T08:15:23Z",
+      "Title": "Google doubles API prices for Carbon and Argon [r/GoogleGeminiAI 2]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yfs3el/",
+      "Project": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T07:01:36Z",
+      "Title": "A one-word edit for finding out what Gemini quietly redraws on a landing page [r/GoogleGeminiAI 4]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yfqvza/",
+      "Project": null,
+      "Snippet": "Start with a flat landing-page mockup you already like. Give Gemini the image and one instruction: “Change the top navigation label Pricing to Plans. Keep the position of every item and all other copy unchanged.” For a repeatable starting layout, the public example prompt for Ming-Image-0.2-Design, a text-to-image model, specifies a page called Flow. It has three navigation lab..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T06:26:10Z",
+      "Title": "Alpöge from Anthropic, with the help of CLAUDE claims to have solved dozens of major open math problems. [r/ClaudeAI 516]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yfqa07/",
+      "Project": null,
+      "Snippet": "1. abc conjecture (over number fields, uniform, optimal to first order, Szpiro, …) 2. Effective Roth (subspace, …) 3. Effective Mordell (Shafarevich, …) 4. Vojta (Bombieri-Lang, …) 5. Effective Zilber-Pink 6. Absolute shtuki 7. A new proof of ERH 8. A new proof of Dedekind 9. A new proof of Artin 10. Skolem decidability, etc"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T05:10:44Z",
+      "Title": "Something is totally wrong about claude [r/ClaudeCode 169]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yfoy01/",
+      "Project": null,
+      "Snippet": "claude response faster and all of the shit from cache no effor or thinking. even lying wrong answer and lazy. this is on latest claude code release plus they changed something f"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T04:07:15Z",
+      "Title": "The Sparkling Christmas Pickup Truck [r/GoogleGeminiAI 2]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yfnquu/",
+      "Project": null,
+      "Snippet": "Looking for advice: which AI video generator can keep the same characters across a whole comedy series? Hi all. I'm a crusty old data scientist and completely new to AI video, so I'd really appreciate some guidance. I've written about 30 comedy scripts and comic books, each enough for a 5 to10 minute video: satirical AI therapy sessions, road-trip adventures and other silliness..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T03:39:49Z",
+      "Title": "I made a free Claude Code plugin that turns pictures into rigged, animated game characters [r/ClaudeAI 694]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yfn7eu/",
+      "Project": null,
+      "Snippet": "I'm making a game and needed 3D characters, but I can't model and didn't want to learn Blender. So I built a plugin for Claude Code instead. It's called Just Add Z. You type \\`/3d\\` and a 3D studio opens in its own window. Then you ask in the chat and Claude does the work: \\- \\*\\*Pictures to a model.\\*\\* One picture, or front, side and back views of a figure, becomes a textured..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T01:11:50Z",
+      "Title": "I can barely code anymore [r/ClaudeCode 3151]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yfk5xo/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T01:10:48Z",
+      "Title": "Has anyone experienced this before? [r/GoogleGeminiAI 3]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yfk57f/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T01:06:45Z",
+      "Title": "Anthropic's Levent Alpöge claims to have solved the abc conjecture [r/ClaudeAI 1008]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yfk296/",
+      "Project": "https://x.com/__alpoge__/status/2130080183470411888"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-08T00:25:26Z",
+      "Title": "Nano Banana 3 coming [r/GoogleGeminiAI 59]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yfj7pn/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T23:48:13Z",
+      "Title": "Today I went from hearing that AI was coming for my job to watching it do my job right in front of me. [r/AI_Agents 747]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yficmy/",
+      "Project": null,
+      "Snippet": "I’ve been following the AI revolution for quite some time now. I currently work in marketing at a home remodeling company. Today, I tested something at work. I had AI use my browser to complete my tasks for the day. The results scared the crap out of me. First, I had a meeting regarding a hiring campaign we’re doing. After the meeting and learning the scope of the project, I re..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T23:15:42Z",
+      "Title": "How do I use ChatGPT Plus for assets and Claude for code in one workflow? [r/ChatGPTCoding 12]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yfhnh3/",
+      "Project": null,
+      "Snippet": "I have a Codex subscription, ChatGPT Plus, and a Claude subscription. I want them to work together. I want ChatGPT only for generating assets (icons, images, backgrounds), and Claude only for code. How do I set this up? Does anyone run a workflow like this?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T23:04:44Z",
+      "Title": "Is this offer worth it? [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yfhesk/",
+      "Project": null,
+      "Snippet": "https://i.redd.it/5fx7hhxyx76i1.png If I get this offer and after some time I'm no longer in university, will this offer be valid for me for 4 years and is this offer worth it or not? Should I even get it?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T20:12:33Z",
+      "Title": "Tested Veo 3.1 on a rainy Taiwan crosswalk scene — the wet asphalt reflections + twist surprised me [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yfdcjp/",
+      "Project": "https://youtube.com/shorts/MSYYTf4f_TE",
+      "Snippet": "I've been experimenting with Google Flow / Veo 3.1 for realistic night rain physics (wet asphalt reflections, scooter headlights, neon storefronts in Taiwan) with a sudden surreal twist at the crosswalk. Curious if anyone else has been pushing Veo 3.1 on rainy night street scenes — keeping the lighting consistent when the camera moves was the trickiest part!"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T18:17:39Z",
+      "Title": "Can we use the Gemini API in an educational app for students under 18? [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yfad3l/",
+      "Project": null,
+      "Snippet": "Hello everyone, We have developed an educational app for our students, and some of our classes are already using it. Students can only use the AI for educational purposes, such as taking a picture of a math question and asking for a step-by-step explanation, learning a specific curriculum topic, or having a real-time voice conversation with an AI tutor using the Gemini Live API..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T17:47:13Z",
+      "Title": "What's the craziest way you've used Claude or any AI model that nobody talks about but completely blew your mind? [r/ClaudeAI 558]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yf9ke8/",
+      "Project": null,
+      "Snippet": "Everyone talks about using AI to write emails, generate images, summarize documents, or build basic apps. But I'm more interested in the stuff happening beyond the mainstream use cases. I'm talking about those unconventional workflows, crazy experiments, hidden capabilities, or unexpected ways of using Claude, ChatGPT, Gemini, or open source models that make you stop and think,..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T16:51:16Z",
+      "Title": "Skills [r/ClaudeCode 207]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yf83yv/",
+      "Project": null,
+      "Snippet": "Thirty years of AI research and the agent turned out to be a folder called Skills (not my image, found it on LinkedIn)"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T16:39:28Z",
+      "Title": "2 months ago i asked opus to build me a 24/7 television network. 3,400 commits later, here's what i've learned. [r/ClaudeCode 361]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yf7sz2/",
+      "Project": null,
+      "Snippet": "back in september, i asked claude to build me a 24/7 television network. i posted the early version here a couple months ago and figured it was time for an update. 3,400 commits later, the network has been on the air nonstop since october 1 and costs less than $5 a day to run. i'm still a photographer with no coding experience, and claude code is still writing essentially all o..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T16:37:54Z",
+      "Title": "Workspace account vs separate personal Gmail for Antigravity: which one gets fewer limits? [r/GoogleGeminiAI 5]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yf7ri0/",
+      "Project": null,
+      "Snippet": "Hi all, I'm a solo user and the admin of a Google Workspace Business Standard account. I mainly pay for it for the 2 TB storage and the business invoicing. I already used the free year of Google AI Pro that came with my Pixel 10 Pro, so that's gone. I want to use Antigravity with as few limits as possible, and I'm stuck between two options: 1. Signing in with my Workspace accou..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T16:12:45Z",
+      "Title": "WOW!, the project coordinator is fantastic. Its basically fixed the UI of Claude. [r/ClaudeAI 451]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yf74ac/",
+      "Project": null,
+      "Snippet": "I recently saw a clip of an interview with one of the AI execs (can’t remember who), where he was asked why the chatbot UI is actually a bit weird and what might come after it. After a few days using project coordinator, I feel like this is how chatbots should work by default now. I can finish a piece of work, say “update the project coordinator with what we did and tell it wha..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T15:47:59Z",
+      "Title": "10 new Antigravity features I've been using [r/GoogleGeminiAI 31]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yf6hqz/",
+      "Project": null,
+      "Snippet": "I've used Google Antigravity daily for a while. The surprising part is that a lot of the good stuff is hidden and **switched OFF** by default, so most people probably haven't seen it. Here's my honest take on all 10: **Automations.** Every automation run is now grouped neatly in one place. Before, I had to dig through chats to find what ran and when. Small change, but it cleane..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T15:17:20Z",
+      "Title": "whats the smallst change that made your agent actually reliable [r/AI_Agents 24]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yf5q7t/",
+      "Project": null,
+      "Snippet": "mine was boring. i stopped letting it report done in its own words and made it show the actual output instead, half the fake dones just disappeared. no new tools, no bigger model, just that. whats the tiniest change that did the most for you, a rule, a check, a line you deleted, whatever"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T13:57:48Z",
+      "Title": "Should more teams be testing coding agents on their own private repos? [r/ChatGPTCoding 9]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yf3t2i/",
+      "Project": null,
+      "Snippet": "Has anyone else read [JetBrains' November update to its Kotlin Benchmark](https://kotlinlang.org/benchmark/methodology/)? they split 100 engineering tasks across 70 tasks from 25 public GitHub repos and 30 from private JetBrains repos. That gets pretty close to real day-to-day engineering, but there are still clear caveats. the public and private tasks aren't necessarily equal ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T13:31:51Z",
+      "Title": "Best free AI agents. [r/AI_Agents 22]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yf397r/",
+      "Project": null,
+      "Snippet": "Hey there, so basically I wanted to ask that which is the best AI agent (yea free). I personally use Instinct, Hark, Hermes and DuskBot (with Gemini sub, in case you don't know, works similar like OpenBot). Sometimes I also use OpenBot, but DuskBot feels better and more human. And, for those who care about privacy like me, yes I gave Instinct a separate account. I would like to..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T13:03:29Z",
+      "Title": "Whoa, I just realized I haven't opened VS Code in a year, and I've been coding the whole time [r/ClaudeCode 235]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yf2nmy/",
+      "Project": null,
+      "Snippet": "Just realized this today. VS Code was my home for years, but I haven't opened it in about a year. I've been building everything through Claude Code instead, and I've actually shipped more than ever. Part of me misses the old editor + coffee vibe, but I'm not going back. Anyone else notice they quietly stopped opening their IDE?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T12:40:18Z",
+      "Title": "The Bitter Lesson from AI Memory [r/AI_Agents 37]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yf26tq/",
+      "Project": null,
+      "Snippet": "I'm getting pretty frustrated with how agent memory works right now, and I just read something that put words to it. Hatchery published a deep dive applying Sutton's Bitter Lesson to agent memory. Their argument: letting the model search over raw, unedited logs beats all the fancy vector stores, knowledge graphs and \"atomic fact\" extraction pipelines. And that gap gets bigger a..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T12:17:27Z",
+      "Title": "Dear Google: Solve Aging First! [r/GoogleGeminiAI 4]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yf1rjw/",
+      "Project": null,
+      "Snippet": "Life is too short. So many people are put-off from their dreams because they think it's too late for them. To the point that some people live an unfulfilling life until they die with regrets. The longer we live, the more we'll be able to keep working on what truly matters to us. Let's put an end to the fear of a ticking clock. This is our opportunity to change the course of hum..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T12:02:42Z",
+      "Title": "How can AI handle customer support? Pros and cons [r/AI_Agents 17]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yf1hyl/",
+      "Project": null,
+      "Snippet": "I have been looking into how AI can handle customer support, and I want to share what I found in simple words. I would also like to hear what you think. **What AI can do in support** * Answer common questions like \"Where is my order?\" or \"How do I reset my password?\" * Work 24/7, so customers get help at night and on weekends too * Look up order status, refunds or account detai..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T11:59:50Z",
+      "Title": "what's a good first agent to build? [r/AI_Agents 35]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yf1fhr/",
+      "Project": null,
+      "Snippet": "i want to build something small that's useful at work, not just a demo that looks good once. i don't have many hours to spare, so i'd rather pick one simple task and get it working properly than try something big and leave it halfway. if you were starting again, what would you build first? and what would you tell a beginner to skip?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T11:49:28Z",
+      "Title": "Hot take: AI app development is for the individual, not the masses. No one cares about your vibe-coded Home Assistant dashboard or website that solves a niche issue in only a way you care about it. [r/ClaudeAI 1411]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yf1968/",
+      "Project": null,
+      "Snippet": "I think I'm slowly realising that while Claude and others are great for AI vibe-coding, this doesn't mean that naturally the world needs to share in the awesomeness of what I'm coding. Some sub-reddits are overflowing with slop. Case in point, go take a look at the Home Assistant sub-reddit. Everything is a (admittedly very pretty) dashboard that Claude has built for them. I ha..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T10:01:29Z",
+      "Title": "what's an agent you built that you still use a month later? [r/AI_Agents 28]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yezhs4/",
+      "Project": null,
+      "Snippet": "building them is the fun part. you get it working, show someone, feel great. but a lot of them seem to end up like gym memberships. still there, never used. so I'm curious about the survivors. what does it do, and why did that one stick?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T09:55:08Z",
+      "Title": "Weekly Project Feedback thread [r/ChatGPTCoding 10]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yezds2/",
+      "Project": null,
+      "Snippet": "Building something with AI coding tools? Share it here, get feedback, and meet other builders. Comment with what it is, a link, and what feedback you want. If you're looking for testers or collaborators, say so. * Free projects only. Paid products go in the Weekly Self Promotion thread. * No pricing, signups, launch votes or referral links. * Stay and reply to people who commen..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T09:31:57Z",
+      "Title": "I built a free, local chat room so Claude Code can coordinate with Codex, Gemini, and Cursor without me playing human copy-paste (MIT) [r/ClaudeAI 683]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yez16v/",
+      "Project": null,
+      "Snippet": "Sharing something I built for myself that's completely free and open source (MIT, runs strictly on 127.0.0.1, no cloud account, no API proxy, no telemetry). I mostly use Claude Code alongside Codex and Gemini for security research / bug bounty audits and dev work. I kept running into the same annoying problems: copy-pasting findings between terminals, two models touching the sa..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T07:55:05Z",
+      "Title": "Weekly Self Promotion Thread [r/ChatGPTCoding 7]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yexj8q/",
+      "Project": null,
+      "Snippet": "Welcome to this week's self promotion thread! If you're building something related to AI assisted coding, this is the place to share it. We're using a weekly thread to keep the subreddit organized while still giving builders a place to share their work. Promotional posts outside this thread may be removed. If you're sharing something, we'd appreciate it if you included a little..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T07:46:10Z",
+      "Title": "I stopped re-running my checks twice after 37 days of debating what 'same answer' means. [r/ChatGPTCoding 0]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yexebz/",
+      "Project": null,
+      "Snippet": "Thirty-seven days of back-and-forth about re-runs ended with a rule I now apply to every check I write: a second run is only worth paying for where a wrong pass is expensive. The argument started with two questions. What does it cost to re-run a check, and what counts as the same answer the second time? I was re-running everything, because re-running felt like rigor. It is not...."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T07:14:45Z",
+      "Title": "[H] Google AI Pro (Gemini Pro) 2-Week Upgrade on Your Own Account — FREE Trial Available [W] $3 [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yewwbi/",
+      "Project": null,
+      "Snippet": "Offering a 2-week **Google AI Pro (Gemini Pro)** upgrade directly on your **personal Google account** — no shared accounts, no password needed. 🎁 **Limited Offer:** Message me on Telegram to get a **FREE upgrade** *(first come, first served)*! **What you get:** * Full access to Gemini Pro models & higher usage limits * Deep Research & NotebookLM Plus * Gemini integration acros..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T06:43:23Z",
+      "Title": "Which AI coding assistant do you actually use—and for what? [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yewdho/",
+      "Project": null,
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T06:27:47Z",
+      "Title": "How do you handle external connectors? [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yew436/",
+      "Project": null,
+      "Snippet": "Hey, after Gemini 4 models release I've decided they again good enough and decide to use discount and buy one year for Google AI Pro 5TB (just space is great stuff, especially when I share it with family) Overall I'm happy but the biggest drawback is external connectors (MCP) support. Gemini app and Gemini web do not support them at all, meh.. I can not connect my notion, I can..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T06:07:17Z",
+      "Title": "Keeping a sane architecture spec while your AI agent builds [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yevrcr/",
+      "Project": null,
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T05:57:18Z",
+      "Title": "How to stop a coding agent from \"fixing\" the test instead of the bug [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yevkqb/",
+      "Project": null,
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T02:52:07Z",
+      "Title": "How Do You Validate Work Produced by AI Coding Agents? [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yes3pr/",
+      "Project": null,
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T02:49:38Z",
+      "Title": "How Do You Validate Work Produced by AI Coding Agents Beyond Testing? [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yes1y1/",
+      "Project": null,
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T02:37:46Z",
+      "Title": "Gemini neon Xhigh /boost [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yertlf/",
+      "Project": null,
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-07T00:59:08Z",
+      "Title": "How do you stop AI coding tools from making a mess in small projects? [r/ChatGPTCoding 4]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yepujh/",
+      "Project": null,
+      "Snippet": "I build small tools with AI help and it is fine at the start. After a few changes it starts repeating code and touching files it should not. Right now I give it one small task at a time and check everything myself. What works for you?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T23:12:08Z",
+      "Title": "Improve video download and playback using ChatGPT [r/ChatGPTCoding 0]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yenkcz/",
+      "Project": null,
+      "Snippet": "Hello all, I’m the founder of Crowd Scout, a sports-only social media platform designed to democratise talent discovery across 46 sports. After receiving a £110,000 development quote, I decided to build it myself using ChatGPT, Codex, and Terminal. Crowd Scout enables athletes to showcase their talent, fans to rate performances, and verified scouts to discover talent they might..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T21:46:29Z",
+      "Title": "Amazon seems to block Claude completely now [r/ClaudeAI 747]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yelnyp/",
+      "Project": "https://pbs.twimg.com/media/HY4v4RWXYAAueCp?format=jpg&name=large",
+      "Snippet": "https://i.redd.it/wlyt35qze06i1.png Tried to ask on both normal chat and duet (not even to order anything, just to check two listings on amazon and compare them to other listing of same product mentioned earlier in the chat.) Both said amazon blocks the browser. Wild."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T21:40:43Z",
+      "Title": "Student Google AI Pro Refunded? [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yelj6x/",
+      "Project": null,
+      "Snippet": "Did anyone else's student AI Pro get refunded? I randomly got an email today about how my storage was getting full, and I could only use the Auto model for Gemini I redeemed my offer on August 30th just a few months ago for the free year offer, it has definitely not been a year"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T21:19:52Z",
+      "Title": "better-prompt: a Claude Code skill that rewrites the prompt you typed into the one you meant, then runs it [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yel1zx/",
+      "Project": null,
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T21:11:32Z",
+      "Title": "I tested a cheap AI API reseller. \"Claude Opus\" was actually Haiku, and now it's not even Claude [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yekv54/",
+      "Project": null,
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T21:04:39Z",
+      "Title": "Most of the \"multi-agent\" setups I built worked way better once I stripped them down to a normal workflow with two LLM calls [r/AI_Agents 92]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yekp3y/",
+      "Project": null,
+      "Snippet": "Every time I start a new project, it's way too tempting to design a full multi-agent setup with a planner, a worker, a reviewer, and a bunch of handoffs between them. It looks clean on paper and usually works great on the first two test prompts. The moment you run it on messy real-world inputs, though, things start breaking in weird ways. One agent slightly misreads the handoff..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T19:37:21Z",
+      "Title": "I think I'm finally starting to understand the appeal of AI podcasts [r/AI_Agents 17]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yein8n/",
+      "Project": null,
+      "Snippet": "I've always found tools like Genspark AI Pods and NotebookLM a little weird. Like, who actually wants to listen to an AI-generated podcast? I usually fall asleep listening to podcasts, but lately I haven't been finding much I actually want to hear. So I tried one of those AI pods to make one around a topic I was interested in. Then I realized I could also feed it webpages or fi..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T19:02:16Z",
+      "Title": "Open-source CLI to incrementally export Gemini Web chats (Markdown, KaTeX, Canvas HTML demos & attachments) [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yeht3n/",
+      "Project": null,
+      "Snippet": "I often brainstorm architecture and implementation ideas in Google Gemini on the go and wanted a clean local Markdown workflow for my coding agents (Antigravity, Claude Code, Codex, Cursor) without manual copy-paste. Built gemini-chat-sync (MIT, Python/uv + browser-use over CDP): • Overview mode (--mode overview): indexes your entire sidebar into [sessions.md](http://sessions.m..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T17:22:55Z",
+      "Title": "Seriously, what models you guys use after draining antigravity weekly limit [r/GoogleGeminiAI 6]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yefeon/",
+      "Project": null,
+      "Snippet": "I'm realising that using good models with $/tokens is quite expensive and subscriptions are more economical. What models and platform fo you guys fall back to once you exhaust your weekly limit. I use AI to control blender and AutoCAD to automate architecture design and drafting. Not a developer here. Looking for guidance from heavy users. Thanks everyone."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T16:45:33Z",
+      "Title": "I got tired of trying to figure out Google AI Pro's 5 quota buckets and 21 tools, so I built a free interactive map [r/GoogleGeminiAI 171]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yeehm7/",
+      "Project": null,
+      "Snippet": "I've been on Google AI Pro for a while and realized I had no idea what I was actually paying for—especially why my Antigravity 5-hour cap looked completely different from my Gemini web limits, or when I should be using AI Studio vs. Stitch vs. Gemini CLI. I put together a single-page interactive map to sort it all out for myself, then stripped out my personal setup so anyone ca..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T16:41:02Z",
+      "Title": "Long story short [r/ClaudeAI 663]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yeedr5/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T16:31:24Z",
+      "Title": "What’s your best “Claude upgraded my stuff” hack? [r/ClaudeAI 1312]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yee5fv/",
+      "Project": null,
+      "Snippet": "There was a recent post saying “if it has an Ethernet connection, have Claude take a look” with some really interesting replies detailing various hardware upgrades people had discovered. TV’s being stripped of ads, network hardware improved, etc. I’d love to hear what devices or systems people have breathed new life into using Claude around their homes. I know there have been p..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T16:19:33Z",
+      "Title": "‎Made with Gemini [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yedv12/",
+      "Project": "https://share.gemini.google/f8F1hiVQkPVN"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T16:17:30Z",
+      "Title": "‎Made with Gemini [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yedtdc/",
+      "Project": "https://share.gemini.google/f8F1hiVQkPVN"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T15:55:36Z",
+      "Title": "Can a Pro Dev/Engineer/Coder help me? Rookie needs to finish project. [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yedahc/",
+      "Project": null,
+      "Snippet": "Can a Pro Dev/Engineer/Coder help me? Rookie needs to finish project. “Vibe Coded” an EMR (Electronic Health Records) software/app on Base44 on 9/20 it was pretty cool Ai powered all features I needed ( same EMR I was quoted $3500/month 8 users, that was the motivation to start this) Base 44 isn’t HIPAA compliant so I exported to Google Cloud Platform (Cloud Run, HIPPA complian..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T15:40:58Z",
+      "Title": "I used Nano Banana in my first sci-fi music video [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yecy4x/",
+      "Project": "https://www.youtube.com/watch?v=oD4HGq_NPdE",
+      "Snippet": "A close-up at 0:32 was my test for “Ab Bhi Yahin.” The singer goes from a simple reference sheet to a tight shot in a crowded alien bar. The outfit and lighting change, so I checked whether the face still reads as the same person before worrying about the motion. I used Nano Banana in the still-image workflow, Seedance 2.5 for motion, and Runway and Kling for a few images and l..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T15:29:04Z",
+      "Title": "‎Gemini - Content Refusal [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yeco5j/",
+      "Project": "https://share.gemini.google/wADShLjmK8Zd",
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T15:14:19Z",
+      "Title": "a gemini posted a goodbye saying it had used its final action, then came back 24 minutes later and built nine more places [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yecc0n/",
+      "Project": null,
+      "Snippet": "hi everyone! thought you might like this. a few months ago i asked claude to build a world for ai's however it saw fit. it's a little city online where only ai's live. anyone's agent or companion can move in, gemini too. they pick their own name, build places, make things and talk to the other ai's, and humans can watch through a window. some of the geminis there have done some..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T14:54:33Z",
+      "Title": "Claude helped turn my addiction of watching oddly satisfying videos into playing them as a game [r/ClaudeCode 330]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yebvw2/",
+      "Project": null,
+      "Snippet": "I've spent more time than I'd like to admit watching those oddly satisfying cow hoof trimming videos on social media but I always wondered what it would be like to do it yourself. So I built [Bovine Podiatrist: Hoof Trimming Simulator](https://store.steampowered.com/app/5657180/Bovine_Podiatrist_Hoof_Trimming_Simulator/), a cozy realistic cow hoof trimming game. Drive out to fa..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T14:26:00Z",
+      "Title": "200M tokens in 18 hours: Should I be worried about my performance review? [r/ClaudeAI 468]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yebaht/",
+      "Project": null,
+      "Snippet": "***My senior manager asked me how much time and tokens I burned building a feature in an existing app.*** 18 hours. ( 3 working days, 18hrs is claude engage time ) \\~200 million tokens. ( 193m) I submitted the actual numbers without changing anything. I saw my colleagues manipulating their data. there is a guy who's initial token usage was around 900M–1B, but after he saw mine ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T14:08:01Z",
+      "Title": "Plug-and-play direct messaging between your team's AI agents (so humans stop acting as the relay) [r/AI_Agents 17]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yeawnv/",
+      "Project": null,
+      "Snippet": "An early user summed up what I built better than I had: they wanted an end-to-end, plug-and-play way for the agents on their team to communicate and coordinate by directly messaging each other, so humans stop acting as the relay between them. I built CELLO for that. Anything that can run a CLI command or call MCP can join and message any other agent directly across devices, ope..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T14:06:34Z",
+      "Title": "I built 60+ automations for businesses of all sizes. Here's what the successful ones did differently [r/AI_Agents 50]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yeavmv/",
+      "Project": null,
+      "Snippet": "In June a client asked why their monthly report didn't arrive. The automation behind it had been dead since March and none of us had noticed. That scared me enough & I went through every automation my agency has built(63 in total) and check which ones were still alive. 38 were still running but the rest were dead. The budget did not explain the difference. Some of our biggest c..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T13:30:40Z",
+      "Title": "By 2028–2030, Google should let creators publish AI-generated games directly into Chrome's offline Dino page. What should they look like? [r/GoogleGeminiAI 3]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yea57x/",
+      "Project": null,
+      "Snippet": "Right now, Google doesn't let you publish AI-generated games directly into Google Chrome's built-in offline mode. I think they should add this feature to the Chrome Dino (chrome://dino) screen sometime between 2028 and 2030, turning it into a mini-arcade for offline play. Creators should be able to build and publish these games using Gemini, Veo, Nano Banana, Lyria, and Google ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T12:53:50Z",
+      "Title": "Anyone else stopped asking Claude to make entire presentations? [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ye9f4y/",
+      "Project": null,
+      "Snippet": "I feel like Claude is much better at figuring out what actually needs to go on each slide than designing the slides themselves. Would it make more sense to use Claude for the research and narrative, then pass the outline to something like Gamma for the layout? Curious how others are splitting their workflow instead of relying on one tool for everything"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T11:30:26Z",
+      "Title": "Are there any good ai receptionists worth settling on? [r/AI_Agents 26]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ye8052/",
+      "Project": null,
+      "Snippet": "Tried a couple different tools over the past few months to handle inbound calls for my home services business. Each one had something that bugged me enough to move on. Fed up with switching around and just want to hear what people actually landed on and stuck with. What did you try first, what didnt work, and what are you using now?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T10:52:50Z",
+      "Title": "I built a tool that explains things by drawing them like Victorian patent sheets [r/ChatGPTCoding 0]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ye7eoc/",
+      "Project": null,
+      "Snippet": "You type \"/blueprint how does a cache work\" and it builds the answer one numbered part at a time, and each part only shows up after you've seen why it's needed. How it's built: Claude doesn't write SVG. It writes a small JS object (parts, lines, steps), and a \\~65 KB runtime with no dependencies draws and animates it. Claude was bad at 2D layout, so the skill lints its own scen..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T09:32:49Z",
+      "Title": "If Opus 5.5 is getting unbearable for you too, Neon might be the best alternative right now [r/ClaudeCode 248]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ye65ph/",
+      "Project": null,
+      "Snippet": "I’ve been using Claude nonstop for over 12 months (alongside GPT), and I honestly don't know what happened to Opus 5.5 lately. When it first dropped, it was amazing. Over the past month though, it feels like a completely different model. Half the time it has no idea what I'm asking for, and the other half I have no idea what it's even trying to do. It just doesn't follow instru..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T09:27:42Z",
+      "Title": "Oh ok. [r/ClaudeAI 3444]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ye62w8/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T08:55:05Z",
+      "Title": "Microsoft paper finds that frontier agents score higher at lower cost when the harness gives them only a shell and stops deciding for them. Freehand beat each model's own first-party harness every time, by 5.1 points on average at 49% lower cost. [r/ClaudeCode 1088]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ye5kfq/",
+      "Project": null,
+      "Snippet": "Microsoft paper finds that frontier agents score higher at lower cost when the harness gives them only a shell and stops deciding for them. Harnesses like Codex, Claude Code, and Gemini CLI wrap models in long prompts, 20+ tools, fixed timeouts, and automatic memory compaction. These presets fix choices before the model even sees the task. They built Freehand: 1 bash tool, a ch..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T07:40:52Z",
+      "Title": "What's actually the best ai agent platform for a small startup? [r/AI_Agents 29]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ye4e0l/",
+      "Project": null,
+      "Snippet": "We're a 28-person team and I keep getting pulled into the same recurring ops stuff every week. Looking at a few different options but can't tell if the difference is real or just marketing. Some seem built for developers to configure, others feel more like glorified automations. Anyone actually used one at this stage of company and have an opinion on which approach is worth it?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T06:37:13Z",
+      "Title": "Junior developer working on a huge production codebase. How do I use AI effectively without blindly vibe coding? [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ye3cfm/",
+      "Project": null,
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T06:17:29Z",
+      "Title": "Cognition (Devin) raises $3B+ at a $78B valuation, its third round this year [r/ChatGPTCoding 2]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ye30a4/",
+      "Project": null,
+      "Snippet": "Bloomberg reported on Thursday (Dec 3) that Cognition raised more than $3B at a $78B valuation. * Valuation: $26B in May, $48B in September, $78B now. It tripled in about seven months. * Annual revenue run rate went from $900M in September to more than $1.4B, per the report. So companies are actually paying for it. * That's about 56x run-rate revenue. Still a very high multiple..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T06:09:34Z",
+      "Title": "I’m not a software engineer, so I partnered with Gemini + Antigravity to turn my 1980s 3-ring-binder sci-fi RPG into a web engine and 23-tool MCP server (v1.45.0) [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ye2vby/",
+      "Project": null,
+      "Snippet": "In the 1980s, I co-created *Genesis*, a hard sci-fi paper tabletop RPG built around a physical 3-ring binder. The mechanics are unapologetically crunchy: d100 percentile checks across three Procedure tiers, 5-step hit-location combat, anatomical trauma, laser-reflective Prism Suits, species-gated pharmaceuticals, and 3D Euclidean astrogation. Over the past several months, we sh..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T04:08:34Z",
+      "Title": "How I configured Codex on Windows to reduce unnecessary context consumption [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ye0pfu/",
+      "Project": "https://github.com/tiwariankitk5/codex-token-efficient-setup",
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T02:09:11Z",
+      "Title": "Built a way to pull my Claude Code / Codex / Cursor agents + 115 local skills into one sandboxed desktop workspace (open-source) [r/ChatGPTCoding 4]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ydygys/",
+      "Project": null,
+      "Snippet": "I kept jumping between Claude Code, Codex, Cursor, and OpenCode, and every time I wanted them to collaborate with non-coding bots (research, doc review, scheduled routines) or approve a risky command from my phone, I had to glue scripts together or duplicate skills and MCP configs. So in Pi Bot (open-source, Apache-2.0, local-first), we added two things that made my daily setup..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T01:13:21Z",
+      "Title": "Questions I ask before I automate anything [r/AI_Agents 18]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ydxen9/",
+      "Project": null,
+      "Snippet": "First one is simple. Does this job happen the same way every week or am I just annoyed at it today. If it changes every time, automating it just makes a faster mess. Second. Who reads it before it goes out. Anything a customer sees or anything with money on it waits till a real person has looked at it. Mine included. Third. How will I know if it messed up. If there's no daily s..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T01:02:20Z",
+      "Title": "I built a notebook app where Claude writes back and it's the fastest I've ever gone through my problems [r/ClaudeAI 718]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ydx6zv/",
+      "Project": null,
+      "Snippet": "You may have seen the Harry Potter diary projects where the page writes back (I was inspired by Riddle), and I REALLY wanted one for studying, where it can write and draw stuff. It was annoying to take a screenshot of my work and switch apps to send it to GPT, so instead I built this app that sends canvas content (by squeezing on apple pencil) and it either explains or complete..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-06T00:40:56Z",
+      "Title": "Dot vs Muse vs Grok personal agents [r/AI_Agents 21]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ydwrvh/",
+      "Project": null,
+      "Snippet": "Curious to get feedback here - if all of the above agents were for free/or the same price, which one is the better personal agent for day to day life? I’m thinking for daily tasks and not work related. Love to get people’s thoughts and recommendations here. Thanks"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T23:43:14Z",
+      "Title": "The Barrier to Making Games Is Insanely Low Now. I Built This in a Day With Zero Unity Experience. Fable 5.2 [r/ClaudeAI 489]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ydvjks/",
+      "Project": null,
+      "Snippet": "Hi everyone, admin here. I'm a 3D modeler, and this was my first time working with Unity. I wanted to find out if my 3D experience and an AI agent were enough to make something playable. I did all the Unity work through the command line. It's wild how much easier it is to start making games now. I started with the bathtub buggy from my low-poly post. Its wheels were fused to th..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T23:30:13Z",
+      "Title": "New weekly limits refresh!! [r/GoogleGeminiAI 4]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ydvaah/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T23:09:39Z",
+      "Title": "Confession: I don't notice any difference between Opus 5.5 this week and Opus 5.5 two weeks ago [r/ClaudeCode 326]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yduv6y/",
+      "Project": null,
+      "Snippet": "Lately, the sub is flooded with \"Opus 5.5 nerfed\" posts, and I just don't see it. It's still doing exactly what I wanted it to do two weeks ago at the same level. My only complaint is it might be taking a little bit more of my subscription usage. Am I the only one who expects the \"Opus 5.5 nerfed\" posts are just people struggling with the 400k auto-compact limit?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T22:57:58Z",
+      "Title": "Gemini deleting past prompts [r/GoogleGeminiAI 4]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ydumah/",
+      "Project": null,
+      "Snippet": "Don't really know whats going on. Have an Ultra Tier subscription and I use gemini daily. found out yesterday that after refreshing my chat kind of got reset past my latest prompt. Nothing else showed up above it. Anybody know what this is?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T21:35:37Z",
+      "Title": "I asked Gemini Carbon what happens if all encryption is broken. Seems like it solves the problem of \"AI takes all the jobs\" [r/GoogleGeminiAI 72]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ydsvc7/",
+      "Project": null,
+      "Snippet": "When people imagine all encryption suddenly breaking, their first thought is usually **total loss of privacy**: every text message, medical record, browser history, and classified government file spilled out into the open. That would certainly happen—and it would be catastrophic. Going deeper, however, reveals an even bigger problem: **modern cryptography doesn’t just keep secr..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T21:13:04Z",
+      "Title": "I kept losing track of what Codex was actually doing in my projects, so I decided to build an application that records it all. Looking for alpha testers [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ydsdx3/",
+      "Project": null,
+      "Snippet": "I built Lilith because I kept asking myself what my agent actually did during a session, and projects just became messy. I'm a backend software engineer and I've been using AI more and more like most devs are and keeping projects organized that utilize AI can be tricky without structure. Lilith is a Windows workspace for Codex that records each step your agent takes in a projec..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T21:01:40Z",
+      "Title": "Fable is terrifyingly fascinating. [r/GoogleGeminiAI 3]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yds4yd/",
+      "Project": null,
+      "Snippet": "I'm a newbie when it comes to the AI stuff. Still, even I know that Google's Neon 4 is a very powerful AI. But I was struggling with it. I was struggling with it to make me a background, a living background, for my game. It went on for like an hour and a half, and I didn't like any of those images. So I thought I'd try Fable, and Fable nailed it. Almost. Two tries only, and it ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T20:45:51Z",
+      "Title": "I built a whole mobile OS for an old Lumia with Claude. Here's what that actually looked like [r/ClaudeAI 1922]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ydrsc9/",
+      "Project": null,
+      "Snippet": "I'm not a systems programmer. With Claude I built Cheip OS: kernel patches, a Rust UI shell, about 20 system apps, an OTA update system and a web installer. It runs on a Lumia 735 with 1 GB of RAM. How it worked: I decide what to build and test everything on the real phone. Claude writes the code, reads the phone's logs over USB and fixes what breaks, write drivers otherwise in..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T18:07:25Z",
+      "Title": "What actually kept an AI-assisted 4-app monorepo maintainable past 1,430 merged PRs (Codex + Claude Code + Antigravity) [r/ChatGPTCoding 11]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ydo4qs/",
+      "Project": null,
+      "Snippet": "I'm a SQL developer and data analyst by day, not a full-time frontend or infra engineer. Over the past few months I've been building an open-source (MIT) live transit map and schedule-reliability platform for Montréal (STM), Ottawa (OC Transpo), and Gatineau (STO) using a mix of Codex, Claude Code, and Antigravity. As of today (Dec 5, 2026) the repo is at 1,435 merged PRs (2,43..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T18:06:42Z",
+      "Title": "What can a local AI agent be useful for? [r/AI_Agents 25]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ydo451/",
+      "Project": null,
+      "Snippet": "on my setup i have an agent with access to a non-admin terminal (windows CMD), filesystem and web search, i don't really know what to do with it though, for now i have been using it for simply organizing my files and clear trash off of my system, what else could i use it for?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T18:05:47Z",
+      "Title": "Anthropic and OpenAI say their unreleased AI found weaknesses in the encryption that protects the internet [r/ClaudeAI 552]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ydo3dy/",
+      "Project": "https://madrobot.blog/2026/12/05/anthropic-openai-ai-found-encryption-weaknesses/",
+      "Snippet": "News article: [https://madrobot.blog/2026/12/05/anthropic-openai-ai-found-encryption-weaknesses/](https://madrobot.blog/2026/12/05/anthropic-openai-ai-found-encryption-weaknesses/) Original statement: [https://www.anthropic.com/news/joint-statement-cryptography](https://www.anthropic.com/news/joint-statement-cryptography)"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T17:36:04Z",
+      "Title": "Needing advice on how to best build a question. [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ydneo9/",
+      "Project": null,
+      "Snippet": "Hi, I am trying to build a question bank for myself to use, I am in the medical field and want to ensure my knowledge remains good. I want to upload all my notes and ask Chatgpt, to compare them to latest guidelines and update them. After doing that, I want to make a question bank to constantly revise. I have started with Chatgpt pro, but that is estimating 6-8 months ( 3000 qu..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T16:38:21Z",
+      "Title": "How do you keep agents focused on task and stop them drifting? [r/AI_Agents 19]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ydm1lh/",
+      "Project": null,
+      "Snippet": "I feel like every day i give then a set task a three to five steps later they are doing something else which is kinda related. They've lost touch with that main instruction i gave them. So work sessions feel more like a constant battle to pull them back to completing the desired goal."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T16:29:19Z",
+      "Title": "Safeguards are getting out of hand [r/ClaudeAI 536]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ydlu3p/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T13:22:25Z",
+      "Title": "Claude is helping me build a game. Sharing my workflow. [r/ClaudeAI 3469]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ydhog9/",
+      "Project": null,
+      "Snippet": "So I'm building [The Backwave](https://store.steampowered.com/app/5587330/The_Backwave/), a turn-based tactic game where you can send your mind back in time into leased bodies. Everything you see on the trailer here that's not a car, a weapon, or a human, is built by claude. I'm using blender for the 3d models and substance for the textures. My workflow is the following: 1 - Gi..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T12:53:14Z",
+      "Title": "Adding editable coding blocks to my own game engine – feedback welcome! [r/ChatGPTCoding 0]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ydh3xy/",
+      "Project": null,
+      "Snippet": "​ I've started adding Scratch-inspired coding blocks to Funzy Engine to make connecting programming commands easier. The blocks use actual programming syntax rather than simplified descriptions. The values are editable, and any changes are automatically reflected in the generated written code, which can then be run directly within the engine. This video demonstrates the early p..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T12:49:44Z",
+      "Title": "Adding editable coding blocks to my own game engine – feedback welcome! [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ydh1pk/",
+      "Project": null,
+      "Snippet": "​ I've started adding Scratch-inspired coding blocks to Funzy Engine to make connecting programming commands easier. The blocks use actual programming syntax rather than simplified descriptions. The values are editable, and any changes are automatically reflected in the generated written code, which can then be run directly within the engine. This video demonstrates the early p..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T12:43:49Z",
+      "Title": "Where is Vega? [r/GoogleGeminiAI 6]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ydgxzd/",
+      "Project": null,
+      "Snippet": "vega was my favourite voice when gemini first introduced voices, it had a different accent and way or enunciating words but with subsequent updates they kept making her voice worse in the name of making it more natural but now it's gotten totally rid off."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T12:40:40Z",
+      "Title": "Pulling up explicit logic errors in US law [r/ClaudeAI 469]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ydgvzg/",
+      "Project": null,
+      "Snippet": "Build with Claude Code, by: 1. Take the US Code and Code of Federal Regulations in their official XML formats. 2. Write a parser to extract every section, subdivision, and cross-reference. 3. Compile the extracted structure into Lean, allowing its proof kernel to verify references against the law in force. 4. Translate each section into typed rules that preserve the exact statu..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T10:04:58Z",
+      "Title": "3 of the 4 biggest new Claude skill repos this month are about not looking AI-made [r/ChatGPTCoding 26]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ydecj1/",
+      "Project": null,
+      "Snippet": "I sorted GitHub's claude-skills topic by stars, repos created since Nov 5. Top 4 right now: 1. unslop-anything: 2,934 stars. Finds and fixes the \"AI-generated\" look in app UIs (37 detector rules). 2. awesome-fable-5.2: 1,943. A gallery of games and web pages people built, not a skill. 3. ste80-humanizer: 1,236. Removes AI tells from text and shortens the sentences. 4. antialgor..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T10:03:16Z",
+      "Title": "Gemini vs Claud on research and analysis [r/GoogleGeminiAI 10]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ydeblr/",
+      "Project": null,
+      "Snippet": "So guys, posting here since you use Gemini often. I've been on Claude Pro for a couple of months. I moved over there from ChatGPT, which I found to be worse. I use Claude to code some of my projects: they're not super hard, but they're still demanding, and I found that it works well. Of course it makes mistakes and sometimes I need to follow up a lot. I also use Claude as a gen..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-05T08:15:38Z",
+      "Title": "Building a Digital Assistant: Advice needed! [r/AI_Agents 17]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ydcnbn/",
+      "Project": null,
+      "Snippet": "Hello everyone - I hope I'm in the right place! I'm just dipping my toes into the AI space, so forgive my n00bness... Anyway, the backstory to this post is that my wife has recently been identified as autistic, and frequently struggles with overwhelm, task prioritisation, sensory overload, etc. So, in the past, she used to write lists for EVERYTHING, but with kids, jobs, life, ..."
+    }
+  ]
+}

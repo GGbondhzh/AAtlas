@@ -1,0 +1,443 @@
+{
+  "source": "V2EX",
+  "since": "2026-12-05T03:59:41.7956690+00:00",
+  "until": "2026-12-10T03:59:41.7956690+00:00",
+  "fetchedUtc": "2026-12-10T04:00:21.4148300+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:55:22Z",
+      "Title": "codex 这额度啥意思呀",
+      "Url": "https://www.v2ex.com/t/1263579",
+      "Project": null,
+      "Snippet": "https://i.imgur.com/ZSRGCGR.png 有月额度咋还不能继续用了呢，之前五小时归零了还能用，会扣月额度。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:51:39Z",
+      "Title": "QQ 音乐简洁版复活了",
+      "Url": "https://www.v2ex.com/t/1263578",
+      "Project": null,
+      "Snippet": "好像更好看了，实际用下来还行，点进去就放歌，没给我要会员，也没有一点广告（个人页面有会员提示横幅） 应用宝: https://sj.qq.com/appdetail/com.tencent.freemusic [![https://cdn.life/img/qq-music-lite.jpg](https://cdn.life/img/qq-music-lite.jpg)](https://cdn.life/img/qq-music-lite.jpg)"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:50:53Z",
+      "Title": "ai 项目最大的问题",
+      "Url": "https://www.v2ex.com/t/1263577",
+      "Project": null,
+      "Snippet": "# 我觉得，ai 项目最大的问题，并不是产品不好，或者有 ai 味，而是大多数项目三分钟热度，坚持不下来 很多好用的软件，最开始也都是毛坯房，慢慢变好的。何况 ai 速度更快了。我接触的几个项目都是如此，很多 edgecase 跟作者一说隔天就修了，启发式修 bug 慢慢地主要功能也没什么问题了。 但是用 ai 做项目的人，通常不会维持太久，玩腻了，然后就停止维护了，你切换软件学新软件还需要成本，这就让人很不爽。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:49:26Z",
+      "Title": "看了抖音上最近的小米等各大手机的信息上报，真的是丧心病狂呀",
+      "Url": "https://www.v2ex.com/t/1263576",
+      "Project": null,
+      "Snippet": "真的是没有底线，大家都不在意吗"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:47:32Z",
+      "Title": "最近 claude 封号又严重了，如果你手头有正在跑的工作，欢迎来试用下藕片 api，接入非常简单，不用中断手头上的工作，新用户充值还有活动，相当于免费体验",
+      "Url": "https://www.v2ex.com/t/1263575",
+      "Project": null,
+      "Snippet": "藕片 API 支持 Claude 模型接入，配置流程比较简单，不需要因为反复更换 API 就中断手头的工作。新用户目前还有充值赠送额度的活动，可以先用赠送额度跑几个实际任务，体验一下调用速度和使用情况。 如果你正在找一个备用的 Claude API 接入方案，可以了解一下： https://eopt.ai/docs 也欢迎大家多多提优化意见"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:39:29Z",
+      "Title": "tel 收不到验证码了",
+      "Url": "https://www.v2ex.com/t/1263574",
+      "Project": null,
+      "Snippet": "奇怪，昨天强制更新，无法更新，只能删了重装，然后就收不到验证码了，无语了 求教如何解决"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:39:22Z",
+      "Title": "MacOS27 外接戴尔的拓展副屏幕使用异常",
+      "Url": "https://www.v2ex.com/t/1263573",
+      "Project": null,
+      "Snippet": "经常遇到全屏使用 如 chrome ,vscode 等工具全屏使用，此时，鼠标移动到底部出现 apple 自己底部快捷应用图标，点击任何图标没有反应，必须缩小全屏的应用，再去点击图标才有用。 偶遇无论无法点击全屏，也是无效的。有没有遇到的伙伴， macos 26 没有以上问题，是我 2 周前升级 27 的，就频繁出现问题，我都要怀疑了，mac 还能正常办公么。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:32:07Z",
+      "Title": "mac mini M6 32G 出货啦",
+      "Url": "https://www.v2ex.com/t/1263571",
+      "Project": null,
+      "Snippet": "等了好久终于出货了，有冲的吗？ 不过据说好像明年跳过 M6 pro/max。直接到 M7 https://i.imgur.com/QSexh5p.png"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:30:07Z",
+      "Title": "1password 还有不到 2 个月就到期了，有没有便宜的续费渠道？",
+      "Url": "https://www.v2ex.com/t/1263570",
+      "Project": null,
+      "Snippet": "前几年土区低价上车的"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:29:54Z",
+      "Title": "实测：ChatGPT 网页版一天写盘 2GB，而本地 IndexedDB 仅有 16MB",
+      "Url": "https://www.v2ex.com/t/1263569",
+      "Project": null,
+      "Snippet": "最近写了一个基于 Windows ETW 的长期资源监控工具，监控各进程的磁盘及网络活动，意外发现 ChatGPT 网页版的磁盘写入量相当惊人。 测试环境：Win10 22H2 + Chromium，正常使用，没有刻意进行压力测试。 最近 24 小时的数据： - 全机磁盘写入：34.11 GiB - Chromium 用户数据目录写入：6.05 GiB - ChatGPT IndexedDB 写入：2020.2 MiB - ChatGPT IndexedDB 当前体积：16.8 MiB - ETW 事件丢失：0 注意，这里统计的是内核磁盘 I/O，而不是应用层的逻辑写入请求。 其中，大量写入集..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:24:55Z",
+      "Title": "[S 级中转站] 跃点 API 稳定运行 5 个月了 继续发福利 最近很多站的 GPT 非常不稳定 我们依旧十分好用",
+      "Url": "https://www.v2ex.com/t/1263568",
+      "Project": null,
+      "Snippet": "本站支持 GPT 全模型稳定不降智 0.2x Claude 1x Gemini 0.55x 充值比例 1:1 站点：https://mxwq.net 新老用户回帖留 ID 送 3$额度 两天后过期"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:22:50Z",
+      "Title": "现在处于一种既怕落后，又不想改变的状态",
+      "Url": "https://www.v2ex.com/t/1263566",
+      "Project": null,
+      "Snippet": "看到站里几个说失业后干什么的帖子，突然意识到，我好像已经完全处于一种摆烂状态了。 公司最近在 All in AI，各种 token、会员管够，什么最新、最好用就上什么。 同事们也在尝试借助 AI 转全栈，研究各种 Agent、Skill，自己搓适配公司业务的各种工具。 由于一些原因，我在公司长期处于被边缘化的状态，以上这些基本都没有我的份。 看他们在研究这些东西，我也怕自己落后了，也想主动凑上去一起研究，但是又不想热脸贴冷屁股。 索性想着自己自费开会员，自己研究得了。 但转念又想，摆烂等被裁算了，反正在这里也没什么前途了，当一天和尚撞一天钟得了。 甚至对自己被裁之后还能不能继续干这一行都没什么..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:21:41Z",
+      "Title": "好奇现在还在用五笔的人，手机上也是五笔吗？",
+      "Url": "https://www.v2ex.com/t/1263565",
+      "Project": null,
+      "Snippet": "我自己是电脑上敲五笔很顺，但一拿手机就老老实实用回拼音了，总觉得五笔离了实体键盘那个十指节奏就没灵魂了。 不过最近重新捡起来的时候发现一个挺有意思的事：平时通勤在手机上压根不想打字，但拿来顺手过几个字根、或者突然想起哪个字忘了怎么拆查一下，反而比坐电脑前硬背字根表轻松很多，回到电脑前手还真能跟上。 现在还在用五笔的各位，都是电脑五笔 + 手机拼音这种混搭，还是手机上也一路五笔到底？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:21:03Z",
+      "Title": "🎁限量福利：万 0.741 不五 1 万门槛国企上市，少量名额，估计很快就没了！",
+      "Url": "https://www.v2ex.com/t/1263564",
+      "Project": null,
+      "Snippet": "如题，D 打头的。 需要的点这里 ## 🎈开户点这里： [laojuelv.com/kh](https://laojuelv.com/kh/?utm_source=v2ex)"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:20:45Z",
+      "Title": "去除中文 AI 味的开源 Skill,支持 DeepSeek Harness 一键安装",
+      "Url": "https://www.v2ex.com/t/1263563",
+      "Project": null,
+      "Snippet": "# Humanizer-cn AI 写的中文不难认：「这不仅是一个……更是……」「总而言之，让我们拭目以待」「标志着一个新时代的到来」，加上满篇的「赋能」「闭环」「至关重要」。这些都不是病句，是模型挑了对最多人、最多场景都成立的说法。Wikipedia 编辑把这类特征整理成 [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)，blader/humanizer 据此做成了 Agent Skill，只管英文。Humanizer-cn 是中文版，另外补了 DeepSeek Harness..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:18:19Z",
+      "Title": "arouter.com 邀请内测，派鸡蛋，加客服内测期间 Claude 1 折",
+      "Url": "https://www.v2ex.com/t/1263561",
+      "Project": null,
+      "Snippet": "ARouter 从 0.1.0 版本 打磨到 1.0.0 版本 基本上把客户端一键接入的功能做的很完善了 https://i.imgur.com/WKc8R7a.png 现在邀请 v2er 参与内测，暂定 10 个名额 微信扫码即可注册，加客服开启 clauded 内测 1 折 留言就派 5 美元，（1 折的话对应 50 美元官方额度） 内测期间欢迎反馈问题，赠余额 客服 wx：S2F5bG9yTA=="
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:17:16Z",
+      "Title": "你们公司有这样的人吗",
+      "Url": "https://www.v2ex.com/t/1263560",
+      "Project": null,
+      "Snippet": "事情是这样的： 济南分公司有个运营小伙喜欢折腾代码，挺受分公司领导的喜欢，就买了 claude 套餐，把我们技术部的一个小系统重构了，重构完拿着界面去给分公司领导看，分公司领导觉得挺好，claude 套餐随便他开，要是封了就再买，系统也在分公司推开使用，两个月后把我们的那个小系统停了 这事传到了大老板的耳朵里，大老板看了也觉得做的不错，就把技术部领导训了，意思是技术部每人拿着公司的顶薪（虽然和其他互联网公司没法比）做的东西，却被人不到一个月 1000 的套餐块就做出来了，于是我们部门现在处于水深火热的地步，裁员还是怎么样都还不好说 我知道即便这个小伙不这么干也会有张三或者李四这么干，毕竟现在写..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:15:32Z",
+      "Title": "无意间瞟到这个，各位水友仍需努力啊 🐶",
+      "Url": "https://www.v2ex.com/t/1263559",
+      "Project": null,
+      "Snippet": "竟然才一千多万回复 https://i.imgur.com/kmo3HG2.png"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:13:46Z",
+      "Title": "做了一个 Nano Banana 3 小站",
+      "Url": "https://www.v2ex.com/t/1263558",
+      "Project": null,
+      "Snippet": "基于 Nano Banana 3 做了一个 AI 图片生成网站，支持图片生成和编辑，想体验的可以留下邮箱，我会送一些积分。感谢大家提供宝贵建议。 网址：https://banana3.io/"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:13:45Z",
+      "Title": "shabi 同事对着我咳嗽，还问我介意吗，我....",
+      "Url": "https://www.v2ex.com/t/1263557",
+      "Project": null,
+      "Snippet": "真的是，唉"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:13:18Z",
+      "Title": "别浪费 Gemini App 的订阅额度，写了个本地 MCP 让它能真正干活（gemini-use）",
+      "Url": "https://www.v2ex.com/t/1263556",
+      "Project": null,
+      "Snippet": "开了 Gemini 订阅的同学应该都有类似的感觉。平时写代码主力多半放在 Antigravity，但同一份订阅里 Gemini App 其实也有不少额度，闲着挺可惜。可真拿 Gemini App 写代码又很难受，自带的本地能力太简陋了，换个项目就得重新授权目录，跑构建、起本地服务、做 Git 回滚、调本地工具链全都不顺手，稍微复杂一点的需求就卡壳。 为了把这部分额度用起来，我写了个跨平台的本地 MCP 运行时 `gemini-use`，思路挺直接，就是给 Gemini App 装一副本地「义肢」，让它在宿主机上有地方落脚、能把写代码这件事从头跑到尾。 项目地址：[realweng/gemini..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:13:00Z",
+      "Title": "用 Antigravity 反重力的朋友看过来",
+      "Url": "https://www.v2ex.com/t/1263555",
+      "Project": null,
+      "Snippet": "非常喜欢 Antigravity 指哪儿打哪儿的性格（别管我指的对不对，你是领导我是领导？说的就是你---Claude =_=) 做了个配合 Antigravity 的手机应用：Yeet ，可以从 iPhone 任何界面发送任何信息给桌面 Antigravity 进行任务（新开对话/已有对话都支持），还可以接管系统翻译菜单来进行 BYOK 的 AI 查询，用不用反重力的朋友都可以试试 https://yeet.xheldon.com ![](https://i.v2ex.co/mYwh8NHy.jpeg) ![](https://i.v2ex.co/cjO0aGf0.jpeg) ![](htt..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:09:41Z",
+      "Title": "现在计科大三，在准备找实习，各位前辈还推荐做后端开发吗？",
+      "Url": "https://www.v2ex.com/t/1263554",
+      "Project": null,
+      "Snippet": "各位 V 友好，我是今年刚计科大三，最近在准备找实习，目前比较倾向后端开发，但还没想好要不要把接下来几个月的时间都花在这个方向上，现在 AI 编程发展挺猛的，担心现在是 49 年入国军，即使找到实习了，明年也不一定能找到校招工作。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:09:22Z",
+      "Title": "日经贴 大家都用什么 agent 工具呢？",
+      "Url": "https://www.v2ex.com/t/1263553",
+      "Project": null,
+      "Snippet": "先说我的，我目前主力使用的是 claude code，模型 ds 4.1 flash。 定时任务用 hermes，相对轻量稳定一点。 中间也尝试过 opencode，codex / cli， dsh，workbuddy，zcode 等等。 不知道是不是我的错觉，总觉得这些比 claude code 慢，同样的问题和模型，耗时比 claude code 要长。 前段时间站内看到了这个 agent 工具对比的网站，[https://frontierharness.org/live/](https://frontierharness.org/live/)，大家目前使用的体感如何，符合这个榜上的数据不..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T03:08:25Z",
+      "Title": "现在的 AI 通话真好用",
+      "Url": "https://www.v2ex.com/t/1263552",
+      "Project": null,
+      "Snippet": "把骚扰电话、广告等类型设置 AI 自动接听，让魔法打败魔法。 这样平时大部分无关电话不会响亮，无感，AI 接完后会有个通话文字生成，有空看手机了就看看。这样也不怕错过一些电话了"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:58:51Z",
+      "Title": "开源的 V2EX 客户端也没啥能送的，开了一个 TestFlight 给 v 友们吧",
+      "Url": "https://www.v2ex.com/t/1263550",
+      "Project": null,
+      "Snippet": "有外区的兄弟们可以直接商店搜索 v2pal 下载，国区的 V 友可以用这个 https://testflight.apple.com/join/eqZkB7yC github: https://github.com/lusfern/v2pal https://i.imgur.com/OTMKXzH.png"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:58:10Z",
+      "Title": "有偿求苹果礼品卡代下单，官网&Paypal",
+      "Url": "https://www.v2ex.com/t/1263549",
+      "Project": null,
+      "Snippet": "我需要多张 10 刀面额的，目前看下来只有官网和美区 paypal 有 我按 1:7 付，可以帮忙的请联系我 v: eWRrMTIzNA=="
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:55:32Z",
+      "Title": "[清华中转站] 官方直连｜Codex / Claude 双渠道自由切换 | 0.18 倍率｜注册赠送 5 刀",
+      "Url": "https://www.v2ex.com/t/1263548",
+      "Project": null,
+      "Snippet": "重磅更新：Claude 全系列正式上线！购买同一个套餐，即可根据使用需求随时切换 Codex 或 Claude Code，无需重复购买两份订阅。 站点：https://token4research.cn 邀请码：https://token4research.cn/register?promo=JIANGREC （注册赠送 5 刀，按 0.5 倍率实际为 10 刀试用所有模型，通过链接注册使用的用户后期可能随机赠送 token） 文档：https://docs.qq.com/doc/DQ2drZnl6a2JrZ3pN 自建 API 中转站，由几位高校博士共同运营，站长为清华博士，我来自中大，目前..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:54:09Z",
+      "Title": "请问有没有不掺水的图片生成中转站推荐呢？",
+      "Url": "https://www.v2ex.com/t/1263547",
+      "Project": null,
+      "Snippet": "朋友让我使用 AI 帮忙生成一个包装图片。 想着一步到位，用点好大模型，就没有使用豆包，而某中转站，里面还有余额，就使用 API 去调用，调用的是 gpt-image2.6 这个。 结果返回的图片怎么看也不满意，这设计也就这样一般般吧。还在想，设计师这个行业还是需要几年时间才会被 AI 赶上的，还有市场。 然后中转站余额不多，剩下的几块钱一下子就用光了，而图片觉得一般般就想再改一下，就直接打开 chatgpt 的网站，free 版本。哇！！！直接打开新世界的大门，一步到位，效果 YYDS，才发现，不是 AI 不够强，是中转站掺水太严重了。不是酒里掺水，而是水里掺酒了。 现在网页版本额度用光了，..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:53:43Z",
+      "Title": "小怪癖收集，我先来",
+      "Url": "https://www.v2ex.com/t/1263546",
+      "Project": null,
+      "Snippet": "突发奇想，我自己的怪癖是喜欢拔胡子，已经拔到食指上长茧的程度，我朋友是喜欢把自己手的皮肤捏在一起...已经捏成海沟了"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:53:15Z",
+      "Title": "🥭 芒果 AI 更新：Gemini 号池、Banana 3 上线，GPT 长期稳定，DeepSeek 官 Key 0.25 倍率",
+      "Url": "https://www.v2ex.com/t/1263545",
+      "Project": null,
+      "Snippet": "# 🥭 芒果 AI 更新：Gemini 号池、Banana 3 上线，GPT 长期稳定，DeepSeek 官 Key 0.25 倍率 芒果 AI 持续更新模型资源与 API 服务能力，为 AI 编程、终端 Agent、图像生成和自动化工作流提供更多选择。 **本次更新重点：** - **Gemini 号池上线**：新增 Gemini 账号池资源，倍率 0.55，满足高频调用和 AI 编程需求。 - **Gemini Banana 3 上新**：新增 Gemini Banana 3 图像生成模型，支持 AI 生图需求。 - **GPT 全系列长期稳定**：持续提供 GPT 系列模型服务，支持日..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:53:08Z",
+      "Title": "收到 600 元京东企业内购卡，有什么值得买的吗？",
+      "Url": "https://www.v2ex.com/t/1263544",
+      "Project": null,
+      "Snippet": "目前能想到的就是树莓派、小米手环、路由器、电视盒子等，还有其他更有意思可以折腾的吗？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:53:04Z",
+      "Title": "AMD AI 开发者计划",
+      "Url": "https://www.v2ex.com/t/1263543",
+      "Project": null,
+      "Snippet": "开发者积分获取规则 账户类 0-150 开发者积分 注册成为 AMD 开发者计划会员，建立社区身份。 学习类 25-500 开发者积分 在 AI 学院按方向选课、上课、参加考试并通过考核可以获得官方认证的学习与考试证明。 活动类 100-500 开发者积分 参加 AMD 举办的线上或线下活动，均可获得不同数量积分。 产出类 200-1,000+ 开发者积分 把做出来的东西留在生态里，让别人能直接使用的，将按贡献程度奖励不同积分。 邀请类 去邀请 50-150 开发者积分 把身边适合 ADP 平台的开发者推荐进来注册，获得推荐奖励。 互动类 0-50 开发者积分 在社交媒体上和官媒互动，把在 A..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:51:33Z",
+      "Title": "兄弟，你屁股还好吗",
+      "Url": "https://www.v2ex.com/t/1263542",
+      "Project": null,
+      "Snippet": "最近两天上厕所，蹲坑的时候都发现有血迹，鲜红的那种，看着格外扎眼，冲了两三次才冲干净。 心里嘀咕：这哥们的痔疮怕是有点严重了。每天坐班八小时起步，进厕所刷手机又是十分钟起步，这么熬着，不出问题才怪。 十男九痔，干我们这行的，最惨的估计是内外痔一起来。 想问问大家平时是怎么改善的？保守治疗、调整习惯，还是直接去割了？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:50:05Z",
+      "Title": "antigravity 怎么像 codex 一样自动更新额度周期",
+      "Url": "https://www.v2ex.com/t/1263541",
+      "Project": null,
+      "Snippet": "codex 可以通过在 gpt 里以 work 模式创建定时任务来控制 5h 限制的区间, 比如早上五点执行会自动创建一个 5:00-10:00 的 5h 周期. antigravity 有办法这么搞吗? 刚试了下网页版的 schedule 好像不会触发周期区间更新"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:47:46Z",
+      "Title": "大家多邮箱是怎么管理的呀？",
+      "Url": "https://www.v2ex.com/t/1263539",
+      "Project": null,
+      "Snippet": "手上三四个邮箱，国外邮箱、国内老邮箱，还有个自己域名配了转发专门注册服务的 每天进来几十封，大半都是验证码、推广、订阅周报、扣费提醒啥的，全搅在一起 想问问万能的 V2EX 大家平时邮箱都咋管的 有啥现成好用的客户端、自托管工具，或者你们自己整的啥自动推送、自动归档方案，求抄个作业？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:43:52Z",
+      "Title": "请问美亚在买东西（礼品卡）需要 科学上网吗？",
+      "Url": "https://www.v2ex.com/t/1263538",
+      "Project": null,
+      "Snippet": "被封怕了，想问一下怎么才能减少风控？ 地址填国内可以吗？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:39:13Z",
+      "Title": "第 3 个 Claude 号也毕业了",
+      "Url": "https://www.v2ex.com/t/1263537",
+      "Project": null,
+      "Snippet": "想问一下老哥们： 1. **换新号后，哪些东西能恢复？** 之前的会话项目、配置、偏好、插件这些，有办法迁到新号上，恢复到跟原来一模一样吗？哪些会丢？ 2. **没选文件夹开的会话还能找回来吗？** 我平时基本都是不选文件夹，直接开始聊。这些会话会丢失吗？ 3. **官方导出数据只有一条 `users.json`，这正常吗？** 我申请导出数据，下载下来的压缩包只有一条 users.json 呢。被封禁的号是没法正常导出数据吗？这也太 A/了吧 https://www.v2ex.com/i/c9CoF6w0.png"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:38:18Z",
+      "Title": "sub2api 和 cpa 和 newapi",
+      "Url": "https://www.v2ex.com/t/1263536",
+      "Project": null,
+      "Snippet": "sub2api 和 cpa 和 newapi 哪个好用，服务器上的 claude 修改代码不方便本地测试，想本地通过中转使用 claude，有好中转项目推荐吗"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:37:13Z",
+      "Title": "黑方糖・好戏不设限｜全链路影视客户端",
+      "Url": "https://www.v2ex.com/t/1263535",
+      "Project": null,
+      "Snippet": "大家好，我算是半个影迷。过去看电影或剧集时，总会遇到几个糟糕的体验：想看的时候不知道看什么，收藏了一堆想看的，又要在各大平台和网盘之间来回翻找；终于看完了，又要专门跑去别的网页记录今天看了什么。 于是最近独立开发了这款全链路影视客户端——黑方糖 blackcubee，核心解决三个问题： 1. 看之前的找片：热门新片、专题策展、高分榜单、获奖片单等； 2. 看时候的播放器：直连网盘和本地文件，内嵌 mpv 引擎硬件解码播放； 3. 看完后的记录：看完片子会自动沉淀「观影日历」海报墙。 目前基于 Tauri 完成了 macOS 版本并做了苹果公证。 黑方糖 blackcubee 地址：https:..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:30:57Z",
+      "Title": "最近借用自己的策略撸了个每日大 A 盘后推荐的网站 希望大家提提意见",
+      "Url": "https://www.v2ex.com/t/1263533",
+      "Project": null,
+      "Snippet": "https://wealth.welights.net/"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:29:58Z",
+      "Title": "申请收录个人博客：：https://notavia.cc",
+      "Url": "https://www.v2ex.com/t/1263532",
+      "Project": null,
+      "Snippet": "网址：https://notavia.cc/ RSS: https://notavia.cc/rss.xml"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:25:48Z",
+      "Title": "Hermes 个人助手场景下，DeepSeek V4 Flash 和 MiniMax M3.1 Flash 的体验差异，是我的使用方式有问题吗？",
+      "Url": "https://www.v2ex.com/t/1263531",
+      "Project": null,
+      "Snippet": "下面内容主题是我提供的，文案是 Ai 输出的。 一直在使用 Hermes 作为个人助手，部署在家里的 Mac mini 上，主要处理一些日常事务，之前一直使用的是 DeepSeek V4 Flash，整体体验还不错。 因为最近集中使用 AI，DeepSeek 按量付费的费用有点高，就想着尝试一下订阅制的模型，于是买了 MiniMax 49 元的 Go 套餐，将 Hermes 的模型切换成了 M3.1 Flash，其他配置没有调整。 但是实际体验差异有点超出我的预期，想来问问大家有没有类似的情况。 ### 一、日常使用中的差异 切换到 MiniMax 后，有几个比较明显的感受： - 明明一直在用..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:24:59Z",
+      "Title": "有没有大佬们来点大城市苟住的思路",
+      "Url": "https://www.v2ex.com/t/1263530",
+      "Project": null,
+      "Snippet": "看到 v 有发失业了感到绝望有感，现在的 00 后太难了，刚工作几年 存款没有，也找不到工作，不想回老家。如果想一直在大城市生活，有没有什么办法维持收支的。 op 现在已经开始自己做饭降低消费了，每周的伙食消费已经控制在 100 左右了 ，现在的工作也不知道能苟多久，有了 ai 后，现在基本上需求都没多少了，每天 90% 时间都是没活的情况。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:24:31Z",
+      "Title": "写了个短篇小说",
+      "Url": "https://www.v2ex.com/t/1263529",
+      "Project": null,
+      "Snippet": "写了个 3w 字的短篇小说《飞向华尔街》，背景是个二本烂仔学计算机做竞赛最后去量化公司的爽文，前期根据个人经历改编，在🍅，厕所读物制造者....感兴趣的老哥们捧个场，写的不好轻喷"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:22:06Z",
+      "Title": "使用 Google Antigravity 中开发项目中如何快速定位文件呢？",
+      "Url": "https://www.v2ex.com/t/1263526",
+      "Project": null,
+      "Snippet": "之前都是通过 VS Code 安装 Codex 插件 或者 Google Antigravity IDE 来开发项目，可以快速获取文件路径和代码段。 现在通过 Google Antigravity 获取其他软件（最近在开始使用 Paseo）如何快速定位文件或者代码段呢？ 大家有什么好的使用姿势？谢谢"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:11:04Z",
+      "Title": "有什么比较好的 antigravity 控制 codex 的方案吗？",
+      "Url": "https://www.v2ex.com/t/1263522",
+      "Project": null,
+      "Snippet": "当前用 Astra 高及以上优化算法。发现一些问题定位不出来。反而是发给 antigravity 和 gemini 很快就发现问题。不过 antigravity 用的是 20 刀的年套餐，看能不能把 coding 任务给 codex，让 antigravity 只出方案和分析。 现在没找到一种比较好的使用方案，不知道大家怎么用的？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:08:20Z",
+      "Title": "开源我的 800 个设计素材",
+      "Url": "https://www.v2ex.com/t/1263519",
+      "Project": null,
+      "Snippet": "开源我的设计仓库，一句话给 Agent 装上审美，还有 800 个案例附有提示词供人学习。 我每天都在收集好看的设计，到现在已经攒了近 800 个。这是我开发产品的灵感源泉，也是让我的 Agent 具备审美和判断力的关键。 我把这 800 个设计案例（含动效、APP 界面、网站、品牌和 3D 等等）、以及 Skill、设计工具，全部整理进了一个开源仓库。 特别感谢设计师的优秀作品，让非设计师的我也能做出好看的产品。 一句话接入 1000 个素材到本地 Agent： \"帮我 clone https://github.com/SpaceZephyr/awesome-design-for-agent..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:08:10Z",
+      "Title": "最近卸载了 codex 里 superpowers",
+      "Url": "https://www.v2ex.com/t/1263517",
+      "Project": null,
+      "Snippet": "最近卸载了 codex 里 superpowers，我隐约感觉 Astra 之所以效果不好，有一部分是他的锅，他里面有几条非常激进的规则：1、只要某个 Skill 有 1% 的可能适用，就必须调用。2、在回复、追问甚至查看代码之前，都要先检查 Skill。3、优先遵循预设的工作流程，而不是模型自身的默认行为。 过多的规则对弱模型是拐杖，但对强模型是牢笼！"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:08:05Z",
+      "Title": "一个分享，收藏，整理，融合 AI 提示词的网站，大家有需求吗？",
+      "Url": "https://www.v2ex.com/t/1263516",
+      "Project": null,
+      "Snippet": "先说说我的想法，我平时用 AI 比较多，有大量的提示词交互，而且有大量雷同的项目，所以我想精炼一些常用的片段，然后 AI 融合，生成母语+英语的提示词。 这样的目的是减少敲键盘，顺便也可以分享或者私有提示词，收藏提示词。AI 融合暂时用的 chatgpt， 网址是 https://www.prthub.com 开源地址是：https://github.com/eqio/prthub.com 没有搞复杂的登录系统，暂时就纯账户注册登录，支持粘贴板功能，2 个地方登录，一遍粘贴，另一边复制，甚至后面项支持文件； 海外电脑，国内用硬件向日葵，复制内容太麻烦。。 欢迎大家提意见，也可以共享代码（感觉都..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T02:04:31Z",
+      "Title": "现在用 AI 写代码，大家更习惯在终端（CLI）里跑，还是直接在 IDE 里用？",
+      "Url": "https://www.v2ex.com/t/1263514",
+      "Project": null,
+      "Snippet": "看站里不少老哥已经彻底转向终端跑 Agent 了，感觉很极客、效率也高。但我自己有时候还是习惯在 IDE 里边看代码边改，总觉得心里更踏实一点。好奇大家现在日常主力开发，是偏 CLI 多一点，还是 IDE 多一点？或者都是混着用的？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T01:51:16Z",
+      "Title": "免费开源的 V2EX 客户端上架了",
+      "Url": "https://www.v2ex.com/t/1263510",
+      "Project": null,
+      "Snippet": "知道这里的客户端没有一万也有八千了，但各有各的特色： - 好看又好用的要收费 - 个性化带上小组件的要收费 - 免费的还不开源 - 又开源又免费的不咋更新了或者被上架拦住了 那么我蹬一个，已经上架 appstore（不包含国区） https://i.imgur.com/OTMKXzH.png https://i.imgur.com/ZGJs6k7.png https://i.imgur.com/SRnIwyS.png github 地址：https://github.com/lusfern/v2pal appstore 地址: https://apps.apple.com/us/app/v2p..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T01:21:10Z",
+      "Title": "[分享创造] 字游：边打字边翻译的 Mac 输入法，打中文直接出英文，完全离线",
+      "Url": "https://www.v2ex.com/t/1263498",
+      "Project": null,
+      "Snippet": "平时经常要用英文回邮件、和客户聊天，一直是「打中文 → 复制 → 翻译软件 → 复制回来」。用久了实在烦，就写了个输入法，把这几步合成一步。 ![演示](https://raw.githubusercontent.com/owenuone/Zyo/main/docs/images/demo.gif) 打拼音时候选窗有两行：第一行是候选词，第二行是**当前高亮候选的译文**。选候选上屏中文，按 ↓ 再回车就上屏译文。 - **整句翻译**：选好的词先攒成一句，翻译的是「现在提交会上屏的那句话」，不是单词释义 - **完全离线**：用 macOS 自带的 Apple 翻译模型，打的字不出本机，不需..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-10T01:06:09Z",
+      "Title": "paper-bro 把 arxiv 论文变成免费互动课程，实验终于适配手机，subq 重写了 133 个",
+      "Url": "https://www.v2ex.com/t/1263492",
+      "Project": null,
+      "Snippet": "我做了一个把 arxiv 论文变成免费互动课程的开源工具 paper-bro，每门课有几节短课、能动手玩的小实验和一个小测验 这些小实验是 ai 照着论文写的小网页，按电脑上 700 像素左右的宽度排版，手机只给它 260 到 340 像素，这周分三步把站上所有课都修好了 第一步改所有实验共用的工具包，窄屏上控件分行排，触屏上按钮放大到手指好点，图例放不下就换行，390 像素宽的屏幕上，有东西跑出边框的实验从 485 个里的 137 个降到 13 个，实验代码一行没动 第二步补盲区，之前只量了网页元素，画在 canvas 上的字根本量不到，现在测试会按手机宽度把每个实验再跑一遍，记下 canv..."
+    }
+  ]
+}

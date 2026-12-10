@@ -1,0 +1,433 @@
+{
+  "source": "HN Broad",
+  "since": "2026-12-05T03:59:41.7956690+00:00",
+  "until": "2026-12-10T03:59:41.7956690+00:00",
+  "fetchedUtc": "2026-12-10T04:01:17.0512470+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T02:39:35Z",
+      "Title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours [36]",
+      "Url": "https://news.ycombinator.com/item?id=50832741",
+      "Project": "https://github.com/facebookresearch/universal-brain"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T02:15:30Z",
+      "Title": "Always the one reaching out? Good. Stay that way. [26]",
+      "Url": "https://news.ycombinator.com/item?id=50832504",
+      "Project": "https://soonly.com/always-the-one-reaching-out/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T01:10:32Z",
+      "Title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6) [78]",
+      "Url": "https://news.ycombinator.com/item?id=50831882",
+      "Project": "https://www.fortiguard.com/psirt/FG-IR-26-290"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T01:02:39Z",
+      "Title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease [73]",
+      "Url": "https://news.ycombinator.com/item?id=50831834",
+      "Project": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T00:56:54Z",
+      "Title": "Show HN: Canaryfile. Post-quantum E2EE file sending [17]",
+      "Url": "https://news.ycombinator.com/item?id=50831784",
+      "Project": "https://canaryfile.com",
+      "Snippet": "For the curious and the paranoid. Encrypted on your device with AES-256-GCM. Hybrid ML-KEM + X25519 protects the file key."
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T00:41:00Z",
+      "Title": "USDA Hires Palantir to Surveil Its Employees [36]",
+      "Url": "https://news.ycombinator.com/item?id=50831638",
+      "Project": "https://newrepublic.com/post/218764/usda-palantir-track-employees-without-telling-anyone"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T00:38:34Z",
+      "Title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business [71]",
+      "Url": "https://news.ycombinator.com/item?id=50831621",
+      "Project": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T00:34:37Z",
+      "Title": "Oil Wells Hidden in Plain Sight in L.A [28]",
+      "Url": "https://news.ycombinator.com/item?id=50831582",
+      "Project": "https://lamag.com/technology/hidden-oil-wells/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T00:31:06Z",
+      "Title": "Texas lost half of its $10M Bitcoin investment [22]",
+      "Url": "https://news.ycombinator.com/item?id=50831549",
+      "Project": "https://www.texastribune.org/2026/12/09/texas-bitcoin-fund-loss-hacking-artificial-intelligence/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T00:10:33Z",
+      "Title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation [106]",
+      "Url": "https://news.ycombinator.com/item?id=50831338",
+      "Project": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T23:49:08Z",
+      "Title": "Chris Curry, co-founder of Acorn Computers, has passed away [10]",
+      "Url": "https://news.ycombinator.com/item?id=50831093",
+      "Project": "https://www.facebook.com/theretrohour/posts/just-heard-the-sad-news-that-chris-curry-co-founder-of-acorn-computers-has-passe/1792095546049297/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T23:07:23Z",
+      "Title": "The Hackers Proving That AI Safety Guardrails Are a Joke [11]",
+      "Url": "https://news.ycombinator.com/item?id=50830537",
+      "Project": "https://www.theatlantic.com/technology/2026/12/ai-jailbreakers-hackers/689673/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T22:38:06Z",
+      "Title": "Google AI Ultra plan in eligible coding agents [76]",
+      "Url": "https://news.ycombinator.com/item?id=50830140",
+      "Project": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T22:28:01Z",
+      "Title": "In software, anime tits are a good sign [49]",
+      "Url": "https://news.ycombinator.com/item?id=50830002",
+      "Project": "https://blog.vaxry.net/articles/2026-animeTits"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T22:15:10Z",
+      "Title": "Zerostack Client SDK – the Unix-like library for building agents [26]",
+      "Url": "https://news.ycombinator.com/item?id=50829799",
+      "Project": "https://crates.io/crates/zerostack-client-sdk"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T22:15:02Z",
+      "Title": "Bluefin goes distroless, rebuilt on GNOME OS from source [25]",
+      "Url": "https://news.ycombinator.com/item?id=50829796",
+      "Project": "https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T22:07:02Z",
+      "Title": "Nvidia 10Q [78]",
+      "Url": "https://news.ycombinator.com/item?id=50829695",
+      "Project": "https://www.sec.gov/edgar/browse/?CIK=1045810"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T22:02:28Z",
+      "Title": "The Last Boring Slide [78]",
+      "Url": "https://news.ycombinator.com/item?id=50829626",
+      "Project": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T21:57:34Z",
+      "Title": "Show HN: NearAuth – Your phone being next to your laptop is the second factor [35]",
+      "Url": "https://news.ycombinator.com/item?id=50829555",
+      "Project": "https://nearauth.ai/continuous-authentication"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T21:50:25Z",
+      "Title": "Anthropic announces Explore, a Claude artifacts app store [84]",
+      "Url": "https://news.ycombinator.com/item?id=50829443",
+      "Project": "https://claude.com/resources/articles/explore-artifacts"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T21:48:10Z",
+      "Title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models [12]",
+      "Url": "https://news.ycombinator.com/item?id=50829407",
+      "Project": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T21:29:44Z",
+      "Title": "Olo – A whole desktop for Linux, in the spirit of BeOS [280]",
+      "Url": "https://news.ycombinator.com/item?id=50829167",
+      "Project": "https://olo-desktop.com/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T21:28:45Z",
+      "Title": "Spaceballs: The New One – Teaser Trailer [video] [49]",
+      "Url": "https://news.ycombinator.com/item?id=50829150",
+      "Project": "https://www.youtube.com/watch?v=ykEF7XkoZUY"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T21:16:45Z",
+      "Title": "After Oakland installed classroom air purifiers, kids missed less school [458]",
+      "Url": "https://news.ycombinator.com/item?id=50828982",
+      "Project": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T21:12:15Z",
+      "Title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn [213]",
+      "Url": "https://news.ycombinator.com/item?id=50828924",
+      "Project": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T21:04:49Z",
+      "Title": "13 Quantum Computers with 1450 Qubits Could Crack a Bitcoin Key in 21 Seconds [83]",
+      "Url": "https://news.ycombinator.com/item?id=50828826",
+      "Project": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T21:03:04Z",
+      "Title": ".NET Framework flaw lets unauthenticated attackers run code [131]",
+      "Url": "https://news.ycombinator.com/item?id=50828804",
+      "Project": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T21:02:22Z",
+      "Title": "How much water and electricity does AI use? [209]",
+      "Url": "https://news.ycombinator.com/item?id=50828791",
+      "Project": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T20:56:23Z",
+      "Title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting [86]",
+      "Url": "https://news.ycombinator.com/item?id=50828710",
+      "Project": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T20:36:24Z",
+      "Title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say [18]",
+      "Url": "https://news.ycombinator.com/item?id=50828418",
+      "Project": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T20:34:25Z",
+      "Title": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day [103]",
+      "Url": "https://news.ycombinator.com/item?id=50828392",
+      "Project": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T20:29:36Z",
+      "Title": "Plants That Live Off Fungi [79]",
+      "Url": "https://news.ycombinator.com/item?id=50828344",
+      "Project": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T20:05:33Z",
+      "Title": "We recreated a climate map DOGE took down last year with public data [33]",
+      "Url": "https://news.ycombinator.com/item?id=50828059",
+      "Project": "https://fulton-ring.github.io/nri-future-risk/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T20:00:39Z",
+      "Title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET [14]",
+      "Url": "https://news.ycombinator.com/item?id=50827974",
+      "Project": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T19:55:07Z",
+      "Title": "LibreOffice downloads and donations surge as Europe grows wary of US tech [450]",
+      "Url": "https://news.ycombinator.com/item?id=50827884",
+      "Project": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T19:36:03Z",
+      "Title": "The AI Drag on the Stock Market Is Worse Than It Looks [10]",
+      "Url": "https://news.ycombinator.com/item?id=50827608",
+      "Project": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T19:33:09Z",
+      "Title": "CIA Is Sharing Chinese Tech Secrets with U.S. AI Companies: Report [11]",
+      "Url": "https://news.ycombinator.com/item?id=50827551",
+      "Project": "https://gizmodo.com/trumps-cia-is-sharing-chinese-tech-secrets-with-u-s-ai-companies-report-2000850545"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T19:05:35Z",
+      "Title": "GPUI Has Its Own Repository [179]",
+      "Url": "https://news.ycombinator.com/item?id=50827147",
+      "Project": "https://zed.dev/blog/gpui-own-repository"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T18:56:33Z",
+      "Title": "Claude Explore [15]",
+      "Url": "https://news.ycombinator.com/item?id=50826993",
+      "Project": "https://claude.ai/explore"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T18:49:26Z",
+      "Title": "Meta Has Legally Gagged a Former Employee from Spilling Its Dark Secrets [20]",
+      "Url": "https://news.ycombinator.com/item?id=50826869",
+      "Project": "https://futurism.com/artificial-intelligence/meta-legally-gagged-wynn-williams-dark-secrets"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T18:48:27Z",
+      "Title": "France bill would jail Monero and crypto-mixer users for five years [231]",
+      "Url": "https://news.ycombinator.com/item?id=50826852",
+      "Project": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T18:43:50Z",
+      "Title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say [750]",
+      "Url": "https://news.ycombinator.com/item?id=50826766",
+      "Project": "https://twitter.com/i/trending/2130681329087906197"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T18:24:12Z",
+      "Title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges [362]",
+      "Url": "https://news.ycombinator.com/item?id=50826435",
+      "Project": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T18:22:51Z",
+      "Title": "Proofs for Free [184]",
+      "Url": "https://news.ycombinator.com/item?id=50826406",
+      "Project": "https://elm-lang.org/news/proofs-for-free"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T18:18:31Z",
+      "Title": "Trump is using a children's privacy payout to build a monument to himself [68]",
+      "Url": "https://news.ycombinator.com/item?id=50826329",
+      "Project": "https://www.publicnotice.co/p/trump-arch-funding-tiktok-settlement"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T18:16:47Z",
+      "Title": "The internet needs new locks. Don't let NSA pick them [844]",
+      "Url": "https://news.ycombinator.com/item?id=50826306",
+      "Project": "https://soghoian.net/blog/internet-needs-new-locks/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T18:14:52Z",
+      "Title": "Neovim 0.13: Multicursor, Remote-SSH, vim.async [15]",
+      "Url": "https://news.ycombinator.com/item?id=50826279",
+      "Project": "https://neovim.io/news/release-0.13/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T18:07:15Z",
+      "Title": "Ask HN: Is there is any open source Hacker News alternative? [31]",
+      "Url": "https://news.ycombinator.com/item?id=50826155",
+      "Project": null,
+      "Snippet": "I like Hacker News, but I hate the fact that it's not opensource and I started hating using any single propriety service. Is there is any opensource alternative? Bonus points if it has native Android client."
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T17:39:04Z",
+      "Title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them [513]",
+      "Url": "https://news.ycombinator.com/item?id=50825765",
+      "Project": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T17:36:05Z",
+      "Title": "Airband: Keep AirPods in 48 kHz Stereo HFP while the microphone is active [27]",
+      "Url": "https://news.ycombinator.com/item?id=50825719",
+      "Project": "https://tangled.org/kaeden.codes/airband"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T17:23:58Z",
+      "Title": "The x86-64 levels do not match the hardware [15]",
+      "Url": "https://news.ycombinator.com/item?id=50825566",
+      "Project": "https://twitter.com/lemire/status/2130648109193552007"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T17:17:44Z",
+      "Title": "Fourteen US sailors took their lives during Iran war, Navy confirms [90]",
+      "Url": "https://news.ycombinator.com/item?id=50825485",
+      "Project": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T17:06:21Z",
+      "Title": "Anthropic tries to block Claude from being used to crack security systems [215]",
+      "Url": "https://news.ycombinator.com/item?id=50825328",
+      "Project": "https://www.bbc.com/news/articles/cmg46px4gee7o"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T17:01:47Z",
+      "Title": "HashiCorp has identified unauthorized access to HCP Terraform [432]",
+      "Url": "https://news.ycombinator.com/item?id=50825254",
+      "Project": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T16:46:25Z",
+      "Title": "Spotify Lays Off 400 Employees, Cutting 5% of Workforce [27]",
+      "Url": "https://news.ycombinator.com/item?id=50824999",
+      "Project": "https://variety.com/2026/music/news/spotify-layoffs-400-employees-1236969849/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T16:43:20Z",
+      "Title": "AI's water use is colossal – scientists are now revealing just how big [53]",
+      "Url": "https://news.ycombinator.com/item?id=50824941",
+      "Project": "https://www.nature.com/articles/d41586-026-04017-8"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T16:40:31Z",
+      "Title": "Microsoft enabling surveillance of Palestinians via Dutch data center [28]",
+      "Url": "https://news.ycombinator.com/item?id=50824891",
+      "Project": "https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T16:37:34Z",
+      "Title": "Musk's AI data center pollution visible from space: 69 turbines, 19x the limit [20]",
+      "Url": "https://news.ycombinator.com/item?id=50824844",
+      "Project": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T16:30:30Z",
+      "Title": "Show HN: Celesketch – Have your agent draw your app's architecture in 3D [10]",
+      "Url": "https://news.ycombinator.com/item?id=50824736",
+      "Project": "https://www.celesketch.com/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-09T16:22:52Z",
+      "Title": "HashiCorp has identified unauthorized access within the Terraform Cloud [44]",
+      "Url": "https://news.ycombinator.com/item?id=50824594",
+      "Project": "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W"
+    }
+  ]
+}
