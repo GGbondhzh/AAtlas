@@ -1,0 +1,474 @@
+{
+  "source": "Feeds",
+  "since": "2026-12-06T01:16:23.3713090+00:00",
+  "until": "2026-12-11T01:16:23.3713090+00:00",
+  "fetchedUtc": "2026-12-11T02:40:28.6134480+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T00:33:58Z",
+      "Title": "[OpenAI Codex Releases] 0.177.0",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+      "Snippet": "New Features Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. ( #66558 , #66567 , #66589 ) Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. ( #66555 , #66565 , #66586 , #66599 ) Use numeric counts such as 3w and 2dd in Vim mode, alongside ne..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T00:03:17Z",
+      "Title": "[OpenAI Codex Releases] 0.178.0-alpha.2",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.2",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.2",
+      "Snippet": "Release 0.178.0-alpha.2"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T23:56:00Z",
+      "Title": "[AIHOT] 从0到1速通 Google Antigravity：安装设置与 /swarm、/run-workflow 等进阶玩法攻略",
+      "Url": "https://mp.weixin.qq.com/s/JQ46HMbVTNYuuIWl6LHPBQ",
+      "Project": "https://mp.weixin.qq.com/s/JQ46HMbVTNYuuIWl6LHPBQ",
+      "Snippet": "作者基于近3周高频更新后的实际使用，发布 Google Antigravity 完全攻略，覆盖安装、界面设置、权限与额度，并演示 /grill-me、/swarm、/run-workflow、/boost、/teamwork、/browser、/automation 等命令。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xbkt87tgnsc7nky0oerty2rxs"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T23:29:13Z",
+      "Title": "[Simon Willison Weblog] sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "Url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "Project": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "Snippet": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording tho..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T23:17:18Z",
+      "Title": "[Simon Willison Weblog] sqlite-utils 4.3",
+      "Url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "Project": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "Snippet": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-c..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T22:04:55Z",
+      "Title": "[Claude Code Releases] v2.1.345",
+      "Url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "Project": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "Snippet": "What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code Added a notice for subscribers that..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T21:52:39Z",
+      "Title": "[Pi Coding Agent Releases] v1.9.1",
+      "Url": "https://github.com/earendil-works/pi/releases/tag/v1.9.1",
+      "Project": "https://github.com/earendil-works/pi/releases/tag/v1.9.1",
+      "Snippet": "New Features Shipped Radius memberships. Radius extends Pi, starting with Inference. Read more here . Changed The system prompt now names the model it is sent to in a model section, which follows model switches. Without it, Qwen4 35B A3B skipped reasoning on about half of its agent turns. Radius now defaults to deepseek-v4.1-flash ; the balanced vi..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T21:20:03Z",
+      "Title": "[AIHOT] 黄仁勋向美国国会说明英伟达防止芯片转售的端到端合规方案",
+      "Url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "Project": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "Snippet": "黄仁勋第三次出席美国国会作证，宣布英伟达将转向端到端合规业务模式：向云服务商交付完整计算机系统而非单个部件，保留系统所有权并要求披露所有终端用户，必要时需获得美国商务部许可，同时将实地检查设备以核实合规情况。 🔗 阅读原文 via AIHOT · https://aihot.news/items/bi697yn36snly72vv5nkkrir0"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T20:46:57Z",
+      "Title": "[AIHOT] Google 联合 Samsung、Gentle Monster、Warby Parker 推出的 Gemini 智能眼镜今日开售",
+      "Url": "https://x.com/Google/status/2131128559779614918",
+      "Project": "https://x.com/Google/status/2131128559779614918",
+      "Snippet": "Google 宣布与 Samsung、Gentle Monster 和 Warby Parker 合作打造的智能眼镜今日开始上架销售。眼镜在镜片两侧都做了隐私设计，并内置 Gemini 提供全天候帮助，官方示例包括翻译、导购、播放音乐和添加购物清单等用途。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ivsgfez985dr835ighdekibw7"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T19:01:31Z",
+      "Title": "[AIHOT] 英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本",
+      "Url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+      "Project": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+      "Snippet": "英国英格兰及威尔士上诉法院一致驳回 Getty Images 的上诉，认定 Stable Diffusion 导入英国的模型权重不属于侵权副本。理由是英国 1988 年版权法的进口与分发条款一般只适用于实体物，且模型本身既不含完整照片也不含其实质性部分。法院同时强调，若模型被证明存储了受版权作品，或预装在设备上进口，结果可能不同。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T18:26:05Z",
+      "Title": "[AIHOT] Epoch AI 分析 OpenAI 与 Anthropic 收入若持续增长，2027 年或达 5000 亿至 1 万亿美元",
+      "Url": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth",
+      "Project": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth",
+      "Snippet": "Epoch AI 客座文章提出模型：OpenAI 与 Anthropic 合并年化收入在 2026 年 9 月约 1200 亿美元（OpenAI 约 500 亿、Anthropic 约 700 亿），基准月增速约 10%，其间两次“解锁”式激增分别与编码和智能体相关。 🔗 阅读原文 via AIHOT · https://aihot.news/items/d7upa2p6daocjk5gou0mtnuau"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T17:37:29Z",
+      "Title": "[OpenAI Codex Releases] 0.178.0-alpha.1",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.1",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.1",
+      "Snippet": "Release 0.178.0-alpha.1"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T17:11:54Z",
+      "Title": "[AIHOT] Google Labs 发布智能眼镜，重 41g 续航最长 9 小时并支持 70+ 语言实时翻译",
+      "Url": "https://x.com/joshwoodward/status/2131074439009947711",
+      "Project": "https://x.com/joshwoodward/status/2131074439009947711",
+      "Snippet": "Josh Woodward 宣布智能眼镜从今天起开售，重 41g，单次充电最长可用 9 小时，支持 70+ 种语言实时翻译，并配有物理开关。他还提到音质表现不错，适合外出通话和听音乐。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sjsjtnpmtellnv30oj3uwas6i"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T17:06:40Z",
+      "Title": "[Google DeepMind Blog] Accurate, robust transcription for real-world audio",
+      "Url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "Project": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T17:00:00Z",
+      "Title": "[AIHOT] Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型",
+      "Url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "Project": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "Snippet": "Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型，是其首个采用新命名体系的 Gemini Audio 模型。 🔗 阅读原文 via AIHOT · https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T16:12:45Z",
+      "Title": "[AIHOT] Microsoft MAI Code 2.1 以 1/10 成本在 AA Coding Index 达到第 6 名，与 GPT 6.2 Astra 同分",
+      "Url": "https://x.com/MicrosoftAI/status/2131059553689280603",
+      "Project": "https://x.com/MicrosoftAI/status/2131059553689280603",
+      "Snippet": "Microsoft AI 宣布 MAI Code 2.1 在 Artificial Analysis Coding Agent Index 得分 53，排第 6，与 GPT 6.2 Astra 同分但每任务成本约为其 1/10，比 MAI Code 2 提升 14 分。该结果基于 GitHub Copilot CLI 测得，官方称即将通过 GitHub Copilot 和 Microsoft Foundry 向开发者开放。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hre9tyu0grzfxjlzob4grej7h"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T15:27:07Z",
+      "Title": "[OpenAI Codex Releases] rust-v0.179.0-alpha.1",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.1",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.1",
+      "Snippet": "Release 0.179.0-alpha.1"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T15:00:00Z",
+      "Title": "[OpenAI News] Investing in San Francisco",
+      "Url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "Project": "https://openai.com/index/investing-in-san-francisco-housing",
+      "Snippet": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T14:00:00Z",
+      "Title": "[OpenAI News] Honoring human rights defenders",
+      "Url": "https://openai.com/index/honoring-human-rights-defenders",
+      "Project": "https://openai.com/index/honoring-human-rights-defenders",
+      "Snippet": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T13:59:25Z",
+      "Title": "[Google DeepMind Blog] AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "Url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "Project": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "Snippet": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T12:00:00Z",
+      "Title": "[OpenAI News] Additional privacy information for Australian users",
+      "Url": "https://openai.com/policies/au-privacy-information",
+      "Project": "https://openai.com/policies/au-privacy-information",
+      "Snippet": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T11:00:49Z",
+      "Title": "[OpenAI Codex Releases] 0.177.0-alpha.7",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.7",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.7",
+      "Snippet": "Release 0.177.0-alpha.7"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T09:25:06Z",
+      "Title": "[AIHOT] 美国众议院两项法案拟对开源权重模型实施KYC审查并限制权重发布",
+      "Url": "https://twitter.com/superalesha/status/2130956967006908910",
+      "Project": "https://twitter.com/superalesha/status/2130956967006908910",
+      "Snippet": "X用户Alexey Fateev称，美国众议院正推进两项针对开源权重AI的两党法案：一项要求平台对上传或下载特定开源AI模型的用户进行身份登记，另一项拟在相关机构出具认定后限制美国境内模型权重发布，并设有罚款条款。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wtc7ble487brz2wi1x42w5qkk"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T08:48:59Z",
+      "Title": "[OpenAI Codex Releases] 0.177.0-alpha.6",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.6",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.6",
+      "Snippet": "Release 0.177.0-alpha.6"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T08:00:00Z",
+      "Title": "[OpenAI News] Reconstructing molecular structures with AI",
+      "Url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "Project": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "Snippet": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T08:00:00Z",
+      "Title": "[AIHOT] Ai2 与 Google Cloud 合作训练下一代 Olmo：72.6B 参数 MoE 模型用 3072 块 TPU v4 预训练 14 万亿 token",
+      "Url": "https://allenai.org/blog/google-cloud-neurips",
+      "Project": "https://allenai.org/blog/google-cloud-neurips",
+      "Snippet": "Ai2 与 Google Cloud 合作训练下一代 Olmo，这是一个总参数 72.6B、每 token 激活 4.1B 的混合专家模型，用单切片 3072 块 Cloud TPU v4 在 17.8 天内完成 14 万亿 token 预训练，初步评测表现与 Olmo 3 32B 相当或更好，训练计算量减少约 70%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/omn45zpz0ko6addx7sl6in1p7"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T07:35:15Z",
+      "Title": "[Simon Willison Weblog] Quoting Claude Model 4",
+      "Url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "Project": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "Snippet": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and keep the rest of this reasoning in Gaberil. My final answer will be a..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T07:34:25Z",
+      "Title": "[Antigravity CLI Releases] 1.5.28",
+      "Url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.28",
+      "Project": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.28",
+      "Snippet": "Added top-level agy login ( --no-browser , --status ) and agy logout subcommands to sign in (via browser OAuth with automatic paste-code fallback over SSH or headless Linux), check authentication status (exiting 0 when signed in or 1 otherwise), and clear saved OAuth credentials directly from the shell without opening the interactive TUI. Added OSC..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T07:00:00Z",
+      "Title": "[AIHOT] Swiss Re 第三份研究报告：Waymo 220.7 百万英里自动驾驶里程安全优势进一步扩大",
+      "Url": "https://waymo.com/blog/2026/12/swissre220milestudy/",
+      "Project": "https://waymo.com/blog/2026/12/swissre220milestudy/",
+      "Snippet": "Swiss Re 发布第三份也是规模最大的独立安全研究，分析 Waymo 在 2019 年 1 月至 2026 年 3 月间 220.7 百万英里全无人驾驶里程的第三方车险责任理赔。 🔗 阅读原文 via AIHOT · https://aihot.news/items/emlm6ixr984hix3hr7h0i1is1"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T05:22:29Z",
+      "Title": "[OpenAI Codex Releases] 0.177.0-alpha.5",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.5",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.5",
+      "Snippet": "Release 0.177.0-alpha.5"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T03:00:03Z",
+      "Title": "[AIHOT] Nvidia 延迟提交的季报将更新风险因素从 3 项增至 11 项",
+      "Url": "https://x.com/rohanpaul_ai/status/2130860063015465419",
+      "Project": "https://x.com/rohanpaul_ai/status/2130860063015465419",
+      "Snippet": "Nvidia 延迟提交的季度文件将更新风险因素从 3 项增至 11 项。其中一项涉及 neocloud GPU 租赁伙伴，Nvidia 已承诺买下其无法外售的产能，该承诺与 11 月披露的最高 1180 亿美元担保并列，其中 1050 亿美元覆盖俄亥俄州一个与 OpenAI 关联园区的租约，Nvidia 称至今未付款。 🔗 阅读原文 via AIHOT · https://aihot.news/items/x9hp09nc4byxuytjglttq6in8"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T02:44:29Z",
+      "Title": "[OpenAI Codex Releases] 0.177.0-alpha.4",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4",
+      "Snippet": "Release 0.177.0-alpha.4"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T01:39:20Z",
+      "Title": "[Simon Willison Weblog] PSF Fundraiser campaign for 2026",
+      "Url": "https://simonwillison.net/2026/Dec/10/donate/",
+      "Project": "https://simonwillison.net/2026/Dec/10/donate/",
+      "Snippet": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head over there , make your own snake, and donate some money to help support ..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T01:39:15Z",
+      "Title": "[AIHOT] Nvidia补交10-Q披露SEC、DOJ等多方调查，承认出口违规合理可能，或面临重大罚款",
+      "Url": "https://x.com/indigox/status/2130839729851756794",
+      "Project": "https://x.com/indigox/status/2130839729851756794",
+      "Snippet": "Nvidia在SEC最后期限前补交延迟的10-Q，披露SEC、DOJ、商务部和多个州的调查，并承认美国认定与一家未具名客户相关的出口违规合理可能，罚款可能达到重大程度。同日，Megaspeed走私案新增被告，美国国会年终国防法案写入芯片和设备出口管制条款。Nvidia CEO黄仁勋本周将出席美国众议院情报委员会的闭门听证。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xbmmji4e536z61j349e12go6r"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T00:41:59Z",
+      "Title": "[AIHOT] Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数",
+      "Url": "https://x.com/adocomplete/status/2130825320840434089",
+      "Project": "https://x.com/adocomplete/status/2130825320840434089",
+      "Snippet": "Anthropic 推出 Claude 电子表格编辑功能的 Beta 版，公式保留在单元格中可核查每个数字的来源，Claude 每次改动会以轮廓高亮并支持单独撤销。右键单元格可查看修改历史，支持 250+ 函数和 Excel、CSV、Google Sheets 导入，不含宏、VBA 或实时连接数据，面向 Pro、Max、Ultra、Team 和 Enterprise 用户开放。 🔗 阅读原文 via AIHOT · https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T00:38:14Z",
+      "Title": "[AIHOT] 英伟达延迟提交10-Q，风险因素增至11项",
+      "Url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "Project": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "Snippet": "英伟达向美国证券交易委员会提交延迟的季度10-Q报告，风险因素从上季度的3项增至11项，部分措辞从潜在问题转为承认现存问题。报告披露财务内控不可再依赖、出口合规罚款可能重大、1180亿美元担保、H200对华业务计提4亿美元亏损、非上市证券约18亿美元减值，并首次警告129.3亿美元收购Hugging Face的交易可能受反开源游说影响。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ns0qkwq67kdj88r8bbihrw7ip"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T00:07:59Z",
+      "Title": "[AIHOT] CMU 推出 Safety Nudges 浏览器扩展，在 ChatGPT 和 Claude 对话中实时提示潜在风险",
+      "Url": "https://blog.ml.cmu.edu/2026/12/09/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/",
+      "Project": "https://blog.ml.cmu.edu/2026/12/09/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/",
+      "Snippet": "CMU 团队发布 Safety Nudges，一款 Chrome 扩展，用另一个提供商的外部 LLM 审查 ChatGPT 和 Claude 的对话，按 14 类风险（含过度自信、潜在幻觉、谄媚、拟人化语言、隐私风险）给出上下文警告、风险等级和证据片段。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mf66px38din3f2j8w1tv5zjpx"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T00:00:00Z",
+      "Title": "[Anthropic News (Mirror)] Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "Url": "https://www.anthropic.com/news/risk-report-updates",
+      "Project": "https://www.anthropic.com/news/risk-report-updates",
+      "Snippet": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T00:00:00Z",
+      "Title": "[AIHOT] Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
+      "Url": "https://claude.com/blog/claude-duet-waitlist-lifted",
+      "Project": "https://claude.com/blog/claude-duet-waitlist-lifted",
+      "Snippet": "Anthropic 宣布 Claude Duet 面向 Pro、Max、Ultra 和 Team 订阅用户全面开放，提供 iOS、Android、Mac 和网页端，EEA、英国和瑞士暂不支持，企业计划可申请私测。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wewrt2p0z437mwrvo6z7j2yvk"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-10T00:00:00Z",
+      "Title": "[AIHOT] Claude Duet 结束研究预览，正式向 Pro、Max、Ultra 和 Team 订阅者开放",
+      "Url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "Project": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "Snippet": "Anthropic 宣布 Claude Duet 正式结束研究预览，取消等待名单，向 Pro、Max、Ultra 和 Team 订阅者开放，支持 iOS、Android、Mac 和网页，暂不覆盖 EEA、英国和瑞士。相比预览版，正式版完成更多工作、减少打扰、与其他 Claude 产品整合更深、展示更多执行过程；发送邮件或购买等重要操作会先询问用户，但已排定的任务不会每次都问。 🔗 阅读原文 via AIHOT · https://aihot.news/items/po0uc8rmzyaagf1jaf74y9wgp"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T23:56:27Z",
+      "Title": "[Simon Willison Weblog] Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "Url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "Project": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "Snippet": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T23:56:00Z",
+      "Title": "[AIHOT] 卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端里互相派活协同",
+      "Url": "https://mp.weixin.qq.com/s/DJbTeSLYLn3qVMPA2O_5_g",
+      "Project": "https://mp.weixin.qq.com/s/DJbTeSLYLn3qVMPA2O_5_g",
+      "Snippet": "作者开源了名为 Agent Cast 的 Skill（MIT 协议，地址 https://github.com/KKKKhazix/khazix-skills/tree/main/agent-cast），让用户在 Claude Code、Codex、Antigravity 等原有 Agent 客户端中用一句话调用其他 Agent 协同，无需切换窗口复制粘贴。 🔗 阅读原文 via AIHOT · https://aihot.news/items/h0vjq2ogi3wrfrya4jbqn58gp"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T23:00:00Z",
+      "Title": "[AIHOT] 英国 AI Security Institute 发布首批三份前沿 AI 开发技术最佳实践草案",
+      "Url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+      "Project": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+      "Snippet": "英国 AI Security Institute（AISI）发布首批三份前沿 AI 开发技术最佳实践草案，覆盖高风险内部部署监控、AI R&D 自动化透明度以及高风险活动的风险文档三方面。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qbbn1wjxlpfm0jjnj93abjkq2"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T22:58:54Z",
+      "Title": "[Simon Willison Weblog] datasette-llama-server-mac 1.1.1a0",
+      "Url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "Project": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "Snippet": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command: uvx --with datasette-llama-ser..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T22:49:53Z",
+      "Title": "[Simon Willison Weblog] datasette-llama-server 0.1a0",
+      "Url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "Project": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "Snippet": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on the serve..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T22:34:48Z",
+      "Title": "[AIHOT] OpenClaw 12.6+ 支持 Google AI Ultra 订阅直连 Gemini 4 模型",
+      "Url": "https://x.com/openclaw/status/2130793311766233305",
+      "Project": "https://x.com/openclaw/status/2130793311766233305",
+      "Snippet": "OpenClaw 宣布 12.6+ 版本正式支持在产品内直接使用 Google AI Ultra 订阅，并获得 GoogleDeepMind 官方支持。用户可直接用 Gemini 4 模型，无需 API key，目前以 pilot 形式提供，采用独立用量额度，只需 Sign in with Google 登录。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sn59cjcw6fhpxaeobr1owdcxy"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T22:30:00Z",
+      "Title": "[AIHOT] Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4",
+      "Url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "Project": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "Snippet": "Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jtlb30g27wqyt8d2ost34n8b6"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T22:03:52Z",
+      "Title": "[AIHOT] Midjourney 向往期订阅用户发放 25 张免费图片额度以体验 V9 模型",
+      "Url": "https://x.com/midjourney/status/2130785527070949681",
+      "Project": "https://x.com/midjourney/status/2130785527070949681",
+      "Snippet": "Midjourney 宣布曾订阅但当前未付费的用户可直接登录，免费获得 25 张图片额度，试用其最新 V9 图像模型。其引用内容介绍 V9 带来 live-image 预览（输入时实时呈现）、4K 放大器、新编辑模型、更好的排版以及支持更长复杂提示词的 thinking mode。 🔗 阅读原文 via AIHOT · https://aihot.news/items/zhuc4lw7kbf9o3ee1zfic1c9b"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T21:45:40Z",
+      "Title": "[AIHOT] AI 加密恐慌解读：公钥密码学为何可能被 AI 攻破",
+      "Url": "https://www.understandingai.org/p/the-ai-encryption-scare-explained",
+      "Project": "https://www.understandingai.org/p/the-ai-encryption-scare-explained",
+      "Snippet": "Understanding AI 撰文解释近期 AI 与加密相关的风波：Anthropic 公布针对 ML-KEM 的理论攻击，NSA 随后建议加速向后量子密码过渡，Cloudflare CEO 称事情重大但不能透露细节。 🔗 阅读原文 via AIHOT · https://aihot.news/items/m6ozhpzejnj1rywp6d5504wn6"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T21:39:34Z",
+      "Title": "[AIHOT] 英伟达申报披露黄仁勋年度基本薪资降至1美元",
+      "Url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+      "Project": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+      "Snippet": "英伟达12月9日提交的申报披露，黄仁勋复任首席执行官后，年度基本薪资降至1美元，直至2028财年末不参加现金激励计划，也不会在预计于2027年3月进行的2028财年高管薪酬流程中获得新股权奖励。四位高管各获目标价值1,500万美元的限制性股票单位。Colette Kress因代理首席执行官另获25万美元现金津贴及目标价值2,000万美元的限制性股票单位。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wccql804om0qway3ngd09pfw7"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T21:15:28Z",
+      "Title": "[AIHOT] 美国首次起诉英伟达芯片走私案，解封短信显示 Alice Huang 疑似充当中间人",
+      "Url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "Project": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "Snippet": "美国司法部首次起诉三名男子，指控他们通过空壳公司和假服务器将约 25 亿美元的 Supermicro 服务器（含 Nvidia B200 和 H200 GPU）未经许可走私到中国，供 Megaspeed 等买家使用。解封短信显示，Alice Huang 疑似在交易中充当中间人，加快交付流程，但她未被列为被告。 🔗 阅读原文 via AIHOT · https://aihot.news/items/uyk1pbin8g7a067yosfrdovjb"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T21:11:14Z",
+      "Title": "[Pi Coding Agent Releases] v1.9.0",
+      "Url": "https://github.com/earendil-works/pi/releases/tag/v1.9.0",
+      "Project": "https://github.com/earendil-works/pi/releases/tag/v1.9.0",
+      "Snippet": "New Features Google AI Ultra plan sign-in : /login google-ai-ultra gives Gemini 4 Hydrogen, Neon, Carbon and Gemini 3.5 Flash-Lite on the plan's monthly allowance. See Google AI Ultra plan . Codemode api() lookup and a shorter description : scripts look up namespaces and tools with api() , and the tools scripts can call, MCP servers included, are l..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T20:27:24Z",
+      "Title": "[AIHOT] Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个",
+      "Url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "Project": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "Snippet": "Cloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，无需专用安全模型即可运行。盲测 10 个自家已修复漏洞找到 7 个，每次全量审计成本约 $15 到 $100，同代码两次运行一致率约 90%，高于所测开源工具的约 50%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T20:25:55Z",
+      "Title": "[Claude Code Releases] v2.1.341",
+      "Url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "Project": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "Snippet": "What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting in auto mode when \"defaultMode\": \"default\" is at the top level of your managed or user settings; they now start in manual mode Fixed plugins and skills from your claude.ai ac..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T20:19:52Z",
+      "Title": "[AIHOT] Midjourney 发布 V9 图像模型，新增 4K 放大、实时预览与 thinking mode",
+      "Url": "https://x.com/midjourney/status/2130759354194518145",
+      "Project": "https://x.com/midjourney/status/2130759354194518145",
+      "Snippet": "Midjourney 发布 V9 图像模型，主打更细腻、更细节的生成效果。新功能包括输入时的实时图像预览、4K 放大器、新的编辑模型、更好的排版文字，以及面向更长更复杂提示词的 thinking mode。 🔗 阅读原文 via AIHOT · https://aihot.news/items/z0o1t3hzpysd8oz1g6moybqqi"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T19:20:00Z",
+      "Title": "[AIHOT] MIT 研究用卫星测得 SpaceX Colossus 2 数据中心的 NOx 排放",
+      "Url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "Project": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "Snippet": "MIT 团队发表论文，首次利用 NASA TEMPO 卫星数据量化数据中心排放，测得孟菲斯 SpaceX Colossus 2 数据中心自 2026 年 1 月投运后区域 NOx 浓度明显上升，2025 年 8 月至 2026 年 8 月平均排放率约每小时 870 公斤，2026 年 8 月峰值达每小时 1250 公斤。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ck3uj76uq5xb6r9u00z666uab"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T18:00:00Z",
+      "Title": "[OpenAI News] OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "Url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "Project": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "Snippet": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-09T17:50:37Z",
+      "Title": "[AIHOT] Anthropic 推出 Claude Code 云端定时任务，支持定时、GitHub 事件和 /fire API 触发",
+      "Url": "https://x.com/adocomplete/status/2130721797083664851",
+      "Project": "https://x.com/adocomplete/status/2130721797083664851",
+      "Snippet": "Anthropic 开发者关系员工 Ado Kukic 介绍 Claude Code 云端定时任务（前称 routine）：保存的提示词、仓库、环境和连接器可按计划、GitHub 事件或带 bearer token 的 /fire API 端点触发。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rmhex6paz84r343ev166qjuj8"
+    }
+  ]
+}

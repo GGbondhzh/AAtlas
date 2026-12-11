@@ -1,0 +1,186 @@
+{
+  "source": "Trendshift",
+  "since": "2026-12-06T01:16:23.3713090+00:00",
+  "until": "2026-12-11T01:16:23.3713090+00:00",
+  "fetchedUtc": "2026-12-11T02:40:34.3322050+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "51bodila/all-uncensored-ai: One command picks the strongest uncensored AI model your computer can run, then installs and tunes it in Ollama so you can chat offline. [Trendshift #1]",
+      "Url": "https://trendshift.io/repositories/408521",
+      "Project": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "rehihyne1982/cowlick-hair: Hair and fur grooming add-on for Blender: apply 48 hairstyle and fur presets, comb hair guides, add clumping and flyaways, and finish with a ready Principled Hair shader and color presets. [Trendshift #2]",
+      "Url": "https://trendshift.io/repositories/407894",
+      "Project": "https://github.com/rehihyne1982/cowlick-hair"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "lipszuperna1977/quadloom-retopo: Quadloom Retopo is a Blender add-on for retopology: quad remeshing, poly strips, surface snapping, LOD generation and mesh cleanup in one 3D Viewport panel. Turn a heavy sculpt into a clean, game-ready quad mesh with good edge flow. [Trendshift #3]",
+      "Url": "https://trendshift.io/repositories/408162",
+      "Project": "https://github.com/lipszuperna1977/quadloom-retopo"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "gnomisunpu1979/dollyard-camera: Camera toolkit for Blender: build dolly track and crane rigs, add handheld camera shake, manage numbered shots with camera switching, animate rack focus and calculate depth of field from one sidebar tab. [Trendshift #4]",
+      "Url": "https://trendshift.io/repositories/407664",
+      "Project": "https://github.com/gnomisunpu1979/dollyard-camera"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "reutalmodil1979/clayvane-sculpt: Sculpt toolkit for Blender: a 36-preset brush library, Mask Studio, sculpt layers, dyntopo detail presets and one-click voxel remesh in one sidebar tab for faster, cleaner digital sculpting. [Trendshift #5]",
+      "Url": "https://trendshift.io/repositories/407666",
+      "Project": "https://github.com/reutalmodil1979/clayvane-sculpt"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "orkeveli1976/thicketry-scatter: Scatter brush add-on for Blender: paint grass, flowers, rocks and trees across any surface with a Geometry Nodes powered brush, density masks by slope, height and trail, layer presets and one-click bake to real geometry. [Trendshift #6]",
+      "Url": "https://trendshift.io/repositories/408222",
+      "Project": "https://github.com/orkeveli1976/thicketry-scatter"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "eltirera1986/tumblewick-sim: Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with connected chunks, a background bake queue and a cache manager that shows disk usage, finds stale caches and frees space. [Trendshift #7]",
+      "Url": "https://trendshift.io/repositories/408324",
+      "Project": "https://github.com/eltirera1986/tumblewick-sim"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "tiann/iDroid [Trendshift #8]",
+      "Url": "https://trendshift.io/repositories/405157",
+      "Project": "https://github.com/tiann/iDroid"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "anshpay/simbox: Run Apple's ecosystem at near-native speed on Linux — zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM. [Trendshift #9]",
+      "Url": "https://trendshift.io/repositories/408807",
+      "Project": "https://github.com/anshpay/simbox"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 [Trendshift #10]",
+      "Url": "https://trendshift.io/repositories/319451",
+      "Project": "https://github.com/ccch1mneyyy/dsh-Go"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. [Trendshift #11]",
+      "Url": "https://trendshift.io/repositories/358399",
+      "Project": "https://github.com/Koimsurai/Arke"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "RitOnchain/awesome-free-ai-apis: Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month. [Trendshift #12]",
+      "Url": "https://trendshift.io/repositories/408497",
+      "Project": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "vovanphuc/HarmoChrono: 48 kHz real-time streaming Voice Isolator (< 9 ms on CPU, zero PyTorch, pure Opset-17 ONNX, WebGPU/WASM) [Trendshift #13]",
+      "Url": "https://trendshift.io/repositories/403672",
+      "Project": "https://github.com/vovanphuc/HarmoChrono"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "Ray-lea/Argus: 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. [Trendshift #14]",
+      "Url": "https://trendshift.io/repositories/310031",
+      "Project": "https://github.com/Ray-lea/Argus"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "langbot-app/LangBot: Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow [Trendshift #15]",
+      "Url": "https://trendshift.io/repositories/15848",
+      "Project": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "Misakago/langcore-live2d-studio: Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill) [Trendshift #16]",
+      "Url": "https://trendshift.io/repositories/404940",
+      "Project": "https://github.com/Misakago/langcore-live2d-studio"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "skuza-oss/vodka: VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza [Trendshift #17]",
+      "Url": "https://trendshift.io/repositories/405394",
+      "Project": "https://github.com/skuza-oss/vodka"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "QwenLM/Qwen-SVG [Trendshift #18]",
+      "Url": "https://trendshift.io/repositories/407003",
+      "Project": "https://github.com/QwenLM/Qwen-SVG"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "zed-industries/gpui: A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 [Trendshift #19]",
+      "Url": "https://trendshift.io/repositories/375054",
+      "Project": "https://github.com/zed-industries/gpui"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "antfu/sketch-svg-match: Freehand sketch and visual similarity matching engine for SVG icons [Trendshift #20]",
+      "Url": "https://trendshift.io/repositories/406543",
+      "Project": "https://github.com/antfu/sketch-svg-match"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "aquamarine5/ChaoxingSignFaker: 伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能 Falsifying the signing activity of Chaoxing, supporting slide captcha and signing out, and location-signing by custom position, selecting a picture from gallery for photo-signing and all types. Also supported signing for infinite accounts in only one device [Trendshift #21]",
+      "Url": "https://trendshift.io/repositories/132022",
+      "Project": "https://github.com/aquamarine5/ChaoxingSignFaker"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "XiaomingX/ai-money-maker-handbook: ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights. [Trendshift #22]",
+      "Url": "https://trendshift.io/repositories/51662",
+      "Project": "https://github.com/XiaomingX/ai-money-maker-handbook"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "magnitudedev/magnitude: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. [Trendshift #23]",
+      "Url": "https://trendshift.io/repositories/79752",
+      "Project": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "ixiehao/ezNTFS: Read and write external NTFS disks on macOS with per-drive auto mount, verified copying, and safe ejection. [Trendshift #24]",
+      "Url": "https://trendshift.io/repositories/369785",
+      "Project": "https://github.com/ixiehao/ezNTFS"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. [Trendshift #25]",
+      "Url": "https://trendshift.io/repositories/26256",
+      "Project": "https://github.com/stablyai/orca"
+    }
+  ]
+}

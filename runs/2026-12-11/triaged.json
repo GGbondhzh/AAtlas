@@ -1,0 +1,606 @@
+{
+  "triagedUtc": "2026-12-11T02:47:36.7278170+00:00",
+  "mergedUtc": "2026-12-11T02:40:36.1196670+00:00",
+  "mode": "llm",
+  "agent": "agy",
+  "poolBeforeCap": 772,
+  "droppedBarePrereleases": 7,
+  "inputCount": 400,
+  "validCount": 400,
+  "fallbackCount": 0,
+  "chunksTotal": 13,
+  "callsMade": 13,
+  "chunksBisected": 0,
+  "chunksFailed": 0,
+  "calls": [
+    {
+      "n": 1,
+      "items": 31,
+      "sec": 31.8,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 2,
+      "items": 31,
+      "sec": 28.5,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 3,
+      "items": 29,
+      "sec": 32.7,
+      "exit": 0,
+      "valid": 29,
+      "ok": true
+    },
+    {
+      "n": 4,
+      "items": 30,
+      "sec": 30.4,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 5,
+      "items": 32,
+      "sec": 33.2,
+      "exit": 0,
+      "valid": 32,
+      "ok": true
+    },
+    {
+      "n": 6,
+      "items": 34,
+      "sec": 37.1,
+      "exit": 0,
+      "valid": 34,
+      "ok": true
+    },
+    {
+      "n": 7,
+      "items": 31,
+      "sec": 30.4,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 8,
+      "items": 34,
+      "sec": 32.7,
+      "exit": 0,
+      "valid": 34,
+      "ok": true
+    },
+    {
+      "n": 9,
+      "items": 30,
+      "sec": 25.6,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 10,
+      "items": 33,
+      "sec": 35.1,
+      "exit": 0,
+      "valid": 33,
+      "ok": true
+    },
+    {
+      "n": 11,
+      "items": 33,
+      "sec": 28.5,
+      "exit": 0,
+      "valid": 33,
+      "ok": true
+    },
+    {
+      "n": 12,
+      "items": 32,
+      "sec": 29.4,
+      "exit": 0,
+      "valid": 32,
+      "ok": true
+    },
+    {
+      "n": 13,
+      "items": 20,
+      "sec": 24.7,
+      "exit": 0,
+      "valid": 20,
+      "ok": true
+    }
+  ],
+  "top": [
+    {
+      "Id": "T344",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Apache 2.0 diffusion MoE LLM hitting 61.1% SWE-bench Verified with day-0 vLLM support.",
+      "Entities": [
+        "ZAYA1.5-8B-Diffusion",
+        "Zyphra",
+        "vLLM"
+      ],
+      "Key": "zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "TimeUtc": "2026-12-10T21:58:44Z",
+      "Title": "ZAYA1.5-8B-Diffusion: open-weights diffusion LLM, 8.8B MoE with 1.3B active, 61.1% SWE-bench Verified, ~1,200 tok/s per request on one B200 (Apache 2.0) [r/LocalLLaMA 29]",
+      "Snippet": "Weights: [https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion](https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion) Runs in vLLM with day-0 support: vllm/vllm-openai:zaya (AMD: vllm/vllm-openai-rocm:zaya) I led post-training and data for this model at Zyphra. Happy to answer any questions!",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yhurum/",
+      "Project": "https://zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "Sources": [
+        "HN Broad",
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T293",
+      "Track": "experience",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Empirical benchmark comparing six Java AI agent libraries with code.",
+      "Entities": [
+        "Java"
+      ],
+      "Key": "gh:standardapplied/helios-benchmark",
+      "TimeUtc": "2026-12-10T03:03:16Z",
+      "Title": "Show HN: Benchmarking six Java AI agent libs on scripted local server",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50832927",
+      "Project": "https://github.com/standardapplied/helios-benchmark",
+      "Sources": [
+        "Show HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 6
+    },
+    {
+      "Id": "T142",
+      "Track": "tool",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Novel pure-Rust trace-JIT compiler compiling MCP tool chains to WASM.",
+      "Entities": [
+        "Skillc",
+        "MCP",
+        "WASM"
+      ],
+      "Key": "gh:bleedzzzz/skillc",
+      "TimeUtc": "2026-12-10T14:32:22Z",
+      "Title": "Show HN: Skillc – Pure-Rust trace-JIT compiler for MCP tool chains to WASM",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50838734",
+      "Project": "https://github.com/bleedZzzz/skillc",
+      "Sources": [
+        "Show HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T243",
+      "Track": "research",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Microsoft paper shows minimal shell-only harness beats first-party harnesses by 5.1pts at 49% lower cost.",
+      "Entities": [
+        "Freehand",
+        "Claude Code",
+        "Codex"
+      ],
+      "Key": "reddit:1ye5kfq",
+      "TimeUtc": "2026-12-06T08:55:05Z",
+      "Title": "Microsoft paper finds that frontier agents score higher at lower cost when the harness gives them only a shell and stops deciding for them. Freehand beat each model's own first-party harness every time, by 5.1 points on average at 49% lower cost. [r/ClaudeCode 1088]",
+      "Snippet": "Microsoft paper finds that frontier agents score higher at lower cost when the harness gives them only a shell and stops deciding for them. Harnesses like Codex, Claude Code, and Gemini CLI wrap models in long prompts, 20+ tools, fixed timeouts, and automatic memory compaction. These presets fix choices before the model even sees the task. They built Freehand: 1 bash tool, a ch...",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ye5kfq/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 1
+    },
+    {
+      "Id": "T095",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Microsoft MAI Code 2.1 hits rank 6 on AA Coding Index at 1/10 cost.",
+      "Entities": [
+        "MAI Code 2.1",
+        "GitHub Copilot",
+        "GPT 6.2 Astra"
+      ],
+      "Key": "x.com/MicrosoftAI/status/2131059553689280603",
+      "TimeUtc": "2026-12-10T16:12:45Z",
+      "Title": "[AIHOT] Microsoft MAI Code 2.1 以 1/10 成本在 AA Coding Index 达到第 6 名，与 GPT 6.2 Astra 同分",
+      "Snippet": "Microsoft AI 宣布 MAI Code 2.1 在 Artificial Analysis Coding Agent Index 得分 53，排第 6，与 GPT 6.2 Astra 同分但每任务成本约为其 1/10，比 MAI Code 2 提升 14 分。该结果基于 GitHub Copilot CLI 测得，官方称即将通过 GitHub Copilot 和 Microsoft Foundry 向开发者开放。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hre9tyu0grzfxjlzob4grej7h",
+      "Url": "https://x.com/MicrosoftAI/status/2131059553689280603",
+      "Project": "https://x.com/MicrosoftAI/status/2131059553689280603",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 0
+    },
+    {
+      "Id": "T164",
+      "Track": "experience",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Session materialization approach outperforming complex agent memory systems, with code.",
+      "Entities": [],
+      "Key": "gh:cocoindex-io/cocomem",
+      "TimeUtc": "2026-12-10T18:58:39Z",
+      "Title": "Show HN: Simple materialization over sessions beats complicate memory for agents [4]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50842501",
+      "Project": "https://github.com/cocoindex-io/cocomem",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T304",
+      "Track": "tool",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Self-hosted, model-agnostic autonomous AI penetration testing agent.",
+      "Entities": [
+        "ARTEX"
+      ],
+      "Key": "gh:baarai/artex",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "BaaRai/ARTEX: ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. [+34521 stars this month]",
+      "Snippet": "",
+      "Url": "https://github.com/BaaRai/ARTEX",
+      "Project": "https://github.com/BaaRai/ARTEX",
+      "Sources": [
+        "GitHub Trending",
+        "HN Broad"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T197",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Major Claude Code release adding cloud scheduled, event, and API triggers.",
+      "Entities": [
+        "Anthropic",
+        "Claude Code"
+      ],
+      "Key": "x.com/adocomplete/status/2130721797083664851",
+      "TimeUtc": "2026-12-09T17:50:37Z",
+      "Title": "[AIHOT] Anthropic 推出 Claude Code 云端定时任务，支持定时、GitHub 事件和 /fire API 触发",
+      "Snippet": "Anthropic 开发者关系员工 Ado Kukic 介绍 Claude Code 云端定时任务（前称 routine）：保存的提示词、仓库、环境和连接器可按计划、GitHub 事件或带 bearer token 的 /fire API 端点触发。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rmhex6paz84r343ev166qjuj8",
+      "Url": "https://x.com/adocomplete/status/2130721797083664851",
+      "Project": "https://x.com/adocomplete/status/2130721797083664851",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 0
+    },
+    {
+      "Id": "T183",
+      "Track": "experience",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Empirical benchmark of LLM monitors safeguarding AI agent payment actions.",
+      "Entities": [],
+      "Key": "maxtaylor.me/articles/i-ran-3-465-scams-past-33-ai-guards-here-s-who-caught-them-ethglobal",
+      "TimeUtc": "2026-12-10T12:26:30Z",
+      "Title": "Show HN: Benchmarking LLM monitors that guard an AI agent's payments",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50837255",
+      "Project": "https://www.maxtaylor.me/articles/i-ran-3-465-scams-past-33-ai-guards-here-s-who-caught-them-ethglobal",
+      "Sources": [
+        "Show HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T339",
+      "Track": "tool",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Official QwenLM open-source repository for SVG generation.",
+      "Entities": [
+        "QwenLM",
+        "Qwen-SVG"
+      ],
+      "Key": "gh:qwenlm/qwen-svg",
+      "TimeUtc": "2026-12-11T01:16:23Z",
+      "Title": "QwenLM/Qwen-SVG [Trendshift #18]",
+      "Snippet": "",
+      "Url": "https://trendshift.io/repositories/407003",
+      "Project": "https://github.com/QwenLM/Qwen-SVG",
+      "Sources": [
+        "HN",
+        "Reddit",
+        "Trendshift"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T216",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "OpenAI integrates the Codex agent loop into the Agents SDK.",
+      "Entities": [
+        "OpenAI",
+        "Codex",
+        "Agents SDK"
+      ],
+      "Key": "youtube:KDUzBAwAaok",
+      "TimeUtc": "2026-12-06T13:12:15Z",
+      "Title": "OpenAI Moves the Codex Loop Into the Agents SDK (Build Signal)",
+      "Snippet": "",
+      "Url": "https://www.youtube.com/watch?v=KDUzBAwAaok",
+      "Project": null,
+      "Sources": [
+        "YouTube"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 0
+    },
+    {
+      "Id": "T054",
+      "Track": "experience",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Empirical local inference comparison (80 t/s at 100k ctx) between llama.cpp and Strata.",
+      "Entities": [
+        "Qwen4-35B-A3B",
+        "llama.cpp",
+        "Strata"
+      ],
+      "Key": "huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "TimeUtc": "2026-12-09T00:55:38Z",
+      "Title": "Qwen4 finally got me to move on from llama.cpp [r/LocalLLaMA 555]",
+      "Snippet": "My system: 5070 ti 16gb vram + 32gb system ram Using **llama.cpp** on [Unsloth's Qwen4-35B-A3B-UD-IQ4\\_XS](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) gguf: I got **80t/s** at 100k context kv q5\\_1. vision enabled Using **Strata** on [Unsloth's Qwen4-35B-A3B-UD-IQ4\\_XS](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) gguf (converted): I got **150t/s** at 262k context ...",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1ygdctq/",
+      "Project": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    }
+  ],
+  "crossSourceEntities": [
+    {
+      "entity": "claude code",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "reddit",
+        "trendshift",
+        "youtube"
+      ],
+      "platformCount": 6
+    },
+    {
+      "entity": "codex",
+      "platforms": [
+        "feeds",
+        "github",
+        "reddit",
+        "trendshift",
+        "youtube"
+      ],
+      "platformCount": 5
+    },
+    {
+      "entity": "claude",
+      "platforms": [
+        "feeds",
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "mcp",
+      "platforms": [
+        "github",
+        "hn",
+        "youtube"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "orca",
+      "platforms": [
+        "github",
+        "trendshift",
+        "v2ex"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "qwen-svg",
+      "platforms": [
+        "hn",
+        "reddit",
+        "trendshift"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "qwen4-35b-a3b",
+      "platforms": [
+        "reddit",
+        "v2ex",
+        "youtube"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "qwenlm",
+      "platforms": [
+        "hn",
+        "reddit",
+        "trendshift"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "amazon",
+      "platforms": [
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "anthropic",
+      "platforms": [
+        "feeds",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "antigravity",
+      "platforms": [
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "artex",
+      "platforms": [
+        "github",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "cursor",
+      "platforms": [
+        "github",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "gemini 4",
+      "platforms": [
+        "feeds",
+        "youtube"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "gemini transcribe 1",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "google",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "google antigravity",
+      "platforms": [
+        "feeds",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "langbot",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "llama.cpp",
+      "platforms": [
+        "feeds",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "openai",
+      "platforms": [
+        "feeds",
+        "youtube"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "pi",
+      "platforms": [
+        "hn",
+        "youtube"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "strata",
+      "platforms": [
+        "github",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "vllm",
+      "platforms": [
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "zaya1.5-8b-diffusion",
+      "platforms": [
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "zyphra",
+      "platforms": [
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 2
+    }
+  ],
+  "suspiciousInstructions": []
+}

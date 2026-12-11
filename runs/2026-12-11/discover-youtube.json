@@ -1,0 +1,326 @@
+{
+  "source": "YouTube",
+  "since": "2026-12-06T01:16:23.3713090+00:00",
+  "until": "2026-12-11T01:16:23.3713090+00:00",
+  "fetchedUtc": "2026-12-11T02:40:18.2934310+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-10T18:30:10Z",
+      "Title": "How to Install and Use Codex CLI for Beginners | Free Coding with AI Course, Lesson 6 (Bolt IoT)",
+      "Url": "https://www.youtube.com/watch?v=0YXZ4YiamWY",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-10T16:30:19Z",
+      "Title": "How to Secure AI-Generated Code Using a Security MCP Server (Aikido Security)",
+      "Url": "https://www.youtube.com/watch?v=bE5HxqcFXA8",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-10T16:24:12Z",
+      "Title": "Codex CLI Setup: Grok Bot + FREE Astra 6.2 (No API Bill) (Ty Shane)",
+      "Url": "https://www.youtube.com/watch?v=3hPyiNcXAbI",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-10T15:56:35Z",
+      "Title": "🔥 Another big feature: the Kitchen MCP Server (Kitchen)",
+      "Url": "https://www.youtube.com/watch?v=NMon7w7YqMM",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-10T15:10:43Z",
+      "Title": "OpenAI Codex CLI Dots: always-on agents added (FreeLLMArena)",
+      "Url": "https://www.youtube.com/watch?v=m1vz8p-WBUc",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-10T14:12:13Z",
+      "Title": "Why AI System Design Is a MUST-Learn Skill in 2027 (Krish Naik)",
+      "Url": "https://www.youtube.com/watch?v=8XGcjk6BHqQ",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-10T13:55:01Z",
+      "Title": "Introducing Onshape Labs Metadata MCP Server! (Onshape)",
+      "Url": "https://www.youtube.com/watch?v=rXNxlt0jREA",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-10T13:25:25Z",
+      "Title": "Don't Pay for Firecrawl: Use the Local Version Instead (Firecrawl)",
+      "Url": "https://www.youtube.com/watch?v=gqPI0IFijuQ",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-10T13:19:45Z",
+      "Title": "Claude Code Review, explained (Claude)",
+      "Url": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-10T09:00:20Z",
+      "Title": "【最新】Anthropic公式が発表したClaude Codeで月30万を狙える副業TOP3 (むっちょ【Claude Code×ひとり起業攻略】)",
+      "Url": "https://www.youtube.com/watch?v=3bFvLEjPAw8",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-10T08:00:01Z",
+      "Title": "Claude Code Tutorial for Beginners (Desktop App) (Kevin Stratvert)",
+      "Url": "https://www.youtube.com/watch?v=orWqp7D_asg",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-10T01:36:51Z",
+      "Title": "I Connected Dreamina CLI to Codex & Automated Marketing Content with AI (Creatorly AI)",
+      "Url": "https://www.youtube.com/watch?v=6xw_I26pc8c",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-09T16:47:03Z",
+      "Title": "【速報】Codex CLI更新！Cloud自動化の3条件 (AIで自動で動画を作る工場)",
+      "Url": "https://www.youtube.com/watch?v=-k18scq7kgk",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-09T13:00:08Z",
+      "Title": "Claude Code for Beginners: Full Tutorial (Luke Barousse)",
+      "Url": "https://www.youtube.com/watch?v=M4AEsP5EX4Y",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-09T12:21:29Z",
+      "Title": "【必見】コメント欄のガチ勢の皆さんの活用術を紹介【Duet/Claude Code/Projects】 (fussa AI ch)",
+      "Url": "https://www.youtube.com/watch?v=A4CuyuwB9EM",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-09T12:04:36Z",
+      "Title": "How to vibe-code a 3D diorama portfolio w/ Claude Code, Three.js, Vite+, Rex, and Waku (devaslife)",
+      "Url": "https://www.youtube.com/watch?v=_oMiwKisJZU",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-09T11:39:37Z",
+      "Title": "Microsoft's Entra MCP Server Can Now Write to Your Tenant (Live Demo) (Merill Fernando)",
+      "Url": "https://www.youtube.com/watch?v=QAG-Ft1JypM",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-09T10:26:20Z",
+      "Title": "Build Your First MCP Server in Python | Part II | RAG into MCP Server | Advanced AI Playlist | MIK (codestorywithMIK)",
+      "Url": "https://www.youtube.com/watch?v=EXEof0DDQsQ",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-09T06:15:10Z",
+      "Title": "MCP Servers Explained: Why Not Just Use the API? (Anton Putra)",
+      "Url": "https://www.youtube.com/watch?v=CeVqBxt8oGg",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-09T03:54:17Z",
+      "Title": "Claude + Blender Is The Best Way To Make AI Shorts (Free Skill) (Nafay 3D)",
+      "Url": "https://www.youtube.com/watch?v=WD1SF9tdEsQ",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-09T02:34:49Z",
+      "Title": "Pi vs Codex CLI on Qwen4-35B-A3B (R9700): Which Should You Use? (BizFlowAI)",
+      "Url": "https://www.youtube.com/watch?v=Qh-CQO_oSy8",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-08T19:33:13Z",
+      "Title": "How to Setup ShadCN MCP Server in Claude Code (Evan Gudmestad)",
+      "Url": "https://www.youtube.com/watch?v=Mblu8DdyldY",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-08T19:01:48Z",
+      "Title": "November 2026: Crashlytics for Web, Android in AI Studio, Agent Skills, Gemini 4 & CLI updates! (Firebase)",
+      "Url": "https://www.youtube.com/watch?v=vKJhuW8yaOs",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-08T17:15:12Z",
+      "Title": "They're Lying to You About AI Agents (Here's What Claude ACTUALLY Said) (Simon Scrapes)",
+      "Url": "https://www.youtube.com/watch?v=bE-s1DQzh1E",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-08T15:40:39Z",
+      "Title": "The 10 AI Skills That Will Create Millionaires in 2027 (Nate Herk | AI Automation)",
+      "Url": "https://www.youtube.com/watch?v=BNBex2O6hG4",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-08T15:37:25Z",
+      "Title": "AI Agents Are Dead: Why Anthropic Engineers Stopped Building New AI Agent (Sam Arden AI)",
+      "Url": "https://www.youtube.com/watch?v=a4rSLs41U6M",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-08T13:37:51Z",
+      "Title": "10 Codex CLI Tips, Tested on My Video Pipeline (Jerry康康 | AI Builder)",
+      "Url": "https://www.youtube.com/watch?v=OG9BNh_yLcg",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-08T13:09:09Z",
+      "Title": "10 MUST Know Antigravity Skills For Coding Agents🔥 (AI with Thiru)",
+      "Url": "https://www.youtube.com/watch?v=vf6x4h9N-vM",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-08T12:00:18Z",
+      "Title": "How to use AI agents to grow YOUR skills, too (Lars Faye)",
+      "Url": "https://www.youtube.com/watch?v=GRfh_nZebQM",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-07T15:59:41Z",
+      "Title": "The End of AI Agents? What You Need to Know About 'Skills' (Noor Mohammad)",
+      "Url": "https://www.youtube.com/watch?v=UTqLQPekihI",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-07T14:12:49Z",
+      "Title": "Hermes AI Agent Is Way Better Than It Looks (10 New Features Worth Trying) (Vaibhav Sisinty)",
+      "Url": "https://www.youtube.com/watch?v=bprl-MykwXQ",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-07T10:45:52Z",
+      "Title": "One skill file for every AI agent, via MCP (n8n)",
+      "Url": "https://www.youtube.com/watch?v=QE9i-wcDRQc",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-07T09:26:30Z",
+      "Title": "Learn FastMCP Part 1: Build Your First MCP Server in Python | Tools, Resources & Claude (nomadcoder)",
+      "Url": "https://www.youtube.com/watch?v=RL3LFnr8HwU",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-07T09:00:19Z",
+      "Title": "「いい感じにして」はNGです。Claude Codeで8時間の作業が1時間になる、やってはいけない20のこと【初心者向け】 (AIの中の人)",
+      "Url": "https://www.youtube.com/watch?v=H9sbLLxtb5w",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-07T03:00:36Z",
+      "Title": "Can AI Trade Your Account? Testing the tastytrade MCP Server (tastylive)",
+      "Url": "https://www.youtube.com/watch?v=J4PQGCBXnqk",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-06T23:10:01Z",
+      "Title": "Codexで並行作業、再開で見分ける目印はどこにある？ (スラのAI実験室)",
+      "Url": "https://www.youtube.com/watch?v=OhCRh8D7YkE",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-06T18:02:16Z",
+      "Title": "When to Use Skills, MCP, RAG or Memory in AI Agents (Real Project) (Dr. Maryam Miradi)",
+      "Url": "https://www.youtube.com/watch?v=4DXnnCECEN4",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-06T16:00:40Z",
+      "Title": "I Wasted 1000+ Hours using Claude Code Wrong. Here's What I'd Do Instead (Maddy Zhang)",
+      "Url": "https://www.youtube.com/watch?v=O7DN7V65F4k",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-06T15:21:27Z",
+      "Title": "How to Connect Claude AI to Siemens TIA Portal Using MCP Server & TIA Openness (Engineering made Easy (Ing ME))",
+      "Url": "https://www.youtube.com/watch?v=Le2MHjYJEfU",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-06T15:00:10Z",
+      "Title": "Stop Giving AI Agents Full Access to Your PC (David Bombal)",
+      "Url": "https://www.youtube.com/watch?v=-NpQm8EsyDE",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-06T14:49:24Z",
+      "Title": "How to Use the New Codex CLI (Step by Step, 2026) (Shipped Tonight)",
+      "Url": "https://www.youtube.com/watch?v=NrewKbg6zT0",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-06T13:12:15Z",
+      "Title": "OpenAI Moves the Codex Loop Into the Agents SDK (Build Signal)",
+      "Url": "https://www.youtube.com/watch?v=KDUzBAwAaok",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-06T11:00:05Z",
+      "Title": "How AI Designs a PCB in KiCad: MCP Explained (KiCad MCP Server) (Krapic)",
+      "Url": "https://www.youtube.com/watch?v=c-vqigS6fHg",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-06T05:45:34Z",
+      "Title": "Not Getting Finance Jobs? Learn These 7 AI Skills in 2027! (Nandini Agrawal)",
+      "Url": "https://www.youtube.com/watch?v=narsefsUSvs",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-06T04:45:06Z",
+      "Title": "Watch this Video and I’ll Make You UNSTOPPABLE with Claude Code (Christian Peverelli)",
+      "Url": "https://www.youtube.com/watch?v=m12Nmojkd5g",
+      "Project": null
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="aaa-daily-report" content="2026-12-11">
+  <title>AI 技术日报 · 2026 年 12 月 11 日</title>
+  <style>
+    :root { color-scheme: light; font: 17px/1.8 "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; color: #172e32; background: #f4f5f0; }
+    body { max-width: 44rem; margin: auto; padding: clamp(20px, 5vw, 72px) 24px; }
+    header { border-bottom: 2px solid #275b53; padding-bottom: 1rem; }
+    h1 { font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.2; margin: .25em 0; }
+    h2 { font-size: 1.25rem; margin: 1.6em 0 .45em; }
+    p { margin: .55em 0; }
+    time, footer { color: #4d625f; font-size: .86rem; }
+    blockquote { margin: 1rem 0; border-left: 3px solid #357569; padding: .7rem 1rem; background: #e5eeea; }
+    table { border-collapse: collapse; margin: .8rem 0; font-size: .92rem; }
+    th, td { border-bottom: 1px solid #bac7c0; padding: .3rem .8rem .3rem 0; text-align: left; }
+    td.n { text-align: right; font-variant-numeric: tabular-nums; }
+    a { color: #185b50; text-underline-offset: .16em; }
+    a:focus-visible { outline: 2px solid #185b50; outline-offset: 3px; }
+    footer { border-top: 1px solid #bac7c0; margin-top: 2rem; padding-top: .7rem; }
+  </style>
+</head>
+<body>
+  <header><time datetime="2026-12-11">2026 年 12 月 11 日 · 悉尼</time><h1>AI 技术日报</h1></header>
+  <main>
+    <h2>问 Claude Code「上次我们怎么定的」时，直接告诉它旧会话日志在哪：作者测试里，60 题答对数从 12–23 题升到 56–58 题，不用装记忆工具</h2>
+    <p><strong>作者自测，本机没有安装或复现。</strong>开源工具 <code>cocomem</code> 给 Claude Code、Codex 等的本地会话日志建全文索引（SQLite，不用向量库），让 agent 能搜自己的旧对话。对你更有用的是它的对照组：什么都不装，只在提示词里写明日志的位置和格式，准确率就和装了工具差不多。</p>
+    <table>
+      <tr><th>测试（Claude Code 无头模式）</th><th>什么都不说</th><th>装 cocomem</th><th>只告知日志位置</th></tr>
+      <tr><td>LongMemEval V1-S，Sonnet 5.5</td><td class="n">12.0 / 60</td><td class="n">56.3 / 60</td><td class="n">56.3 / 60</td></tr>
+      <tr><td>LongMemEval V1-S，Opus 5.5</td><td class="n">22.7 / 60</td><td class="n">58.0 / 60</td><td class="n">58.3 / 60</td></tr>
+      <tr><td>BEAM 10M，Sonnet 5.5（0–1 分）</td><td class="n">0.183</td><td class="n">0.589</td><td class="n">0.685</td></tr>
+      <tr><td>BEAM 10M，Opus 5.5（0–1 分）</td><td class="n">0.220</td><td class="n">0.673</td><td class="n">0.713</td></tr>
+    </table>
+    <p>作者的解释是，没人提醒时 Claude 很少会去翻旧日志。工具的优势主要在费用：历史最长的 BEAM 10M 上，Opus 5.5 每次运行的中位费用是 0.121 美元，直接读原始日志是 0.239 美元；历史较短的 V1-S 上只差一点（0.049 对 0.055 美元）。</p>
+    <p><strong>可以做的：</strong>需要找回旧决定时，把这段话贴进会话：</p>
+    <blockquote>回答前先查旧会话：日志在 <code>~/.claude/projects/</code> 下，每个项目一个文件夹，每个会话一个 <code>.jsonl</code> 文件。先用关键词搜索，只读命中的片段，不要整份读入；回答时注明出自哪个会话、哪一天，没找到就直说。</blockquote>
+    <p>另外留意保留期：Claude Code 默认自动删除超过 30 天的会话日志，由 <code>cleanupPeriodDays</code> 控制。桌面端会话在 v2.1.248 及以后默认不按这个期限删。重要决定仍应写进项目文件。</p>
+    <p><strong>边界：</strong>测试时关掉了 <code>CLAUDE.md</code> 和自动记忆，旧日志是唯一的历史来源；你的项目已有这两样和 <code>runs/</code> 记录，提升应该会小得多。测试由工具作者自己做，裁判模型是 Opus 5.5，不能和别处公布的 LongMemEval 分数比较。日志是明文，可能含有命令输出里的密钥，别让 agent 把原文贴进公开仓库。<a href="https://github.com/cocoindex-io/cocomem">GitHub 仓库</a> · <a href="https://github.com/cocoindex-io/cocomem/blob/main/specs/benchmark_plan.md">测试方案与置信区间</a> · <a href="https://news.ycombinator.com/item?id=50842501">作者的 HN 帖</a> · <a href="https://code.claude.com/docs/en/claude-directory">Claude Code 日志保留说明</a></p>
+    <p><code>反馈：有用 / 不要 https://github.com/cocoindex-io/cocomem</code></p>
+
+    <h2>Claude Code 云端定时任务：电脑关着也能跑，但新建时会默认带上你所有的连接器，保存前先删掉用不到的</h2>
+    <p><strong>Anthropic 官方文档，本机未登录创建。</strong>这个功能原名 routines，现在改叫 scheduled tasks，仍是研究预览，Pro、Max 等订阅可用。它把提示词、仓库、环境和连接器存成一份配置，可以按时间、GitHub 事件或一次 HTTP 请求（<code>/fire</code>）触发，在 Anthropic 的云端运行。</p>
+    <p>要留意的是默认权限。账号里已连接的连接器会<strong>全部默认加入</strong>，Claude 运行时可以用它们，包括写入；云端会话默认以 auto mode 开始，由分类模型决定放行还是拦截，多数操作不会停下来问你。它发出的提交、消息都以你的身份出现。</p>
+    <p><strong>可以做的：</strong></p>
+    <blockquote>只读仓库和公开网页、电脑关着也要跑的活，才放云端：用 <code>/schedule</code> 或网页创建，到 Advanced settings 的 Connectors 里删掉用不到的，再点一次 Run now，并打开运行记录看它实际做了什么。要读本机文件或用本机登录状态的活，继续留在本机。</blockquote>
+    <p><strong>边界：</strong>云端每次都是重新克隆仓库，读不到本机文件；最短间隔 1 小时；默认网络只放行一份白名单，抓普通网页要自己加域名；用量从订阅额度里扣。历史里显示成功，只代表会话正常结束，不代表活干完了。本项目的心跳要调用本机的 <code>codex</code>、<code>agy</code> 和桌面发布，不适合整套搬过去。<a href="https://code.claude.com/docs/en/routines">官方文档</a> · <a href="https://code.claude.com/docs/en/scheduled-tasks">云端、桌面端与 /loop 对比</a></p>
+    <p><code>反馈：有用 / 不要 https://x.com/adocomplete/status/2130721797083664851</code></p>
+  </main>
+  <footer>截至悉尼 12 月 11 日，采样窗口为 UTC 12 月 6 日 01:16 至 12 月 11 日 01:16，粗分前候选池 772 项，agy 语义粗分 400 条全部成功（0 回退）。<strong>本轮采集不完整：HF Daily Papers 和 HN 未完整采到，这两个来源未能完整核实，采样截止没有前移。</strong>本轮打开了 GitHub、Claude Code 官方文档、Hacker News、厂商官网和个人博客上的原文；X 与 Reddit 的原帖打不开，第二条的线索来自 X，正文依据的是官方文档。没写进正文的候选：微软 MAI Code 2.1 在 Artificial Analysis 的 Coding Agent Index 得 53 分，与 GPT-6.2 Astra 持平，每任务约 0.52 美元，但按促销价计算，而且还没开放使用（只读到二手报道）；Zyphra 的 ZAYA1.5-8B-Diffusion（Apache 2.0，自报 SWE-bench Verified 61.1%）速度数据都在一张 B200 上测得，没给家用显卡数据；Reddit 有人称在 5070 Ti 上把 Qwen4-35B-A3B 从 llama.cpp 换到 Strata 后由 80 升到 150 token/秒，只看到摘要，两边上下文设置也不同，留给本地模型测试参考；一篇付款监控测试发现，几个漏判不重叠的便宜模型组合后通过率 95%，但环境是模拟的、agent 是脚本；Qwen-SVG 项目页没写模型大小和运行方法；Skillc 是 0.1.0 实验版，只有一次演示数据；Java agent 库对比由参测库的作者自己做；渗透测试工具 ARTEX 没有给出效果数据；「Codex 循环移入 Agents SDK」的视频只读到标题，没找到对应的官方公告；微软 Freehand 论文 12 月 7 日已写过。</footer>
+</body>
+</html>

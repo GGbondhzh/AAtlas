@@ -1,0 +1,28 @@
+{
+  "since": "2026-12-06T01:16:23.3713090+00:00",
+  "until": "2026-12-11T01:16:23.3713090+00:00",
+  "fetchedUtc": "2026-12-11T02:40:34.3408580+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "succeeded": [
+    "Show HN",
+    "V2EX",
+    "HN Broad",
+    "Reddit",
+    "YouTube",
+    "Lobsters",
+    "Feeds",
+    "GitHub Trending",
+    "skills.sh Trending",
+    "Trendshift"
+  ],
+  "partial": [
+    "HF Daily Papers",
+    "HN"
+  ],
+  "failed": [],
+  "partialNotes": [],
+  "targeted": false,
+  "complete": false
+}

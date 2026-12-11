@@ -1,0 +1,437 @@
+{
+  "source": "HN Broad",
+  "since": "2026-12-06T01:16:23.3713090+00:00",
+  "until": "2026-12-11T01:16:23.3713090+00:00",
+  "fetchedUtc": "2026-12-11T02:29:59.2255340+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-11T01:00:30Z",
+      "Title": "A Show HN with 2 points and no comments got 60 cold emails [31]",
+      "Url": "https://news.ycombinator.com/item?id=50847154",
+      "Project": "https://eskibars.github.io/eskibars/HN-50694644/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-11T00:50:44Z",
+      "Title": "Godot 4.8 – Putting all the pieces together [17]",
+      "Url": "https://news.ycombinator.com/item?id=50847058",
+      "Project": "https://godotengine.org/releases/4.8/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-11T00:31:36Z",
+      "Title": "Artex: AI autonomous penetration testing system [37]",
+      "Url": "https://news.ycombinator.com/item?id=50846892",
+      "Project": "https://github.com/BaaRai/ARTEX"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T23:32:35Z",
+      "Title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware [63]",
+      "Url": "https://news.ycombinator.com/item?id=50846306",
+      "Project": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T23:24:53Z",
+      "Title": "Man detained by ICE for 2 years burns hands while doing electrical work [14]",
+      "Url": "https://news.ycombinator.com/item?id=50846218",
+      "Project": "https://apnews.com/article/mississippi-ice-detention-facility-work-program-immigration-geo-group-corecivic-86676cf2839c56772af01f50de6aa32e"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T22:42:52Z",
+      "Title": "Don McLean, singer of American Pie, dies at 81 [11]",
+      "Url": "https://news.ycombinator.com/item?id=50845779",
+      "Project": "https://www.bbc.co.uk/news/articles/cmregl3w379wo"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T22:24:02Z",
+      "Title": "Foreign Hackers Reportedly Breached U.S. Cyber Command [83]",
+      "Url": "https://news.ycombinator.com/item?id=50845570",
+      "Project": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T22:11:26Z",
+      "Title": "Netanyahu is ousted as prime minister of Israel [27]",
+      "Url": "https://news.ycombinator.com/item?id=50845418",
+      "Project": "https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime-minister-israel-digvid-vrtc"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T21:26:55Z",
+      "Title": "Is Bitcoin dead, for real this time? [17]",
+      "Url": "https://news.ycombinator.com/item?id=50844779",
+      "Project": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T21:22:46Z",
+      "Title": "Giving Agents a Real Computer [10]",
+      "Url": "https://news.ycombinator.com/item?id=50844720",
+      "Project": "https://hubspot.engineering/blog/giving-agents-a-real-computer/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T20:48:43Z",
+      "Title": "Bring back netbooks please [198]",
+      "Url": "https://news.ycombinator.com/item?id=50844197",
+      "Project": "https://jetgirl.art/bring-back-netbooks-please/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T20:47:30Z",
+      "Title": "The Bubble Is Labor [16]",
+      "Url": "https://news.ycombinator.com/item?id=50844177",
+      "Project": "https://danielmiessler.com/blog/the-real-bubble-is-human-labor"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T20:38:34Z",
+      "Title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel [325]",
+      "Url": "https://news.ycombinator.com/item?id=50844068",
+      "Project": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
+      "Snippet": "https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime..."
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T20:24:57Z",
+      "Title": "Visualizing code helps a lot [152]",
+      "Url": "https://news.ycombinator.com/item?id=50843876",
+      "Project": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T20:23:05Z",
+      "Title": "Paradigm shift in software engineering – optimizing without learning a language [30]",
+      "Url": "https://news.ycombinator.com/item?id=50843853",
+      "Project": "https://blog.trylle.com/paradigm-shift-cleverlang"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T20:13:06Z",
+      "Title": "GitLab pushes a prompt injection to every instance [418]",
+      "Url": "https://news.ycombinator.com/item?id=50843712",
+      "Project": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T20:06:35Z",
+      "Title": "MyTcl Is a Tcl/Tk IDE [91]",
+      "Url": "https://news.ycombinator.com/item?id=50843623",
+      "Project": "https://wiki.tcl-lang.org/page/MyTcl+2"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T20:05:21Z",
+      "Title": "German restaurant serves up the full grandma experience [103]",
+      "Url": "https://news.ycombinator.com/item?id=50843600",
+      "Project": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T20:02:47Z",
+      "Title": "Nix Quiz [12]",
+      "Url": "https://news.ycombinator.com/item?id=50843546",
+      "Project": "https://figsoda.github.io/nix-quiz/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T20:01:47Z",
+      "Title": "Attention really is all you need [354]",
+      "Url": "https://news.ycombinator.com/item?id=50843521",
+      "Project": "https://nickalexander.org/attention-really-is-all-you-need.html"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T20:01:02Z",
+      "Title": "Hyundai's hydrogen EV drove 912 miles straight, beating Toyota's world record [18]",
+      "Url": "https://news.ycombinator.com/item?id=50843513",
+      "Project": "https://electrek.co/2026/12/09/hyundais-hydrogen-ev-drove-912-miles-straight-beating-toyotas-world-record/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T19:48:39Z",
+      "Title": "David Fowler has decided to leave Microsoft [51]",
+      "Url": "https://news.ycombinator.com/item?id=50843304",
+      "Project": "https://twitter.com/davidfowl/status/2131099696584429998"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T19:46:33Z",
+      "Title": "Show HN: pistograph - Design and 3D print a pyramid relief [11]",
+      "Url": "https://news.ycombinator.com/item?id=50843268",
+      "Project": "https://pistograph.com"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T19:46:01Z",
+      "Title": "How Boom Supersonic is building a jet engine from scratch [video] [61]",
+      "Url": "https://news.ycombinator.com/item?id=50843262",
+      "Project": "https://www.youtube.com/watch?v=-ieJwYq4j-o"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T19:44:36Z",
+      "Title": "Worst Car Rental Ever [570]",
+      "Url": "https://news.ycombinator.com/item?id=50843242",
+      "Project": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T19:41:47Z",
+      "Title": "FlowLog is now 4x faster than Soufflé on static analysis [13]",
+      "Url": "https://news.ycombinator.com/item?id=50843191",
+      "Project": "https://github.com/flowlog-rs/flowlog"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T19:40:09Z",
+      "Title": "Art is best seen in person [83]",
+      "Url": "https://news.ycombinator.com/item?id=50843169",
+      "Project": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T19:39:30Z",
+      "Title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding [93]",
+      "Url": "https://news.ycombinator.com/item?id=50843159",
+      "Project": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T19:38:22Z",
+      "Title": "What's going on here, with this human? [15]",
+      "Url": "https://news.ycombinator.com/item?id=50843142",
+      "Project": "https://grahamduncan.blog/whats-going-on-here/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T19:37:37Z",
+      "Title": "Grafana introduces open-weight models for Observability [169]",
+      "Url": "https://news.ycombinator.com/item?id=50843120",
+      "Project": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T19:24:20Z",
+      "Title": "What's the most unethical use of AI you've seen that's still 100% legal? [11]",
+      "Url": "https://news.ycombinator.com/item?id=50842911",
+      "Project": null
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T19:22:59Z",
+      "Title": "The Alot is Better Than You at Everything [19]",
+      "Url": "https://news.ycombinator.com/item?id=50842893",
+      "Project": "http://hyperboleandahalf.blogspot.com/2010/04/alot-is-better-than-you-at-everything.html"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T19:17:07Z",
+      "Title": "The vulnerability flood is 40 years of technical debt [pdf] [231]",
+      "Url": "https://news.ycombinator.com/item?id=50842801",
+      "Project": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T19:14:01Z",
+      "Title": "Dexter-1-0.8B – fastest open source computer use VLA [42]",
+      "Url": "https://news.ycombinator.com/item?id=50842741",
+      "Project": "https://steelmanlabs.com/blog/dexter-1-08b"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T19:12:12Z",
+      "Title": "Behind the Curtain: Unsafe AI Houses [15]",
+      "Url": "https://news.ycombinator.com/item?id=50842713",
+      "Project": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T19:11:45Z",
+      "Title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO [332]",
+      "Url": "https://news.ycombinator.com/item?id=50842707",
+      "Project": "https://maccus.fr/en/deepseek-ipo-250-billion/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T19:05:40Z",
+      "Title": "TIME's Person of the Year Is a Piracy Kingpin [16]",
+      "Url": "https://news.ycombinator.com/item?id=50842601",
+      "Project": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T19:03:02Z",
+      "Title": "Only half of full-time workers can afford to cover basic expenses, study finds [18]",
+      "Url": "https://news.ycombinator.com/item?id=50842560",
+      "Project": "https://www.cbsnews.com/news/living-wage-study-full-time-workers-basic-expenses/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T18:59:11Z",
+      "Title": "Two House bills target open-weight AI with KYC checks and weight-release bans [178]",
+      "Url": "https://news.ycombinator.com/item?id=50842509",
+      "Project": "https://twitter.com/superalesha/status/2130956967006908910"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T18:55:46Z",
+      "Title": "Claude likes to silently change your contracts [88]",
+      "Url": "https://news.ycombinator.com/item?id=50842439",
+      "Project": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T18:42:38Z",
+      "Title": "CSS Wrapped 2026 [71]",
+      "Url": "https://news.ycombinator.com/item?id=50842243",
+      "Project": "https://developer.chrome.com/blog/css-wrapped-2026"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T18:38:00Z",
+      "Title": "The danger of giving your boss feedback [16]",
+      "Url": "https://news.ycombinator.com/item?id=50842191",
+      "Project": "https://www.economist.com/business/2026/12/10/the-danger-of-giving-your-boss-feedback"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T18:28:53Z",
+      "Title": "Evangelion UI [316]",
+      "Url": "https://news.ycombinator.com/item?id=50842081",
+      "Project": "https://www.ff.bio/ui/evangelion"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T18:25:25Z",
+      "Title": "Private equity is making pet care worse, vets and owners say [427]",
+      "Url": "https://news.ycombinator.com/item?id=50842022",
+      "Project": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T18:07:47Z",
+      "Title": "Fly consolidating 17 datacenters into 6 [19]",
+      "Url": "https://news.ycombinator.com/item?id=50841736",
+      "Project": "https://fly.io/region-consolidation"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T18:03:56Z",
+      "Title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us [118]",
+      "Url": "https://news.ycombinator.com/item?id=50841671",
+      "Project": "https://www.youtube.com/watch?v=claxN4oxDuY"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T18:02:22Z",
+      "Title": "Agents write code faster than we can review it [12]",
+      "Url": "https://news.ycombinator.com/item?id=50841647",
+      "Project": "https://extra.dev/blog/agents-write-code-faster-than-we-can-review-it"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T17:23:50Z",
+      "Title": "I Worked for Larry Ellison: What I Saw at Oracle Will Shock You [video] [13]",
+      "Url": "https://news.ycombinator.com/item?id=50841115",
+      "Project": "https://www.youtube.com/watch?v=8dyCQvourQ4"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T17:17:34Z",
+      "Title": "Gemini Transcribe 1 [422]",
+      "Url": "https://news.ycombinator.com/item?id=50841026",
+      "Project": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T17:14:05Z",
+      "Title": "GitHub Issues, Again [55]",
+      "Url": "https://news.ycombinator.com/item?id=50840975",
+      "Project": null,
+      "Snippet": "Github is having issues with actions again, no official reports from them but everything has stopped at my company. EDIT: The status page has been updated"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T17:10:09Z",
+      "Title": "\"We formalized the Italian law using Lean and found 1,658 errors\" [29]",
+      "Url": "https://news.ycombinator.com/item?id=50840927",
+      "Project": "https://twitter.com/dom_gag_96/status/2130686408608162082"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T17:04:23Z",
+      "Title": "What 490k people told Anthropic they want from AI [88]",
+      "Url": "https://news.ycombinator.com/item?id=50840859",
+      "Project": "https://institute.anthropic.com/your-thoughts-on-ai/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T16:47:56Z",
+      "Title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI [48]",
+      "Url": "https://news.ycombinator.com/item?id=50840628",
+      "Project": null,
+      "Snippet": "Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - which model to use was the biggest question. So we released benchmarks - https://benchmarks.cekura.a..."
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T16:39:16Z",
+      "Title": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch [17]",
+      "Url": "https://news.ycombinator.com/item?id=50840526",
+      "Project": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T16:28:29Z",
+      "Title": "Angine de Poitrine's Math Rhythms Explained [video] [12]",
+      "Url": "https://news.ycombinator.com/item?id=50840357",
+      "Project": "https://www.youtube.com/watch?v=frXX5KWYUaY"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T16:14:23Z",
+      "Title": "Does YC still accept non-AI startups since most of the hype is all about AI? [132]",
+      "Url": "https://news.ycombinator.com/item?id=50840177",
+      "Project": null,
+      "Snippet": "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas."
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T15:50:39Z",
+      "Title": "GitHub – Dec 10th 2026 outage [20]",
+      "Url": "https://news.ycombinator.com/item?id=50839855",
+      "Project": null,
+      "Snippet": "No server is currently available to service your request. Sorry about that. Please try refreshing and contact us if the problem persists."
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T15:17:24Z",
+      "Title": "Ask HN: Is \"automating science via AI\" just code for curing aging? [20]",
+      "Url": "https://news.ycombinator.com/item?id=50839323",
+      "Project": null,
+      "Snippet": "Could it be that some AI startups describe their goal as automating science because they want to be taken seriously and avoid being judged for what really motivates their founders: a personal desire to postpone their own deaths for as long as possible?"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T15:15:43Z",
+      "Title": "HashiCorp HCP Terraform is still down (over 22 hrs) [17]",
+      "Url": "https://news.ycombinator.com/item?id=50839300",
+      "Project": "https://status.hashicorp.com"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-10T14:57:43Z",
+      "Title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement [82]",
+      "Url": "https://news.ycombinator.com/item?id=50839045",
+      "Project": "https://whyileftgoogle.ai/"
+    }
+  ]
+}
