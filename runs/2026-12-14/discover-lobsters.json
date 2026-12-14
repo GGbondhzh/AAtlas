@@ -1,0 +1,25 @@
+{
+  "source": "Lobsters",
+  "since": "2026-12-09T04:52:32.4924400+00:00",
+  "until": "2026-12-14T04:52:32.4924400+00:00",
+  "fetchedUtc": "2026-12-14T05:06:10.9761210+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Lobsters",
+      "TimeUtc": "2026-12-12T00:40:38Z",
+      "Title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning [3]",
+      "Url": "https://lobste.rs/s/apni1v/evolution_strategies_at_scale_llm_fine",
+      "Project": "https://arxiv.org/abs/2509.24372"
+    },
+    {
+      "Source": "Lobsters",
+      "TimeUtc": "2026-12-11T17:05:35Z",
+      "Title": "A Statement from Cryptography Researchers [48]",
+      "Url": "https://lobste.rs/s/qtl2h5/statement_from_cryptography",
+      "Project": "https://cryptography-letter.ai/"
+    }
+  ]
+}

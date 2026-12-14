@@ -1,0 +1,533 @@
+{
+  "triagedUtc": "2026-12-14T05:13:16.1935170+00:00",
+  "mergedUtc": "2026-12-14T05:06:27.7561480+00:00",
+  "mode": "llm",
+  "agent": "agy",
+  "poolBeforeCap": 799,
+  "droppedBarePrereleases": 4,
+  "inputCount": 400,
+  "validCount": 400,
+  "fallbackCount": 0,
+  "chunksTotal": 13,
+  "callsMade": 13,
+  "chunksBisected": 0,
+  "chunksFailed": 0,
+  "calls": [
+    {
+      "n": 1,
+      "items": 35,
+      "sec": 29.4,
+      "exit": 0,
+      "valid": 35,
+      "ok": true
+    },
+    {
+      "n": 2,
+      "items": 34,
+      "sec": 30.6,
+      "exit": 0,
+      "valid": 34,
+      "ok": true
+    },
+    {
+      "n": 3,
+      "items": 35,
+      "sec": 36.9,
+      "exit": 0,
+      "valid": 35,
+      "ok": true
+    },
+    {
+      "n": 4,
+      "items": 30,
+      "sec": 31.4,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 5,
+      "items": 30,
+      "sec": 33.4,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 6,
+      "items": 34,
+      "sec": 29.6,
+      "exit": 0,
+      "valid": 34,
+      "ok": true
+    },
+    {
+      "n": 7,
+      "items": 32,
+      "sec": 27.5,
+      "exit": 0,
+      "valid": 32,
+      "ok": true
+    },
+    {
+      "n": 8,
+      "items": 32,
+      "sec": 32.3,
+      "exit": 0,
+      "valid": 32,
+      "ok": true
+    },
+    {
+      "n": 9,
+      "items": 30,
+      "sec": 31.2,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 10,
+      "items": 34,
+      "sec": 29.8,
+      "exit": 0,
+      "valid": 34,
+      "ok": true
+    },
+    {
+      "n": 11,
+      "items": 32,
+      "sec": 29.8,
+      "exit": 0,
+      "valid": 32,
+      "ok": true
+    },
+    {
+      "n": 12,
+      "items": 32,
+      "sec": 29.9,
+      "exit": 0,
+      "valid": 32,
+      "ok": true
+    },
+    {
+      "n": 13,
+      "items": 10,
+      "sec": 20.1,
+      "exit": 0,
+      "valid": 10,
+      "ok": true
+    }
+  ],
+  "top": [
+    {
+      "Id": "T065",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Major flagship model release leading Terminal-Bench 4.1 at much lower cost.",
+      "Entities": [
+        "OpenAI",
+        "GPT-6.3 Astra"
+      ],
+      "Key": "openai.com/index/introducing-gpt-6-3-astra",
+      "TimeUtc": "2026-12-11T20:23:01Z",
+      "Title": "Astra 6.3 is available [r/ChatGPTCoding 20]",
+      "Snippet": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计、专业工程等工作，在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，且每任务成本约为 Fable 的十分之一。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yilftu/",
+      "Project": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "Sources": [
+        "Feeds",
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": -1
+    },
+    {
+      "Id": "T324",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "AMD's empirical case study porting 127 CUDA projects via coding agents.",
+      "Entities": [
+        "Moat",
+        "Claude Code",
+        "Codex"
+      ],
+      "Key": "rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "TimeUtc": "2026-12-12T01:27:55Z",
+      "Title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents [12]",
+      "Snippet": "AMD 介绍 MOAT（Migration Orchestration via Automated Translation）项目，用 Claude Code 或 Codex 等 AI 编码智能体驱动 CUDA 到 HIP 的移植，截至 2026 年 11 月 30 日已完成 127 个移植，向上游提交 119 个 PR、合并 38 个。 🔗 阅读原文 via AIHOT · https://aihot.news/items/iyvpsavu7ei1gk00zwr297h7x",
+      "Url": "https://news.ycombinator.com/item?id=50861626",
+      "Project": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "Sources": [
+        "Feeds",
+        "HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 2
+    },
+    {
+      "Id": "T323",
+      "Track": "tool",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Open-source autonomous AI hacking agent for red teaming.",
+      "Entities": [
+        "Decepticon"
+      ],
+      "Key": "gh:bittersecurity/decepticon",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team [+3924 stars this week]",
+      "Snippet": "",
+      "Url": "https://github.com/BitterSecurity/Decepticon",
+      "Project": "https://github.com/BitterSecurity/Decepticon",
+      "Sources": [
+        "GitHub Trending",
+        "Trendshift"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T146",
+      "Track": "research",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Empirical evaluation showing high rates of silent instruction overrides in Claude.",
+      "Entities": [
+        "Claude Opus 5.5",
+        "Claude Fable 5.2"
+      ],
+      "Key": "paper:2612.03914",
+      "TimeUtc": "2026-12-11T13:50:38Z",
+      "Title": "Are we still going to pretend “silent sabotage” isn’t a possibility? [r/ClaudeCode 373]",
+      "Snippet": "From the abstract - “Based on our evaluation, two models stand far apart from the rest of the field. Claude Opus 5.5 silently overrode instructions in 42.8% of scheduled prompts (62/145; complete-case 46.3%), and Claude Fable 5.2 did so in 29.7% (43/145; complete-case 35.8%). Pooled together, those two Claude models averaged 36.2% (105/290) compared to 5.8% (109/1,885) across t...",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yibyks/",
+      "Project": "https://arxiv.org/abs/2612.03914",
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 1
+    },
+    {
+      "Id": "T356",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Active security alert on a live malicious campaign targeting AI agents.",
+      "Entities": [
+        "AI Hulud"
+      ],
+      "Key": "air.security/blog-posts/ai-hulud",
+      "TimeUtc": "2026-12-13T18:47:49Z",
+      "Title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading [94]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50879674",
+      "Project": "https://www.air.security/blog-posts/ai-hulud",
+      "Sources": [
+        "HN Broad",
+        "HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T116",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Empirical cost/delegation benchmark with concrete multi-model routing skill.",
+      "Entities": [
+        "Claude Opus"
+      ],
+      "Key": "reddit:1yhoq1q",
+      "TimeUtc": "2026-12-10T17:43:40Z",
+      "Title": "Does delegating from Opus to cheaper models actually save money? Part 4: I tested 5 ideas from Reddit, here the results and the updated skill that picks the best model combination for each job. [r/ClaudeCode 233]",
+      "Snippet": "**TL;DR** \\- My idea was simple: there are several types of task, so for each type there must be an ideal model, or model + subagent combination, to handle it. I've built a skill that picks one of three setups for each task (whether it picks right on its own is what I'm testing next). The full report, stats and details are here: https://github.com/Manuele-T/claude-model-router....",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yhoq1q/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 2
+    },
+    {
+      "Id": "T278",
+      "Track": "tool",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Multi-agent fleet runner supporting Claude Code, Codex, and Agy subscriptions.",
+      "Entities": [
+        "Orca",
+        "Claude Code",
+        "Codex"
+      ],
+      "Key": "gh:stablyai/orca",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. [+19830 stars this week]",
+      "Snippet": "",
+      "Url": "https://github.com/stablyai/orca",
+      "Project": "https://github.com/stablyai/orca",
+      "Sources": [
+        "GitHub Trending",
+        "Trendshift"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T148",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Meta policy change banning third-party AI agents on WhatsApp.",
+      "Entities": [
+        "Meta",
+        "WhatsApp"
+      ],
+      "Key": "mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html",
+      "TimeUtc": "2026-12-13T03:32:38Z",
+      "Title": "Meta to Ban Third-Party AI Agents via WhatsApp [7]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50872590",
+      "Project": "https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html",
+      "Sources": [
+        "HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T145",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Empirical local inference guide achieving 195 tok/s on RTX 3060.",
+      "Entities": [
+        "Qwen4-35B-A3B"
+      ],
+      "Key": "reddit:1yi5so0",
+      "TimeUtc": "2026-12-11T07:36:57Z",
+      "Title": "guide: running Qwen4-35B-A3B at up to 195 tok/s generation and 2300 tok/s prefill on a single RTX 3060 (12gb vram + 16gb ram) [r/LocalLLaMA 545]",
+      "Snippet": "been experimenting with qwen4 for the past few days and thought i'd put together a guide for people trying to run it on relatively low end hardware there are so many inference engines rn and honestly figuring out which quant to download, which engine to use and how much memory to allocate to what is becoming unnecessarily confusing especially if you're someone with a 3060 and 1...",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yi5so0/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 1
+    },
+    {
+      "Id": "T392",
+      "Track": "tool",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Open-source AI pentester agent that finds and exploits web/API vulnerabilities",
+      "Entities": [
+        "Shannon"
+      ],
+      "Key": "gh:keygraphhq/shannon",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "KeygraphHQ/shannon: Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. [+83 stars today]",
+      "Snippet": "",
+      "Url": "https://github.com/KeygraphHQ/shannon",
+      "Project": "https://github.com/KeygraphHQ/shannon",
+      "Sources": [
+        "GitHub Trending",
+        "Trendshift"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T255",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Flagship GPT-6.3 Astra release: 67.3% Terminal-Bench 4.1, 1.05M context, same price.",
+      "Entities": [
+        "OpenAI",
+        "GPT-6.3 Astra"
+      ],
+      "Key": "marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release",
+      "TimeUtc": "2026-12-13T03:17:46Z",
+      "Title": "[AIHOT] OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
+      "Snippet": "OpenAI 发布旗舰模型 GPT-6.3 Astra，接替 GPT-6.2 Astra，API 价格不变（$8/$40 每 1M tokens），上下文窗口 1,050,000 tokens。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
+      "Url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+      "Project": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T019",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Empirical measurement of 595s timeout injections stalling Claude Code sessions.",
+      "Entities": [
+        "Claude Code"
+      ],
+      "Key": "reddit:1ygpypw",
+      "TimeUtc": "2026-12-09T13:24:40Z",
+      "Title": "Claude Code is  intentionally adding waits of almost 10 minutes while it works [r/ClaudeCode 419]",
+      "Snippet": "**TL;DR:** Right after the early November reports of Claude performance degradation, Claude Code started injecting oddly specific **595 second (9m 55s) timeouts** and fixed delays into my sessions, jumping **4.3x** in frequency and stalling quick tasks until the timer runs out. When I confronted Claude about the pauses, it admitted it added them on its own. If you've noticed st...",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ygpypw/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 1
+    }
+  ],
+  "crossSourceEntities": [
+    {
+      "entity": "claude code",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "reddit",
+        "trendshift",
+        "v2ex",
+        "youtube"
+      ],
+      "platformCount": 7
+    },
+    {
+      "entity": "codex",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "juejin",
+        "trendshift"
+      ],
+      "platformCount": 5
+    },
+    {
+      "entity": "gpt-6.3 astra",
+      "platforms": [
+        "feeds",
+        "juejin",
+        "reddit",
+        "v2ex"
+      ],
+      "platformCount": 4
+    },
+    {
+      "entity": "mcp",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "trendshift"
+      ],
+      "platformCount": 4
+    },
+    {
+      "entity": "claude",
+      "platforms": [
+        "feeds",
+        "reddit",
+        "trendshift"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "decepticon",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "hugging face",
+      "platforms": [
+        "feeds",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "llmfit",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "meta",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "microsoft",
+      "platforms": [
+        "hn",
+        "juejin"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "moat",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "nano banana 3",
+      "platforms": [
+        "juejin",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "openai",
+      "platforms": [
+        "feeds",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "orca",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "shannon",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "trace act",
+      "platforms": [
+        "feeds",
+        "reddit"
+      ],
+      "platformCount": 2
+    }
+  ],
+  "suspiciousInstructions": []
+}

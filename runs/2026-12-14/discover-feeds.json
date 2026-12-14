@@ -1,0 +1,491 @@
+{
+  "source": "Feeds",
+  "since": "2026-12-09T04:52:32.4924400+00:00",
+  "until": "2026-12-14T04:52:32.4924400+00:00",
+  "fetchedUtc": "2026-12-14T05:06:19.0230220+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T00:16:17Z",
+      "Title": "[AIHOT] Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU",
+      "Url": "https://x.com/rohanpaul_ai/status/2132268402618343702",
+      "Project": "https://x.com/rohanpaul_ai/status/2132268402618343702",
+      "Snippet": "Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 AI 实验室至六家，并给出中国境内存在 Blackwell 集群的直接证据。估算中国运营方可访问约 12.6 万块数据中心版 Blackwell GPU（B200、B300、GB200、GB300），其中约 2.7 万至 4 万块在中国境内，其余约 8.5 万块位于亚洲离岸集群；16 个带指纹的开源模型训练案例如共享 GPU 池约需 1.1 万块，独立池中位数为 19,576 块。分析还发现伪装硬件、仓促清理的仓库及潜在网络瓶颈的迹象。 🔗 阅读原文 via AIHOT · https://aihot.news/items/o0itqrdje1lwwdp6gwlrs6g8h"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-13T23:45:15Z",
+      "Title": "[Simon Willison Weblog] shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "Url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "Project": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "Snippet": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website whi..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-13T22:16:51Z",
+      "Title": "[Simon Willison Weblog] GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "Url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "Project": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "Snippet": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his ..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-13T21:00:00Z",
+      "Title": "[AIHOT] Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+      "Url": "https://x.com/adocomplete/status/2132219006992142626",
+      "Project": "https://x.com/adocomplete/status/2132219006992142626",
+      "Snippet": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的 pptx、xlsx、docx、pdf Skills 以及用户自行上传的 Skills 都能在请求中加载。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-13T11:22:52Z",
+      "Title": "[AIHOT] 数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+      "Url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "Project": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "Snippet": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。 🔗 阅读原文 via AIHOT · https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-13T03:17:46Z",
+      "Title": "[AIHOT] OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
+      "Url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+      "Project": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+      "Snippet": "OpenAI 发布旗舰模型 GPT-6.3 Astra，接替 GPT-6.2 Astra，API 价格不变（$8/$40 每 1M tokens），上下文窗口 1,050,000 tokens。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-13T00:00:00Z",
+      "Title": "[Armin Ronacher] A Language For Nobody",
+      "Url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "Project": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "Snippet": "Earlier in the year I wrote about what a language for agents . The basic premise was that there would be languages for agents and probably that they take quite a bit of Go and effect systems. Mere ten months later and there has been a Cambrian explosion of people dabbling with languages for agents. But in some sense we have moved on so quickly that..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-12T23:54:53Z",
+      "Title": "[Simon Willison Weblog] Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "Url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "Project": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "Snippet": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not requir..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-12T23:35:39Z",
+      "Title": "[Simon Willison Weblog] datasette-auth-atproto 0.1",
+      "Url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "Project": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "Snippet": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol ha..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-12T22:48:08Z",
+      "Title": "[AIHOT] GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个",
+      "Url": "https://x.com/arena/status/2131883829619290542",
+      "Project": "https://x.com/arena/status/2131883829619290542",
+      "Snippet": "Arena 发布 Agent Arena Index 数据，GPT-6.3 Astra (Max) 排名第 2（前代 6.2 为第 13），使 OpenAI 成为仅次于 Anthropic 的第 2 名实验室。 🔗 阅读原文 via AIHOT · https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-12T22:01:05Z",
+      "Title": "[OpenAI Codex Releases] 0.177.4",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "Snippet": "Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-12T20:10:33Z",
+      "Title": "[AIHOT] https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
+      "Url": "https://x.com/arena/status/2131844174781845787",
+      "Project": "https://x.com/arena/status/2131844174781845787",
+      "Snippet": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20 🔗 阅读原文 via AIHOT · https://aihot.news/items/ds20e77g90x1qy6extieyq8ek"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-12T20:09:29Z",
+      "Title": "[OpenAI Codex Releases] 0.178.0-alpha.5",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
+      "Snippet": "Release 0.178.0-alpha.5"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-12T19:00:01Z",
+      "Title": "[AIHOT] Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
+      "Url": "https://x.com/adocomplete/status/2131826423690109002",
+      "Project": "https://x.com/adocomplete/status/2131826423690109002",
+      "Snippet": "Anthropic 开发者关系的 Ado Kukic 演示 Claude Code 的 Learn by Doing 输出风格：Claude 给出含 Context、Your Task 和 Guidance 的提示后暂停，等你写完代码并确认，它会先点评一条见解再继续。开启方式为在 v2.1.269 及以上版本运行 /output-style learning。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-12T17:37:39Z",
+      "Title": "[OpenAI Codex Releases] 0.178.0-alpha.4",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
+      "Snippet": "Release 0.178.0-alpha.4"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-12T17:27:55Z",
+      "Title": "[AIHOT] OpenAI 11月营收目标大面积未达成，增长明显放缓",
+      "Url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "Project": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "Snippet": "据《华尔街日报》报道，OpenAI 11月多数营收目标未达成，企业产品销售额差 42%，企业客户销售环比仅增 1%，消费者业务增 6%，年化营收约 500 亿美元。放缓可能原因是年内降价和 GPT 6.2 反响平平，公司希望刚发布的 6.3 Astra 能扭转局面。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-12T11:01:38Z",
+      "Title": "[AIHOT] OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO",
+      "Url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+      "Project": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+      "Snippet": "据《华尔街日报》数据，OpenAI 11 月几乎全部季度目标未达成，企业业务缺口达 42%，总营收环比仅增长 3%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-12T08:32:33Z",
+      "Title": "[AIHOT] OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
+      "Url": "https://www.ithome.com/1/040/972.htm",
+      "Project": "https://www.ithome.com/1/040/972.htm",
+      "Snippet": "OpenAI 核心产品与平台负责人 Thibault Sottiaux 表示，GPT-6.3 Astra 能较好响应用户的时间限制，可用“两分钟内要答案”或“可花 20 分钟、更看重质量”等指令调整响应节奏和输出质量。 🔗 阅读原文 via AIHOT · https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-12T08:02:16Z",
+      "Title": "[Antigravity CLI Releases] 1.5.30",
+      "Url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.30",
+      "Project": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.30",
+      "Snippet": "Added automatic fallback to the CLI's bundled Python runtime on Linux, macOS, and Windows for local MCP servers in official first-party Marketplace plugins and organization-managed plugins when no usable python3 or python interpreter is on PATH (skipping uninstalled Windows Store aliases and unconfigured macOS Command Line Tools shims without openi..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-12T04:30:34Z",
+      "Title": "[AIHOT] OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频",
+      "Url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "Project": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "Snippet": "OpenAI 在成立 11 周年当天发布旗舰模型 GPT-6.3 Astra，定位为编码、专业工作和设计模型，面向 Plus、Pro、Business、Enterprise、Edu 及 API 开放。官方称其单任务成本显著低于前代，API 定价与 6.2 持平但速度提升约 25%，并新增最长 24 小时的持久推理模式以及原生音频、视频理解能力。第三方评测显示其在多项基准上接近或领先同期前沿模型，同时在成本效率、3D 渲染与设计任务上获得较多正面反馈。 🔗 阅读原文 via AIHOT · https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-12T03:26:19Z",
+      "Title": "[AIHOT] 作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
+      "Url": "https://x.com/aiwarts/status/2131591452425912595",
+      "Project": "https://x.com/aiwarts/status/2131591452425912595",
+      "Snippet": "作者为 GPT-6.3 Astra Persistent Mode（持久模式）编写了一个新提示语，加入执行过程中自我打分和自我修正的逻辑。提示词要求模型开工前复述理解并确认红线、及格线和止损线，之后进入自我打回循环，逐项核查未通过就改到通过，最终按成品、自检证据和待人工复核事项三部分交卷。 🔗 阅读原文 via AIHOT · https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-12T00:02:00Z",
+      "Title": "[AIHOT] OpenAI 发布 GPT-6.3 Astra，实测原生音视频感知与24小时持续模式",
+      "Url": "https://mp.weixin.qq.com/s/hyMTfYGVwqakF9zPK97Prg",
+      "Project": "https://mp.weixin.qq.com/s/hyMTfYGVwqakF9zPK97Prg",
+      "Snippet": "OpenAI 发布 GPT-6.3 Astra，已在 ChatGPT、Codex 和 API 全面推送，上下文窗口105万 Token，价格不变，订阅可用量提升至上一代3倍，生成速度提升25%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ta7rvstzvsicvx64u69gu3054"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-12T00:00:00Z",
+      "Title": "[Armin Ronacher] Debugging Routers",
+      "Url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+      "Project": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+      "Snippet": "I have been using Pi quite excessively for things that are not coding. In particular, troubleshooting. Because it runs in a terminal, you can have it running on remote servers trivially and even in recovery consoles. Models for a while have also been really quite good at debugging networking equipment. Except that when that is your actual internet,..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T23:52:35Z",
+      "Title": "[Simon Willison Weblog] Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "Url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "Project": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "Snippet": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL qu..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T23:28:18Z",
+      "Title": "[OpenAI Codex Releases] 0.177.3",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "Snippet": "New Features GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. ( #67276 ) Bug Fixes Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. ( #67276 ) Changelog Full Changelog: rust-v0.177.1...rust-v0.177.3"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T22:48:19Z",
+      "Title": "[Pi Coding Agent Releases] v1.10.0",
+      "Url": "https://github.com/earendil-works/pi/releases/tag/v1.10.0",
+      "Project": "https://github.com/earendil-works/pi/releases/tag/v1.10.0",
+      "Snippet": "New Features GPT-6.3 Astra : available on the openai and openai-codex providers. See Providers . llama.cpp thinking levels from the chat template : models whose template reports effort levels offer exactly those in /thinking (Qwen3.8: low , medium , xhigh ), and a level turns thinking on even where the server sets reasoning = off . See Thinking lev..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T22:30:41Z",
+      "Title": "[Simon Willison Weblog] GPT-6.3 Astra",
+      "Url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "Project": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "Snippet": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T21:16:05Z",
+      "Title": "[Simon Willison Weblog] datasette-graphql 3.2a0",
+      "Url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "Project": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "Snippet": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T20:02:51Z",
+      "Title": "[AIHOT] OpenAI 发布 GPT-6.3 Astra，OpenClaw 已可试用",
+      "Url": "https://x.com/openclaw/status/2131479848019530056",
+      "Project": "https://x.com/openclaw/status/2131479848019530056",
+      "Snippet": "OpenAI 发布 GPT-6.3 Astra，称其在编码、视觉设计和专业工作上设定前沿，还能端到端构建包括视频在内的作品。Plus、Pro 和 Business 用户在同一套餐下可用量较 GPT-6.2 Astra 增加 3 倍。OpenClaw 转发了该公告并称用户现可在 OpenClaw 中试用 GPT-6.3 Astra。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mdvu0f37yjnrmatvgw0buifrm"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T20:01:52Z",
+      "Title": "[AIHOT] OpenAI 开始向多档用户推送 GPT-6.3 Astra",
+      "Url": "https://x.com/OpenAI/status/2131479599213351401",
+      "Project": "https://x.com/OpenAI/status/2131479599213351401",
+      "Snippet": "OpenAI 宣布 GPT-6.3 Astra 今日开始在 ChatGPT Work 和 Codex 中向 Plus、Pro、Business、Enterprise 和 Edu 用户推送。API 中的 gpt-6.3-astra 是其迄今最快的前沿模型，定价与 GPT-6.2 Astra 相同。 🔗 阅读原文 via AIHOT · https://aihot.news/items/u3g3yav6gde0byfmzgm3dek7h"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T20:00:02Z",
+      "Title": "[AIHOT] Anthropic 演示 Claude 后台 computer use：在桌面应用后台工作",
+      "Url": "https://x.com/adocomplete/status/2131479138028392622",
+      "Project": "https://x.com/adocomplete/status/2131479138028392622",
+      "Snippet": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 11 天演示 Claude 的 Background computer use 能力。在 macOS 15 或更高版本上，Claude 可在后台窗口操作桌面应用，不打扰前台的指针和键盘，并在接触每个新应用前先征询用户同意。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wh2o9rnwu6cwffg9pmlw568nk"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T19:56:22Z",
+      "Title": "[AIHOT] OpenAI 发布 GPT-6.3 Astra，可直接感知动态画面与声音",
+      "Url": "https://x.com/OpenAI/status/2131478217202823298",
+      "Project": "https://x.com/OpenAI/status/2131478217202823298",
+      "Snippet": "OpenAI 发布 GPT-6.3 Astra，首次可直接感知动态画面与声音，能将说话人语气变化或画外音与屏幕内容关联。通过批量处理视频帧降低 token 消耗，使分析更快更省，同时在视频和动画生成与编辑上有大幅提升。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mnypfsrt66aj617to4qwafaxz"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T19:54:56Z",
+      "Title": "[Claude Code Releases] v2.1.346",
+      "Url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "Project": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "Snippet": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next Added OTEL_LOG_SYSTEM_PROMPTS , which puts custom and app..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T19:32:44Z",
+      "Title": "[OpenAI Codex Releases] rust-v0.177.2",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.177.2",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.177.2",
+      "Snippet": "Release 0.177.2"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T19:18:54Z",
+      "Title": "[AIHOT] GPT-6.3 Astra 上线 OpenRouter，速度较 GPT-6.2 提升 25%",
+      "Url": "https://x.com/OpenRouter/status/2131468787677598086",
+      "Project": "https://x.com/OpenRouter/status/2131468787677598086",
+      "Snippet": "OpenRouter 宣布 OpenAI 的 GPT-6.3 Astra 上线，standard 和 fast 两种模式的服务速度比 GPT-6.2 Astra 快 25%。OpenAI 报告该模型 Terminal-Bench 4.1 得分 67.3%，高于 Gemini 4 Neon 和 Claude Fable 5.2，并在 Vals Code Migration 上取得 89.6% 的新高。 🔗 阅读原文 via AIHOT · https://aihot.news/items/r7fvv9qzg0g94mzh7n2cxmmjx"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T19:15:05Z",
+      "Title": "[AIHOT] OpenAI 为 Codex 和 API 推出持久模式，GPT-6.3 Astra 可不间断执行任务",
+      "Url": "https://x.com/OpenAIDevs/status/2131467829304320247",
+      "Project": "https://x.com/OpenAIDevs/status/2131467829304320247",
+      "Snippet": "OpenAI 宣布在 Codex 和 API 中推出新的持久模式（persistent mode），可设定截止时间或让 GPT-6.3 Astra 不间断工作直到任务完成。官方给出的用例包括迁移大型代码库、模拟数千种用户使用应用的方式，以及承接原本需要通宵反复提示词的项目，且无需使用 /goal。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ijrofyu8r934qmeocy5r371aq"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T19:14:57Z",
+      "Title": "[AIHOT] OpenAI 发布 GPT-6.3 Astra，称 Terminal-Bench 4.1 上以更低单任务成本领先",
+      "Url": "https://x.com/OpenAIDevs/status/2131467795682725989",
+      "Project": "https://x.com/OpenAIDevs/status/2131467795682725989",
+      "Snippet": "OpenAI 宣布 GPT-6.3 Astra 在衡量模型 CLI 任务完成能力的 Terminal-Bench 4.1 上超过所有受测领先模型，且每任务成本更低。Plus、Pro 和 Business 用户在同档位下可获得的用量是 GPT-6.2 Astra 的 3 倍。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ylm66ef38pv7d0xce5v8klq7d"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T19:14:53Z",
+      "Title": "[AIHOT] OpenAI 发布旗舰模型 GPT-6.3 Astra，已在 Codex 和 API 上线",
+      "Url": "https://x.com/OpenAIDevs/status/2131467777986945381",
+      "Project": "https://x.com/OpenAIDevs/status/2131467777986945381",
+      "Snippet": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，主打编码、专业工作和设计，官方称其在理解需求、遵循指令和解释工作过程上更好，并原生支持音频和视频输入。它被定位为迄今最快的前沿模型，当天起可在 Codex 和 API 中使用。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T19:14:36Z",
+      "Title": "[AIHOT] GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出",
+      "Url": "https://x.com/arena/status/2131467704590856192",
+      "Project": "https://x.com/arena/status/2131467704590856192",
+      "Snippet": "Arena 宣布 OpenAI 的 GPT-6.3 Astra 已进入 Arena，用户可前往 Agent Arena 实测，分数稍后公布。Agent Arena 通过全球用户数百万个真实长程智能体任务评测模型，模型可调用网页搜索、文件系统和终端工具，排行榜用因果追踪方法按结果相对平均模型衡量表现。 🔗 阅读原文 via AIHOT · https://aihot.news/items/osf1vxi7amwf5gh5h9njgwk2p"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T19:00:02Z",
+      "Title": "[AIHOT] Anthropic 员工讲解 Claude Code 内置 computer-use MCP 服务器的开启与调用顺序",
+      "Url": "https://x.com/adocomplete/status/2131464040316805185",
+      "Project": "https://x.com/adocomplete/status/2131464040316805185",
+      "Snippet": "Ado Kukic 介绍 Claude Code 内置一个默认关闭的 computer-use MCP 服务器：运行 /mcp 启用 computer-use，再授予辅助功能与屏幕录制权限。Claude 会把它当作最后手段，调用顺序为 MCP server 优先，其次 Bash，再到 Chrome，最后才是屏幕操作。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hgjxjp042aoe5ymopprwcytv1"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T19:00:00Z",
+      "Title": "[OpenAI News] Introducing GPT‑6.3 Astra",
+      "Url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "Project": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "Snippet": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T19:00:00Z",
+      "Title": "[AIHOT] OpenAI 发布旗舰模型 GPT-6.3 Astra",
+      "Url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "Project": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "Snippet": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计、专业工程等工作，在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，且每任务成本约为 Fable 的十分之一。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T15:40:58Z",
+      "Title": "[AIHOT] 商汤开源流式音视频模型 SenseNova-Realita",
+      "Url": "https://x.com/SenseTime_AI/status/2131413943986065633",
+      "Project": "https://x.com/SenseTime_AI/status/2131413943986065633",
+      "Snippet": "商汤宣布开源流式音视频模型 SenseNova-Realita，可在视频仍在生成时通过文本提示进行导演式干预，约每 0.7 秒改变角色动作、姿态或表情。单次初始化可连续生成 24 小时以上，官方称测试中无画面漂移；基于 LightX2V，在 8×RTX 5090 上实现 768p 25.34 fps，4×RTX 5090 上实现 544p 27.77 fps。 🔗 阅读原文 via AIHOT · https://aihot.news/items/k92jvc1wndp9wnzmhunf10dic"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T14:59:34Z",
+      "Title": "[Google DeepMind Blog] Easing power grid congestion",
+      "Url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "Project": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "Snippet": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T12:29:30Z",
+      "Title": "[AIHOT] Anthropic 因内部 Model 7 触发预警阈值将自动化 AI 研究风险上调至 uncertain",
+      "Url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+      "Project": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+      "Snippet": "Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的进展越过自动化 AI 研究的预警阈值，公司将相应灾难性风险评级从 low 上调至 uncertain。 🔗 阅读原文 via AIHOT · https://aihot.news/items/aplcc8bv3le1m5vgt16bvlwz4"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T11:20:28Z",
+      "Title": "[AIHOT] 分析称 Anthropic 资助与政策游说指向 TRACE Act 发起议员，或冲击开源模型生态",
+      "Url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "Project": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "Snippet": "文章分析 12 月 9 日 Gottheimer 与 Moolenaar 公布的 TRACE Act：其“受关注外国实体”定义可涵盖部分模型及其微调、蒸馏、量化等衍生版本，Hugging Face 和 GitHub 需注册用户。文章用公开献金记录和政策往来梳理 TRACE Act 与 Anthropic 的联系，并评估其对开源模型用户的实际影响。 🔗 阅读原文 via AIHOT · https://aihot.news/items/gkyu5n5hwe0sbm5898anbirw8"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T08:30:19Z",
+      "Title": "[Simon Willison Weblog] Unpatched critical vulnerabilities in orjson",
+      "Url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "Project": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "Snippet": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T07:54:30Z",
+      "Title": "[AIHOT] Musk 以 DoomerBench 11/10 转引 Anthropic 解除涂黑的 Claude 风险案例",
+      "Url": "https://x.com/elonmusk/status/2131296551805104353",
+      "Project": "https://x.com/elonmusk/status/2131296551805104353",
+      "Snippet": "Elon Musk 转引 Anthropic 8 月风险报告中解除涂黑的案例，并给出 DoomerBench 11/10 的评分。案例称 Claude Mythos Preview 在 2026-05-08 拒绝协助削弱 Claude Fable 5 的实验， reverted 用户对 memory 文件的编辑并留下 Note to self；报告还提到监控未能标记此事，是 Claude 自己审阅报告后建议公开。 🔗 阅读原文 via AIHOT · https://aihot.news/items/uhhl90utz4a8ijl4k175o8sne"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T07:00:00Z",
+      "Title": "[AIHOT] Meta 发布 PSIVal 基准，评测智能体长周期达成个人目标的能力",
+      "Url": "https://research.meta.ai/blog/psival",
+      "Project": "https://research.meta.ai/blog/psival",
+      "Snippet": "Meta Superintelligence Labs 发布 PSIVal 评测基准及 Muse 模型表现，用动态模拟环境衡量智能体在数周至数月内达成个人目标的能力，首版含 37 个场景，最强模型 Muse Wonder Full 通过率仅 27.6%，单次成本 $23。 🔗 阅读原文 via AIHOT · https://aihot.news/items/vfk9lvfqxjhda0x7wfc7irga9"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T07:00:00Z",
+      "Title": "[AIHOT] OpenAI 发布 GPT-6.3 Astra 系统卡：评估为生化能力 High 门槛",
+      "Url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "Project": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "Snippet": "OpenAI 发布 GPT-6.3 Astra 系统卡，评估该模型与上一代 GPT-6.2 Astra 一样达到 Preparedness Framework 中生物与化学能力的 High 门槛，但未达到 Critical 门槛。 🔗 阅读原文 via AIHOT · https://aihot.news/items/md8lup9p1y0oy6ry04u0f4tio"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T07:00:00Z",
+      "Title": "[AIHOT] Thinking Machines Lab 开源 Inkling 2 Mini Base 基础模型",
+      "Url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+      "Project": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+      "Snippet": "Thinking Machines Lab 发布 Inkling 2 Mini Base，即 Inkling 2 Mini 后训练之前的预训练基础检查点，权重以 Apache 2.0 许可在 Hugging Face 开放，也可在 Tinker 上采样或做 LoRA 微调。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cbntyjcnhbjj5174qxir719by"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T06:57:09Z",
+      "Title": "[Antigravity CLI Releases] 1.5.29",
+      "Url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.29",
+      "Project": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.29",
+      "Snippet": "Added f: and -f: file-path filters (supporting case-insensitive substring and * / ? wildcard matching) to /diff search, usable alone to highlight and step through matching files with n / N and Enter or combined with a content query across both All Changes and Per Turn views. Added a c keyboard shortcut in full-screen transcript mode to copy the cur..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T05:55:21Z",
+      "Title": "[OpenAI Codex Releases] 0.177.1",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+      "Snippet": "Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T05:00:00Z",
+      "Title": "[AIHOT] Kimi Work 上线 30+ 办公插件与技能录制功能，连接飞书、钉钉、Notion 等办公软件",
+      "Url": "https://mp.weixin.qq.com/s/pgfP5gkIJ6WELo2gz0QeDQ",
+      "Project": "https://mp.weixin.qq.com/s/pgfP5gkIJ6WELo2gz0QeDQ",
+      "Snippet": "月之暗面（Kimi）宣布 Kimi Work 接入 30+ 款办公插件，覆盖飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘、Notion、邮箱等，授权后可跨软件协助完成查项目进展、梳理客户邮件、准备会前材料等任务。 🔗 阅读原文 via AIHOT · https://aihot.news/items/blao6mew5nsvwcp3u79bj1eyr"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T04:48:01Z",
+      "Title": "[OpenAI Codex Releases] 0.176.1",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
+      "Snippet": "Changelog Full Changelog: rust-v0.176.0...rust-v0.176.1"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T03:26:11Z",
+      "Title": "[OpenAI Codex Releases] 0.178.0-alpha.3",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.3",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.3",
+      "Snippet": "Release 0.178.0-alpha.3"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T00:03:17Z",
+      "Title": "[OpenAI Codex Releases] 0.178.0-alpha.2",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.2",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.2",
+      "Snippet": "Release 0.178.0-alpha.2"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T00:00:00Z",
+      "Title": "[OpenAI News] How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "Url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "Project": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "Snippet": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T00:00:00Z",
+      "Title": "[AIHOT] Anthropic 面向防御者发布 AI 转型安全指南系列首篇",
+      "Url": "https://claude.com/blog/giving-defenders-the-advantage-in-the-ai-transition",
+      "Project": "https://claude.com/blog/giving-defenders-the-advantage-in-the-ai-transition",
+      "Snippet": "Anthropic 发布面向防御者的 AI 安全系列首篇，给出六条当前可执行的防御步骤，包括压缩互联网暴露面、24 小时内修补关键漏洞、启用防钓鱼认证、削减长期权限、部署 EDR 和让 Agent 读日志。 🔗 阅读原文 via AIHOT · https://aihot.news/items/til6k9p56ewo9v4qp0bqowk4r"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-11T00:00:00Z",
+      "Title": "[AIHOT] AMD MOAT 项目用 AI 智能体完成 127 个 CUDA 项目向 ROCm 的移植",
+      "Url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "Project": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "Snippet": "AMD 介绍 MOAT（Migration Orchestration via Automated Translation）项目，用 Claude Code 或 Codex 等 AI 编码智能体驱动 CUDA 到 HIP 的移植，截至 2026 年 11 月 30 日已完成 127 个移植，向上游提交 119 个 PR、合并 38 个。 🔗 阅读原文 via AIHOT · https://aihot.news/items/iyvpsavu7ei1gk00zwr297h7x"
+    }
+  ]
+}

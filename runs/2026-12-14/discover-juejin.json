@@ -1,0 +1,151 @@
+{
+  "source": "Juejin",
+  "since": "2026-12-09T04:52:32.4924400+00:00",
+  "until": "2026-12-14T04:52:32.4924400+00:00",
+  "fetchedUtc": "2026-12-14T05:06:25.9150570+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "为什么全网都在刷 GPT-6.3 Astra？3 倍额度、成本降九成，我拿 Codex 实测了 4 场硬仗！ (蝎子莱莱爱打怪) [Juejin #1]",
+      "Url": "https://juejin.cn/post/7717966830875017266",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "错题本系列1 ——做了二十年 ERP， 我给高三孩子写了个 AI 错题工具 (仙人抚我顶) [Juejin #2]",
+      "Url": "https://juejin.cn/post/7717591358976229419",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "为什么你用 AI 开发的产品，总是一眼就能被看出来 (神鹰手哥_起飞版) [Juejin #3]",
+      "Url": "https://juejin.cn/post/7716498203596652586",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "如果明天没有 AI 可用，我们还剩下什么？写给所有重度依赖 AI 的工程师们 (蝎子莱莱爱打怪) [Juejin #4]",
+      "Url": "https://juejin.cn/post/7716606322780307490",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "用好Antigravity，事半功倍🎉！Gemini 4 跑分对比、命令大全、黄金命令推荐、沙箱/Hooks 定制与避坑实战手册 (蝎子莱莱爱打怪) [Juejin #5]",
+      "Url": "https://juejin.cn/post/7717202523476606976",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "刚刚，Gemini 上线 Nano Banana 3，太带劲了。 (沉默王二) [Juejin #6]",
+      "Url": "https://juejin.cn/post/7717519268204691494",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "让 AI 只听你说话：防旁人打断实战 (mr_g) [Juejin #7]",
+      "Url": "https://juejin.cn/post/7716606322779586594",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "我把炒股这件事，做成了一套系统 (雨中飘荡的记忆) [Juejin #8]",
+      "Url": "https://juejin.cn/post/7717938508913410083",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "我笔记本的 RTX 4070 解锁后，性能翻倍了！ (智码星) [Juejin #9]",
+      "Url": "https://juejin.cn/post/7717120272349265946",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "🔥🔥Agent 模式选对了吗！ReAct、Plan-and-Execute、Reflexion，选错了成本直接翻倍 (Sailing) [Juejin #10]",
+      "Url": "https://juejin.cn/post/7716496930676244521",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "微软开源神器 Skill Recorder：一款能将屏幕操作录制成AI Skill的桌面应用 (狂师) [Juejin #11]",
+      "Url": "https://juejin.cn/post/7717190033090379786",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "我把 Skill 砍到 12 个，Agent 反而准了 (王中阳讲AI) [Juejin #12]",
+      "Url": "https://juejin.cn/post/7716851878013255714",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "【AI炼丹】我是炼丹师萧炎，掘金掉下来一个钢镚，都要姓萧的 (小酒星小杜) [Juejin #13]",
+      "Url": "https://juejin.cn/post/7717597612393103403",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "说下 GPT-6.3-Astra 到底怎么样？ (stormzhangV) [Juejin #14]",
+      "Url": "https://juejin.cn/post/7718046720219463730",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "🚀🚀AI 自学习咋搞的？ (我的刀盾) [Juejin #15]",
+      "Url": "https://juejin.cn/post/7716855622968705039",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "手搓一个能看穴位的3D网页：当我把300年前的古书变成了可执行代码 (yuki蜜语) [Juejin #16]",
+      "Url": "https://juejin.cn/post/7717885604922703891",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "DSH+LLM Wiki 个人知识库应用开发实战（三）——DeepSeek Harness 开发 LLM Wiki 应用插件（应用篇） (大模型真好玩) [Juejin #17]",
+      "Url": "https://juejin.cn/post/7717213995717165098",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "做了三年在线文档，我发现90%的企业都卡在「格式兼容」这一关 (徐小夕) [Juejin #18]",
+      "Url": "https://juejin.cn/post/7717591823287992355",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "中医的“左升右降”到底是什么？我用 Three.js 把它做成了一个可点击的 3D 网页 (yuki蜜语) [Juejin #19]",
+      "Url": "https://juejin.cn/post/7716352192995180563",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-14T04:52:32Z",
+      "Title": "47.8K Star 开源 AI 网关 Magpie 实测：多号 Free 额度池化、智能路由与云服务器部署全指南 (蝎子莱莱爱打怪) [Juejin #20]",
+      "Url": "https://juejin.cn/post/7717714933547712546",
+      "Project": null
+    }
+  ]
+}
