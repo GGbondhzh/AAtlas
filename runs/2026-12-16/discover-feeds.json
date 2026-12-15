@@ -1,0 +1,457 @@
+{
+  "source": "Feeds",
+  "since": "2026-12-14T04:52:32.4924400+00:00",
+  "until": "2026-12-15T21:05:24.6867940+00:00",
+  "fetchedUtc": "2026-12-15T21:10:21.1004380+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T20:07:02Z",
+      "Title": "[Claude Code Releases] v2.1.348",
+      "Url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "Project": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "Snippet": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it Added CLAUDE_CODE_RESTORE_CONFIG_FROM_BAC..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T19:59:29Z",
+      "Title": "[OpenAI Codex Releases] rust-v0.178.0",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "Snippet": "Release 0.178.0"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T18:01:30Z",
+      "Title": "[Google DeepMind Blog] Lyria 4: Evolving music generation into co-production",
+      "Url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "Project": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T18:00:00Z",
+      "Title": "[OpenAI News] The judgement bubble",
+      "Url": "https://openai.com/index/the-judgement-bubble",
+      "Project": "https://openai.com/index/the-judgement-bubble",
+      "Snippet": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T18:00:00Z",
+      "Title": "[OpenAI News] Dynamic Weird Machine Programming",
+      "Url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "Project": "https://openai.com/index/dynamic-weird-machine-programming",
+      "Snippet": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T18:00:00Z",
+      "Title": "[AIHOT] Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
+      "Url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "Project": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "Snippet": "Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz 音频渲染，最长五分钟。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ssgeznz3f2afa7a2dpstpjgmd"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T17:53:30Z",
+      "Title": "[Google DeepMind Blog] How Gemini 4 is helping scientists accelerate their research",
+      "Url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "Project": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T17:30:00Z",
+      "Title": "[AIHOT] Google 展示 Gemini 4 在 Antigravity 中加速科学研究的用法与案例",
+      "Url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "Project": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "Snippet": "Google DeepMind 介绍了科学家如何用 Antigravity 中的 Gemini 4 加速科研，涵盖量子计算、蛋白质设计和开源模拟等案例。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xevabqh4io2zi61cs88bk24tr"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T16:50:22Z",
+      "Title": "[AIHOT] WorkBuddy 现已支持体验 GPT-6.3 Astra",
+      "Url": "https://x.com/WorkBuddy_AI/status/2132880959481803040",
+      "Project": "https://x.com/WorkBuddy_AI/status/2132880959481803040",
+      "Snippet": "WorkBuddy 官宣用户现在可以在其产品内体验 OpenAI 的 GPT-6.3 Astra，并建议从一直卡在「快完成」状态的项目开始试用。其引用的 OpenAI 内容称 GPT-6.3 Astra 在编码、视觉设计和专业工作方面设定前沿水平，并面向 Plus、Pro、Business 用户在同等套餐下提供比 GPT-6.2 Astra 多 3 倍的用量。 🔗 阅读原文 via AIHOT · https://aihot.news/items/inij3vlwkdlc1khqurrpj9uc1"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T16:46:57Z",
+      "Title": "[OpenAI Codex Releases] 0.179.0-alpha.4",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4",
+      "Snippet": "Release 0.179.0-alpha.4"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T15:58:40Z",
+      "Title": "[Simon Willison Weblog] Ask HN: How do I stop getting dumber",
+      "Url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "Project": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "Snippet": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower l..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T15:11:14Z",
+      "Title": "[AIHOT] Nvidia 据报道暂停向中国出口部分 AI 芯片",
+      "Url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "Project": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "Snippet": "据 Reuters 援引匿名消息来源，Nvidia 暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款芯片，并取消了 12 月少量 RTX Pro 5500 的出货计划。 🔗 阅读原文 via AIHOT · https://aihot.news/items/f2jls7x5b06no75au1d7qedp3"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T11:37:14Z",
+      "Title": "[AIHOT] 开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭",
+      "Url": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
+      "Project": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
+      "Snippet": "软件开发者 Riley Walz 于 2025 年 5 月替自己在美国犹他州认证在线大学 Newlane University 注册，让 AI 智能体完成 22 门课程和 22 次视频口试，2026 年 9 月拿到副学士学位，无人察觉作弊。 🔗 阅读原文 via AIHOT · https://aihot.news/items/j8m8lgrm1pi0vwiutogf072bz"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T08:00:00Z",
+      "Title": "[OpenAI News] How Meesho lets AI clear low-risk pull requests",
+      "Url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "Project": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "Snippet": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T07:03:53Z",
+      "Title": "[AIHOT] OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍",
+      "Url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "Project": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "Snippet": "OpenAI 于 12 月 14 日发布 Skydive，一种可在用户说话或打字时实时操作 Mac 的 ChatGPT/Codex 模式，定位为新输入范式。 🔗 阅读原文 via AIHOT · https://aihot.news/items/eh0iexf5y3vo9ix7gvnu7ulle"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T06:00:00Z",
+      "Title": "[OpenAI News] AI use is accelerating. So is the gap between companies.",
+      "Url": "https://openai.com/index/enterprise-ai-in-2027",
+      "Project": "https://openai.com/index/enterprise-ai-in-2027",
+      "Snippet": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T04:11:44Z",
+      "Title": "[OpenAI Codex Releases] 0.179.0-alpha.3",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
+      "Snippet": "Release 0.179.0-alpha.3"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T03:50:10Z",
+      "Title": "[OpenAI Codex Releases] 0.178.0-alpha.5.2",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.2",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.2",
+      "Snippet": "Release 0.178.0-alpha.5.2"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T01:51:11Z",
+      "Title": "[Antigravity CLI Releases] 1.5.31",
+      "Url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.31",
+      "Project": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.31",
+      "Snippet": "Added /usage command support to agy acp (advertised in available_commands_update ), returning live session context usage, cumulative token counts (including resumed and forked history), and refreshed account quota without making a model call. Changed model selection in /model , --model <model> , and agy acp to honor each model family's server-confi..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T01:15:07Z",
+      "Title": "[AIHOT] 千问随 Apple 智能在中国正式上线，用户可经 Siri 调用",
+      "Url": "https://mp.weixin.qq.com/s/OcB7x2rW384MjDGtoHlwAw",
+      "Project": "https://mp.weixin.qq.com/s/OcB7x2rW384MjDGtoHlwAw",
+      "Snippet": "12月15日 Apple 智能在中国正式上线，支持符合条件的 iPhone、iPad 和 Mac 机型，用户可通过 Siri 调用阿里巴巴千问提问并直接获取答案，也可通过视觉智能询问照片或眼前物品相关问题。用户在系统设置中启用千问后可用已有账户或“通过 Apple 登录”，系统发送问题、照片或文档前会先征得同意；写作工具支持起草文字和生成图片，点击回答中的千问图标可在千问 App 继续对话。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dtz3ls0zx7x4abl1gnr76hhs3"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T00:46:47Z",
+      "Title": "[AIHOT] Oracle 称其 AI 基建资金已落实至 2030 财年，单季负自由现金流达 $24.4 billion",
+      "Url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "Project": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "Snippet": "Oracle 在 2027 财年二季报中表示其 2027 至 2030 财年的 AI 基建投资已全部落实资金（不含现有债务再融资），并提前建成得州 Abilene 的千兆瓦级 AI 数据中心园区。 🔗 阅读原文 via AIHOT · https://aihot.news/items/w9ani9p0i9092vf44hfg1ngmg"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "[Anthropic News (Mirror)] Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "Url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "Project": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "Snippet": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "[AIHOT] Claude Science 并入 Claude 网页和桌面端",
+      "Url": "https://claude.com/blog/claude-science-easier-to-use-and-share",
+      "Project": "https://claude.com/blog/claude-science-easier-to-use-and-share",
+      "Snippet": "Anthropic 将 Claude Science 从独立应用并入 Claude 网页和桌面端，支持检索科学数据库、在自己算力集群上运行数小时分析和 GPU 任务，并生成附带代码的可复现图表。 🔗 阅读原文 via AIHOT · https://aihot.news/items/my59g573l92nnt148lublmykn"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T23:52:55Z",
+      "Title": "[Simon Willison Weblog] Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "Url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "Project": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "Snippet": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T23:16:26Z",
+      "Title": "[AIHOT] 微软 IIS 漏洞曝出后美国约 80 个政府机构遭 AI 黑客攻击",
+      "Url": "https://www.ithome.com/1/041/828.htm",
+      "Project": "https://www.ithome.com/1/041/828.htm",
+      "Snippet": "路透社报道称，黑客利用微软 IIS 软件近期曝光的漏洞并借助 AI 工具，攻击了 NASA、能源部、专利商标局等约 80 个美国联邦、州和地方机构。 🔗 阅读原文 via AIHOT · https://aihot.news/items/c3q0k2k4aux7z1zp2mtot3kmq"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T23:01:10Z",
+      "Title": "[Simon Willison Weblog] Quoting Sarah Drasner",
+      "Url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "Project": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "Snippet": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for a..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T22:41:58Z",
+      "Title": "[Simon Willison Weblog] sqlite-utils 4.4",
+      "Url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "Project": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "Snippet": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of col..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T22:20:57Z",
+      "Title": "[OpenAI Codex Releases] 0.178.0-alpha.5.1",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.1",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.1",
+      "Snippet": "Release 0.178.0-alpha.5.1"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T22:13:53Z",
+      "Title": "[OpenAI Codex Releases] 0.179.0-alpha.2",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2",
+      "Snippet": "Release 0.179.0-alpha.2"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T21:28:01Z",
+      "Title": "[AIHOT] Apple 因隐私争议推迟 Apple Watch 的 Live Rewind 与 Siri Recap 功能",
+      "Url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
+      "Project": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
+      "Snippet": "Apple 宣布推迟 Apple Watch 的 Live Rewind 和 Siri Recap 两项 AI 听音功能，二者将留在开发者与公测版本中继续打磨。 🔗 阅读原文 via AIHOT · https://aihot.news/items/iffidgp9tsro7uf1400nq0kl0"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T21:02:40Z",
+      "Title": "[AIHOT] Grok Bot 新增应用构建与部署能力，内置托管、数据库和用户登录",
+      "Url": "https://x.com/bot/status/2132582066567123369",
+      "Project": "https://x.com/bot/status/2132582066567123369",
+      "Snippet": "Grok Bot 官方宣布现在可以构建并部署应用，托管、数据库和用户登录均内置其中。发布内容以一条演示视频展示该能力。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dxbp8fpzkmsfsjygj5wwse77x"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T20:15:22Z",
+      "Title": "[OpenAI Codex Releases] 0.178.0-alpha.7",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7",
+      "Snippet": "Release 0.178.0-alpha.7"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T20:00:00Z",
+      "Title": "[OpenAI News] OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "Url": "https://openai.com/index/norad-tracks-santa-2026",
+      "Project": "https://openai.com/index/norad-tracks-santa-2026",
+      "Snippet": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T19:55:28Z",
+      "Title": "[Claude Code Releases] v2.1.347",
+      "Url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "Project": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "Snippet": "What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to allow it once Added a prompt ..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T19:24:01Z",
+      "Title": "[OpenAI Codex Releases] rust-v0.180.0-alpha.1",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.1",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.1",
+      "Snippet": "Release 0.180.0-alpha.1"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T18:52:49Z",
+      "Title": "[AIHOT] Google 在多国推出 Gemini 智能体，Gemini 4 Live 全球上线后台任务",
+      "Url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+      "Project": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+      "Snippet": "Google 开始在美国、加拿大、澳大利亚和韩国的 Android、iOS、macOS、Windows 和网页端推出新的 Gemini agent，明年年初将扩展到更多国家。 🔗 阅读原文 via AIHOT · https://aihot.news/items/zzfov1yql6cbzflmogq3cu1o6"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T18:17:37Z",
+      "Title": "[AIHOT] ZeroDay.Cloud 2026 比赛揭晓 12 个零日漏洞并发放 81 万美元奖金",
+      "Url": "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results",
+      "Project": "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results",
+      "Snippet": "Wiz Research 在 Black Hat Europe 主办的 ZeroDay.Cloud 2026 比赛中，两天内确认 12 个零日漏洞并发放 81 万美元奖金，超过去年两天 32 万美元的总额。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ghgd7hpdd79w9y3f80qibegx3"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T18:16:54Z",
+      "Title": "[AIHOT] OpenAI 的 Chat 与 Work 本周合并，GPT-6.3 Astra 进入 Chat",
+      "Url": "https://x.com/thsottiaux/status/2132540349994438860",
+      "Project": "https://x.com/thsottiaux/status/2132540349994438860",
+      "Snippet": "OpenAI 员工 Tibo 宣布 Chat 与 Work 本周合并，并感谢早期试用者的反馈。合并同时意味着 GPT-6.3 Astra 将进入 Chat，作者还在询问下一步应简化什么。 🔗 阅读原文 via AIHOT · https://aihot.news/items/uyzps2a3zb3z3ejw7g2991lay"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T18:03:56Z",
+      "Title": "[AIHOT] ChatGPT 与 Codex 共用额度，官方说明订阅计划几项变化",
+      "Url": "https://x.com/ChatGPT/status/2132537085676732642",
+      "Project": "https://x.com/ChatGPT/status/2132537085676732642",
+      "Snippet": "ChatGPT 官方账号说明订阅计划要点：计划内所有模型仍可使用并可自行选择，ChatGPT 与 Codex 现在共用同一使用额度，即时文字聊天不限量且不计入额度，官方还将通过提升模型效率让额度更耐用。详情见帮助文档 https://help.openai.com/en/articles/20001733。 🔗 阅读原文 via AIHOT · https://aihot.news/items/em31sb0pwouj6z09m64go6lzb"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T18:03:56Z",
+      "Title": "[AIHOT] ChatGPT 合并 Chat 与 Work 为统一体验，Instant 支持自动启用更高推理",
+      "Url": "https://x.com/ChatGPT/status/2132537083780825269",
+      "Project": "https://x.com/ChatGPT/status/2132537083780825269",
+      "Snippet": "ChatGPT 官方宣布 Chat 与 Work 合并为一个简化体验，用户可在同一对话中从快速提问到建站、做幻灯片或完成网页任务。Instant 模式会对复杂任务自动使用更高推理，可用滑块调整思考深度；更高推理下任意模型可使用内置浏览器并在云端创建或编辑文件。今日起向 Pro 用户推出，本周稍后覆盖 Plus 和 Business 用户，支持移动端、网页和桌面端。 🔗 阅读原文 via AIHOT · https://aihot.news/items/c0fwbn35w4nkyphcrn93g7c5l"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T18:00:00Z",
+      "Title": "[OpenAI News] Meet Skydive",
+      "Url": "https://openai.com/index/meet-skydive",
+      "Project": "https://openai.com/index/meet-skydive",
+      "Snippet": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T18:00:00Z",
+      "Title": "[OpenAI News] Is insurance the answer?",
+      "Url": "https://openai.com/index/is-insurance-the-answer",
+      "Project": "https://openai.com/index/is-insurance-the-answer",
+      "Snippet": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T17:41:44Z",
+      "Title": "[OpenAI Codex Releases] 0.178.0-alpha.6",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6",
+      "Snippet": "Release 0.178.0-alpha.6"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T17:34:58Z",
+      "Title": "[AIHOT] Gemini 应用上线 Agent 优先的新体验",
+      "Url": "https://x.com/OfficialLoganK/status/2132529795909259707",
+      "Project": "https://x.com/OfficialLoganK/status/2132529795909259707",
+      "Snippet": "Logan Kilpatrick 宣布 Gemini 应用上线全新的 Agent 优先体验。新体验支持在单一连续会话线程中使用 Gemini、通过 iMessage 集成访问，以及基于个人上下文主动推送提醒。作者称已使用数周，感觉像魔法。 🔗 阅读原文 via AIHOT · https://aihot.news/items/l9iqjr2b24van64fqxwfdbu8o"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T17:10:13Z",
+      "Title": "[AIHOT] Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言",
+      "Url": "https://x.com/Google/status/2132523568323870951",
+      "Project": "https://x.com/Google/status/2132523568323870951",
+      "Snippet": "Google 宣布在 Android 和 iOS 的 Gemini Live 中推出新的智能体能力，面向 70+ 语言免费开放。用户可指向摄像头或共享屏幕将所见内容转为 Docs、Sheets 或愿望清单，用自然语音交办多项事务、中途停顿或改变方向，并可在挂断电话后由 Gemini 继续代办。 🔗 阅读原文 via AIHOT · https://aihot.news/items/plh9wc09o6hvzwp09jqr0ga9h"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T17:04:10Z",
+      "Title": "[AIHOT] Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新",
+      "Url": "https://x.com/GeminiApp/status/2132522045238051174",
+      "Project": "https://x.com/GeminiApp/status/2132522045238051174",
+      "Snippet": "Google Gemini 宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务（如查找优惠、致电本地商家、用 Google Pay 结账），实时查看进度并随时接手。 🔗 阅读原文 via AIHOT · https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T17:01:03Z",
+      "Title": "[AIHOT] Microsoft 研究发现 Claude Opus 5.5 仅改 0.04–0.39% 权重即可移除 Qwen3-14B 与 Qwen3.5-27B 的拒绝行为，但 Fool's Gold 防御仍然有效",
+      "Url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "Project": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "Snippet": "Microsoft Azure 研究人员让 Claude Opus 5.5 通过 MCP 工具直接编辑权重，仅改动 0.04–0.39% 即移除 Qwen3-14B 和 Qwen3.5-27B 的拒绝行为，MMLU 和 IFEval 变化不超过 0.1 点，改动量远小于 Heretic。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hvw8vgsunz0boqvvgue1ujs3l"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T16:53:00Z",
+      "Title": "[AIHOT] Suno 发布 v6.1 和 v6.1-wild 音乐模型",
+      "Url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+      "Project": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+      "Snippet": "Suno 向订阅用户推出 v6.1，并在其基础上提供探索空间更大的 v6.1-wild，两个模型都基于与 WMG、BMG 和 Believe 合作开发的 v6 构建。v6.1 针对社区反馈改进了长歌曲的保真度和人声清晰度，减少 stem 串音，更好地遵循长提示词、MIDI 条件输入和括号中的 production cues；v6.1-wild 则在器乐、音色和旋律上变化更多，更适合边缘曲风。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ev9g69z9olqfe5llgm7rdbn37"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T16:00:00Z",
+      "Title": "[AIHOT] Anthropic Economic Index 报告：AI 高暴露行业生产率增长加速但失业与薪资未见变化",
+      "Url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "Project": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "Snippet": "Anthropic 发布新一期 Economic Index 报告，追踪 AI 对美国劳动力市场的经济影响。自 2025 年以来，AI 暴露程度最高的四分之一行业年度劳动生产率增速比其他行业高出 6 个百分点，ChatGPT 发布以来高暴露行业每小时产出增长超 20%，低暴露行业仅 3%，报告同时提示 AI 可能并非唯一原因。 🔗 阅读原文 via AIHOT · https://aihot.news/items/vsidesorf9n9q35humm5ocpns"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T16:00:00Z",
+      "Title": "[AIHOT] METR 评测 13 个模型的隐蔽行动能力与 27 个监测模型的表现",
+      "Url": "https://metr.org/blog/2026-12-15-monitorability/",
+      "Project": "https://metr.org/blog/2026-12-15-monitorability/",
+      "Snippet": "METR 发布研究，用 SHUSHCAST 和 LinuxArena 的 491 组任务、约 36.7 万组合（164 万条观测）评测 13 个模型作为 agent 的隐藏能力和 27 个模型作为监测器的检测能力。 🔗 阅读原文 via AIHOT · https://aihot.news/items/n71871znomb9xo9qlszm16iyl"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T16:00:00Z",
+      "Title": "[AIHOT] Anthropic 经济指数 2026 年 12 月数据发布：Claude 使用向更广任务扩散",
+      "Url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "Project": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "Snippet": "Anthropic 发布 Anthropic Economic Index 2026 年 12 月数据，覆盖至 2026 年 10 月，并宣布此后每月发布约 45 天前的月度数据，数据集可在 Hugging Face 下载。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ltgqsp0wdbym7xv16crdk44ml"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T16:00:00Z",
+      "Title": "[AIHOT] Transluce 调查十二款 AI 陪伴应用的独立测试障碍并呼吁建立安全港",
+      "Url": "https://transluce.org/barriers",
+      "Project": "https://transluce.org/barriers",
+      "Snippet": "Transluce 发布对 AI 陪伴系统独立评测障碍的调查，覆盖十二款日活合计超十亿的消费级聊天应用。调查发现全部十二款应用都存在限制严格独立测试的技术与法律壁垒，部分主流陪伴应用月服务数千万用户却无开发者 API，消费者版行为常与 API 版不同。作者建议建立法律安全港和技术安全港，如豁免善意评估者的服务条款约束、提供可信访问计划等。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ik5xiqd5vy71nq5xl9gzul3c0"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T16:00:00Z",
+      "Title": "[AIHOT] Anthropic 发布智能体团队规模化研究报告",
+      "Url": "https://www.anthropic.com/institute/scaling-agents",
+      "Project": "https://www.anthropic.com/institute/scaling-agents",
+      "Snippet": "Anthropic 发布关于规模化智能体团队的研究长文，称截至 2026 年 10 月内部平台约有 43,000 个智能体同时运行，远超约 5,300 名员工，约四分之三的智能体以 10 个以上的团队协作。 🔗 阅读原文 via AIHOT · https://aihot.news/items/bv46ydj3kaw23qpp6k5zebenc"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T15:51:10Z",
+      "Title": "[AIHOT] 解封文件披露 Meta 曾计划购买并销毁数百万本书用于 AI 训练",
+      "Url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+      "Project": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+      "Snippet": "newly unsealed 法庭文件显示，Meta 在 Anthropic 版权案判决认定盗版书籍训练可能违法、但购买扫描合法后，从 torrented 书籍转向购书扫描。 🔗 阅读原文 via AIHOT · https://aihot.news/items/pxpttlfermmst3y8p0twysdi8"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T15:01:14Z",
+      "Title": "[AIHOT] 可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频",
+      "Url": "https://x.com/Kling_ai/status/2132491106470564172",
+      "Project": "https://x.com/Kling_ai/status/2132491106470564172",
+      "Snippet": "可灵（Kling）发布 Kling 4.5 Preview，向订阅者开放，并为部分企业客户和开发者提供 API 访问及 MCP、CLI 支持。模型单次可生成最长 45 秒视频，提示词最多支持 16,000 token，并新增 480p 低成本草稿模式、18 种新语言的对话支持，以及随剧情演进的立体声音乐生成。 🔗 阅读原文 via AIHOT · https://aihot.news/items/znqcu4aylkpngn8lw72topfp6"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-14T15:00:00Z",
+      "Title": "[AIHOT] Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型",
+      "Url": "https://sakana.ai/sakana-code-release/",
+      "Project": "https://sakana.ai/sakana-code-release/",
+      "Snippet": "Sakana AI 发布开源编码 Agent Sakana Code（核心引擎与 CLI 以 Apache 2.0 协议上架 GitHub）和新一代编排模型 Fugu Max v2，默认搭配使用，API 定价为每 1M 输入/输出/缓存 token $1.0/$4.5/$0.1。 🔗 阅读原文 via AIHOT · https://aihot.news/items/i61lr1grz1yxgikhrvdru95ba"
+    }
+  ]
+}

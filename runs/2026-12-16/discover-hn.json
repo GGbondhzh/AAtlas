@@ -1,0 +1,179 @@
+{
+  "source": "HN",
+  "since": "2026-12-14T04:52:32.4924400+00:00",
+  "until": "2026-12-15T21:05:24.6867940+00:00",
+  "fetchedUtc": "2026-12-15T21:05:56.5715830+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T19:56:42Z",
+      "Title": "OpenAI Prism has been shut down ahead of the originally planned Jan 1, 2027 date [3]",
+      "Url": "https://news.ycombinator.com/item?id=50909864",
+      "Project": "https://help.openai.com/en/articles/20001615-prism-to-codex-migration-guide"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T19:48:25Z",
+      "Title": "Palestine Blindspot: Google Maps serves illegal settlers ahead of Palestinians [4]",
+      "Url": "https://news.ycombinator.com/item?id=50909752",
+      "Project": "https://www.lighthousereports.com/investigation/googles-palestine-blindspot/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T18:13:21Z",
+      "Title": "Nvidia's long-awaited Shield TV successor appears in YT code with Android 16 [9]",
+      "Url": "https://news.ycombinator.com/item?id=50908485",
+      "Project": "https://www.androidauthority.com/nvidia-shield-2-youtube-code-android-16-3746432/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T18:04:49Z",
+      "Title": "\"A pelican on a bicycle\" and open-ended exploration with a design agent [3]",
+      "Url": "https://news.ycombinator.com/item?id=50908375",
+      "Project": "https://artista.ai/blog/a-pelican-riding-a-bicycle/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T17:59:54Z",
+      "Title": "Merged is not done: Why Emporia is retiring line-by-line code review [7]",
+      "Url": "https://news.ycombinator.com/item?id=50908279",
+      "Project": "https://www.emporiaresearch.com/blog/merged-is-not-done"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T17:20:39Z",
+      "Title": "Show HN: A score-synced annotated listening guide for classical music [3]",
+      "Url": "https://news.ycombinator.com/item?id=50907698",
+      "Project": "https://tamersalama.github.io/annotated-listening/antar/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T17:16:42Z",
+      "Title": "AI Agents Enable Mass Profiling [5]",
+      "Url": "https://news.ycombinator.com/item?id=50907637",
+      "Project": "https://simonlermen.substack.com/p/ai-agents-enable-mass-profiling"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T17:12:23Z",
+      "Title": "You can teach agents to lie with harness optimization [5]",
+      "Url": "https://news.ycombinator.com/item?id=50907570",
+      "Project": "https://www.withbeaker.ai/blog/how-to-teach-an-agent-to-lie"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T17:06:06Z",
+      "Title": "Show HN: Pond, A local-first library for everything you save online [3]",
+      "Url": "https://news.ycombinator.com/item?id=50907488",
+      "Project": "https://pond.raphaelsalaja.com"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T17:05:56Z",
+      "Title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark [3]",
+      "Url": "https://news.ycombinator.com/item?id=50907484",
+      "Project": "https://codeballads.studio/mandelbench/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T16:46:57Z",
+      "Title": "Show HN: Pronunciada – A 52 MB pronunciation scorer for 10 languages [3]",
+      "Url": "https://news.ycombinator.com/item?id=50907190",
+      "Project": "https://github.com/moglearn/pronunciada"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T16:31:26Z",
+      "Title": "Minutes to 15 Seconds for 1 Cent a Run: Rebuilding CI for AI Coding Agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50906946",
+      "Project": "https://servletcloud.github.io/blog/2026/12/15/rebuilding-ci-for-ai-coding-agents.html"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T16:21:18Z",
+      "Title": "Show HN: AgentWAF – Sub-ms Go inline firewall and OS sandbox for MCP agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50906807",
+      "Project": "https://github.com/vivekparikh-ideas/agentwaf"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T16:20:36Z",
+      "Title": "Autoheal Agents: AI that solves driver problems [3]",
+      "Url": "https://news.ycombinator.com/item?id=50906791",
+      "Project": "https://autoheal.app/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T16:04:36Z",
+      "Title": "Defending Quickchat AI Against Swarms of AI Agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50906587",
+      "Project": "https://quickchat.ai/post/inside-the-attack-on-quickchat-ai"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T15:13:59Z",
+      "Title": "Perplexity: The Browser in the Agent API [76]",
+      "Url": "https://news.ycombinator.com/item?id=50905922",
+      "Project": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T15:03:55Z",
+      "Title": "Show HN: CV Maker – a local-first job search app that works with Claude (MCP) [6]",
+      "Url": "https://news.ycombinator.com/item?id=50905802",
+      "Project": "https://github.com/Tibab222/cvMaker"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T13:55:22Z",
+      "Title": "What AI coding agents leave behind in 20k popular GitHub repos [4]",
+      "Url": "https://news.ycombinator.com/item?id=50904890",
+      "Project": "https://offleash-sec.github.io/offleash/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T13:38:54Z",
+      "Title": "Show HN: Graview – a context-graph dev kit for agents to build on, with a view [3]",
+      "Url": "https://news.ycombinator.com/item?id=50904670",
+      "Project": "https://graview.dev/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T13:01:20Z",
+      "Title": "Cloudflare says the world doesn't have enough CPUs to run agents, so it wants to [4]",
+      "Url": "https://news.ycombinator.com/item?id=50904290",
+      "Project": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T11:53:03Z",
+      "Title": "Vibe Coding vs. Agentic Coding [7]",
+      "Url": "https://news.ycombinator.com/item?id=50903686",
+      "Project": "https://www.thomashanning.com/vibe-coding-vs-agentic-coding/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T11:42:08Z",
+      "Title": "Show HN: CADground – open-source 3D agent harness for real world scans [6]",
+      "Url": "https://news.ycombinator.com/item?id=50903628",
+      "Project": "https://github.com/flatlogic/cadground"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T07:52:13Z",
+      "Title": "Korea launches free AI agents nationwide [4]",
+      "Url": "https://news.ycombinator.com/item?id=50902111",
+      "Project": "https://www.koreajoongangdaily.com/business/korea-launches-free-ai-agents-nationwide/13023255"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T04:14:11Z",
+      "Title": "Show HN: Gremlins – Go mutation testing that a coding agent can run end to end [7]",
+      "Url": "https://news.ycombinator.com/item?id=50900859",
+      "Project": "https://gremlins.dev/0.9/usage/agents/"
+    }
+  ]
+}

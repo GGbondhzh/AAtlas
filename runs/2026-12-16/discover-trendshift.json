@@ -1,0 +1,179 @@
+{
+  "source": "Trendshift",
+  "since": "2026-12-14T04:52:32.4924400+00:00",
+  "until": "2026-12-15T21:05:24.6867940+00:00",
+  "fetchedUtc": "2026-12-15T21:10:29.0115160+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. [Trendshift #1]",
+      "Url": "https://trendshift.io/repositories/415914",
+      "Project": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "heygen-com/hyperframes: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. [Trendshift #2]",
+      "Url": "https://trendshift.io/repositories/26131",
+      "Project": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN. [Trendshift #3]",
+      "Url": "https://trendshift.io/repositories/400914",
+      "Project": "https://github.com/LewisOrton/tailremote"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team [Trendshift #4]",
+      "Url": "https://trendshift.io/repositories/15987",
+      "Project": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "rokartur/rscode: Visual Studio Code, rebuilt in Rust [Trendshift #5]",
+      "Url": "https://trendshift.io/repositories/392906",
+      "Project": "https://github.com/rokartur/rscode"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "twobirdsfly/Hentai-Park: 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls [Trendshift #6]",
+      "Url": "https://trendshift.io/repositories/358739",
+      "Project": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "doorlessai/explainer-video: Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor. [Trendshift #7]",
+      "Url": "https://trendshift.io/repositories/400548",
+      "Project": "https://github.com/doorlessai/explainer-video"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "gary23w/f-ck_data_brokers: f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. [Trendshift #8]",
+      "Url": "https://trendshift.io/repositories/380888",
+      "Project": "https://github.com/gary23w/f-ck_data_brokers"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "horizon-rust/horizon: Minecraft 26.3 rewritten in Rust. [Trendshift #9]",
+      "Url": "https://trendshift.io/repositories/307677",
+      "Project": "https://github.com/horizon-rust/horizon"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 [Trendshift #10]",
+      "Url": "https://trendshift.io/repositories/319451",
+      "Project": "https://github.com/ccch1mneyyy/dsh-Go"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "Minglink/dsh-infinite-gen-n: 无限N代 v2.1.1 - DeepSeek Harness 破甲插件（正式支持 DSH 0.3.0-rc.2·N2主引擎·插话steer修复·框定分离·22槽位库·25专家编队·11主题知识库）| 340+测试集 · V4.1-Flash 1214实测，求star支持开源分享！ [Trendshift #11]",
+      "Url": "https://trendshift.io/repositories/359441",
+      "Project": "https://github.com/Minglink/dsh-infinite-gen-n"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "OpenMontageInc/OpenMontage: Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering. [Trendshift #12]",
+      "Url": "https://trendshift.io/repositories/24682",
+      "Project": "https://github.com/OpenMontageInc/OpenMontage"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "PopostAI/popost: Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally. [Trendshift #13]",
+      "Url": "https://trendshift.io/repositories/366281",
+      "Project": "https://github.com/PopostAI/popost"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "wide-trace/open-higgsfield: A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery. [Trendshift #14]",
+      "Url": "https://trendshift.io/repositories/188320",
+      "Project": "https://github.com/wide-trace/open-higgsfield"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "gelenmedya/rustyfiles: A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust. [Trendshift #15]",
+      "Url": "https://trendshift.io/repositories/346358",
+      "Project": "https://github.com/gelenmedya/rustyfiles"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. [Trendshift #16]",
+      "Url": "https://trendshift.io/repositories/358399",
+      "Project": "https://github.com/Koimsurai/Arke"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "danieldaeschle/rusty-teams: A fast, native Microsoft Teams chat client. [Trendshift #17]",
+      "Url": "https://trendshift.io/repositories/370279",
+      "Project": "https://github.com/danieldaeschle/rusty-teams"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server [Trendshift #18]",
+      "Url": "https://trendshift.io/repositories/394093",
+      "Project": "https://github.com/wrong-nebula/sculta"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "saadkamal/opensky: An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex. [Trendshift #19]",
+      "Url": "https://trendshift.io/repositories/415832",
+      "Project": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory. [Trendshift #20]",
+      "Url": "https://trendshift.io/repositories/21589",
+      "Project": "https://github.com/mattpocock/skills"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "kingcharleslzy-ai/dsh-purge: dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。 [Trendshift #21]",
+      "Url": "https://trendshift.io/repositories/313788",
+      "Project": "https://github.com/kingcharleslzy-ai/dsh-purge"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. [Trendshift #22]",
+      "Url": "https://trendshift.io/repositories/26256",
+      "Project": "https://github.com/stablyai/orca"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "Gradiated/grad: Open-source post-training stack for developers. Train, evaluate and ship task-specific models. [Trendshift #23]",
+      "Url": "https://trendshift.io/repositories/415011",
+      "Project": "https://github.com/Gradiated/grad"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) [Trendshift #25]",
+      "Url": "https://trendshift.io/repositories/411821",
+      "Project": "https://github.com/future-agi/omega"
+    }
+  ]
+}

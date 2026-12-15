@@ -1,0 +1,435 @@
+{
+  "source": "HN Broad",
+  "since": "2026-12-14T04:52:32.4924400+00:00",
+  "until": "2026-12-15T21:05:24.6867940+00:00",
+  "fetchedUtc": "2026-12-15T21:05:58.4972250+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T19:52:27Z",
+      "Title": "Pwned Rewind [10]",
+      "Url": "https://news.ycombinator.com/item?id=50909809",
+      "Project": "https://rewind.haveibeenpwned.com/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T19:40:08Z",
+      "Title": "A Public Acme CA That Signs with ML-DSA – Smallstep [21]",
+      "Url": "https://news.ycombinator.com/item?id=50909648",
+      "Project": "https://pqc.step.toys/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T19:29:31Z",
+      "Title": "'Super Intelligence' Is in G20 Statement 'Out of Respect' for US [18]",
+      "Url": "https://news.ycombinator.com/item?id=50909523",
+      "Project": "https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T19:14:36Z",
+      "Title": "OpenPilot 1.0 [208]",
+      "Url": "https://news.ycombinator.com/item?id=50909348",
+      "Project": "https://blog.comma.ai/openpilot1.0/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T18:45:50Z",
+      "Title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms [11]",
+      "Url": "https://news.ycombinator.com/item?id=50908967",
+      "Project": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T18:44:36Z",
+      "Title": "Meta is ripping books apart to scan them in bid to catch up with competitors [46]",
+      "Url": "https://news.ycombinator.com/item?id=50908952",
+      "Project": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T18:36:08Z",
+      "Title": "Lyria 4: Evolving music generation into co-production [23]",
+      "Url": "https://news.ycombinator.com/item?id=50908817",
+      "Project": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T18:02:09Z",
+      "Title": "Ask HN: Are you using your co-workers vibecoded tools? [101]",
+      "Url": "https://news.ycombinator.com/item?id=50908326",
+      "Project": null,
+      "Snippet": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using anyone..."
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T17:29:55Z",
+      "Title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war [28]",
+      "Url": "https://news.ycombinator.com/item?id=50907830",
+      "Project": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T17:26:23Z",
+      "Title": "Fibmalloc, the new fastest general-purpose memory allocator [97]",
+      "Url": "https://news.ycombinator.com/item?id=50907779",
+      "Project": "https://github.com/rfgplk/fibmalloc"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T17:23:50Z",
+      "Title": "Stellantis to Pause Production at Nine North American Plants [46]",
+      "Url": "https://news.ycombinator.com/item?id=50907738",
+      "Project": "https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T17:11:48Z",
+      "Title": "Windows testing 2 new sub system NtBasic and TrustedApp [30]",
+      "Url": "https://news.ycombinator.com/item?id=50907564",
+      "Project": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T17:04:05Z",
+      "Title": "Legacy BIOS boot support removal from future Windows releases [14]",
+      "Url": "https://news.ycombinator.com/item?id=50907465",
+      "Project": "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T16:42:00Z",
+      "Title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres [36]",
+      "Url": "https://news.ycombinator.com/item?id=50907117",
+      "Project": "https://kybersql.com/whitepaper"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T16:37:16Z",
+      "Title": "Winamp clone in a 55kb HTML file [14]",
+      "Url": "https://news.ycombinator.com/item?id=50907036",
+      "Project": "https://github.com/webxos/webXOS/tree/main/mobileamp"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T16:32:53Z",
+      "Title": "Sprites 2 [75]",
+      "Url": "https://news.ycombinator.com/item?id=50906969",
+      "Project": "https://docs.fly.io/sprites/sprites-2/overview"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T16:32:14Z",
+      "Title": "Meta promoted AI with dead 13-year-old-boy's photo six days after apology [20]",
+      "Url": "https://news.ycombinator.com/item?id=50906959",
+      "Project": "https://www.dailymail.com/news/article-16370259/Meta-promoted-AI-dead-boys-photo.html"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T16:30:49Z",
+      "Title": "ChatGPT: Chat, Work and Codex now share usage limits [110]",
+      "Url": "https://news.ycombinator.com/item?id=50906936",
+      "Project": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T16:28:08Z",
+      "Title": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act [151]",
+      "Url": "https://news.ycombinator.com/item?id=50906896",
+      "Project": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T16:19:24Z",
+      "Title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB [113]",
+      "Url": "https://news.ycombinator.com/item?id=50906767",
+      "Project": "https://jo3-l.dev/posts/chonky-sdk/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T16:03:57Z",
+      "Title": "A Spanish judge just gave LaLiga unchecked power to block the internet [31]",
+      "Url": "https://news.ycombinator.com/item?id=50906578",
+      "Project": "https://proton.me/blog/laliga-appeal"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T16:03:32Z",
+      "Title": "Researcher releases iOS zero-day after no response from Apple [1229]",
+      "Url": "https://news.ycombinator.com/item?id=50906571",
+      "Project": "https://github.com/lostfnm/hotd0g"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T15:56:14Z",
+      "Title": "Technofeudalism [13]",
+      "Url": "https://news.ycombinator.com/item?id=50906472",
+      "Project": "https://geohot.github.io//blog/jekyll/update/2026/12/15/technofeudalism.html"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T15:46:38Z",
+      "Title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites [153]",
+      "Url": "https://news.ycombinator.com/item?id=50906352",
+      "Project": "https://twitter.com/ProtonVPN/status/2132843995231666445"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T15:44:26Z",
+      "Title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering [37]",
+      "Url": "https://news.ycombinator.com/item?id=50906326",
+      "Project": "https://arxiv.org/abs/2612.19018"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T15:31:05Z",
+      "Title": "ZRuby: A Ruby Implementation in Zig [136]",
+      "Url": "https://news.ycombinator.com/item?id=50906148",
+      "Project": "https://github.com/tenderlove/zruby"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T15:26:14Z",
+      "Title": "Ask HN: How do I stop getting dumber [401]",
+      "Url": "https://news.ycombinator.com/item?id=50906074",
+      "Project": null,
+      "Snippet": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find mys..."
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T15:21:50Z",
+      "Title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust) [21]",
+      "Url": "https://news.ycombinator.com/item?id=50906026",
+      "Project": "https://github.com/cleett/amda"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T15:15:41Z",
+      "Title": "Beal's Conjecture has been solved by OpenAI [pdf] [65]",
+      "Url": "https://news.ycombinator.com/item?id=50905945",
+      "Project": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T15:13:59Z",
+      "Title": "Perplexity: The Browser in the Agent API [76]",
+      "Url": "https://news.ycombinator.com/item?id=50905922",
+      "Project": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T15:10:39Z",
+      "Title": "Show HN: Dedalus Machines – Putting the E back in EC2 [18]",
+      "Url": "https://news.ycombinator.com/item?id=50905886",
+      "Project": null,
+      "Snippet": "When I was young and naïve, I was in love with AWS Lambda. Only billed when it's used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things. No root access? Fine, I'll live. No Docker? Really?? Nothing can run longer than 15 minutes? Seriously!? I can't ..."
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T15:02:28Z",
+      "Title": "There's a difference between a programmer and vibecoder [70]",
+      "Url": "https://news.ycombinator.com/item?id=50905789",
+      "Project": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T14:54:02Z",
+      "Title": "This Weight Does Not Spark Joy [88]",
+      "Url": "https://news.ycombinator.com/item?id=50905672",
+      "Project": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T14:53:59Z",
+      "Title": "A Programmable Firewall for Linux [40]",
+      "Url": "https://news.ycombinator.com/item?id=50905670",
+      "Project": "https://pfw.sh/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T14:53:47Z",
+      "Title": "Go Contributions in the LLM Era [205]",
+      "Url": "https://news.ycombinator.com/item?id=50905666",
+      "Project": "https://go.dev/blog/llm-era"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T14:33:30Z",
+      "Title": "Ask HN: How many people do you know IRL that are smarter than you are? [10]",
+      "Url": "https://news.ycombinator.com/item?id=50905402",
+      "Project": null
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T14:07:37Z",
+      "Title": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive [11]",
+      "Url": "https://news.ycombinator.com/item?id=50905062",
+      "Project": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T13:15:48Z",
+      "Title": "REO reveals three different trucks under $29,000 [37]",
+      "Url": "https://news.ycombinator.com/item?id=50904434",
+      "Project": "https://reotrucks.com/#lineup"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T12:03:46Z",
+      "Title": "The rich world's sexual recession is getting worse [57]",
+      "Url": "https://news.ycombinator.com/item?id=50903761",
+      "Project": "https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T11:35:41Z",
+      "Title": "Principles of Loop Engineering [461]",
+      "Url": "https://news.ycombinator.com/item?id=50903585",
+      "Project": "https://jonathannen.com/principles-of-loop-engineering/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T11:12:29Z",
+      "Title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside [89]",
+      "Url": "https://news.ycombinator.com/item?id=50903429",
+      "Project": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T10:40:41Z",
+      "Title": "Ask HN: How to interview a new Software Developer candidate in the AI age? [33]",
+      "Url": "https://news.ycombinator.com/item?id=50903238",
+      "Project": null,
+      "Snippet": "For the first time in two years, I'm about to interview candidates for a new position at our company. The position is in software development. While I've done this many times before and was pretty good at it, I'm not sure what to do in the age of AI. Previously, I would give the candidate an assignm..."
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T09:00:11Z",
+      "Title": "Open-weight models are a powerful check on market leaders [19]",
+      "Url": "https://news.ycombinator.com/item?id=50902547",
+      "Project": "https://www.washingtonpost.com/opinions/2026/12/14/open-weight-ai-models-are-essential-competition-innovation/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T08:52:19Z",
+      "Title": "Evidence from Scaling Agents at Anthropic [29]",
+      "Url": "https://news.ycombinator.com/item?id=50902486",
+      "Project": "https://www.anthropic.com/institute/scaling-agents"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T08:37:12Z",
+      "Title": "Beal's Conjecture Solved [pdf] [143]",
+      "Url": "https://news.ycombinator.com/item?id=50902382",
+      "Project": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T07:38:40Z",
+      "Title": "It looks like Oracle VirtualBox is dead and abandoned [53]",
+      "Url": "https://news.ycombinator.com/item?id=50902030",
+      "Project": "https://twitter.com/lundukejournal/status/2132701120803786964"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T07:26:51Z",
+      "Title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\" [42]",
+      "Url": "https://news.ycombinator.com/item?id=50901955",
+      "Project": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T07:21:29Z",
+      "Title": "BYD's 5-minute EV chargers are coming to the UK [10]",
+      "Url": "https://news.ycombinator.com/item?id=50901913",
+      "Project": "https://electrek.co/2026/12/14/byd-5-minute-ev-chargers-are-coming-to-the-uk/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T07:16:05Z",
+      "Title": "Open 486 [72]",
+      "Url": "https://news.ycombinator.com/item?id=50901877",
+      "Project": "https://open486.com/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T06:54:54Z",
+      "Title": "Why Scientists Can't Recreate the Sound of Stradivarius Violins [37]",
+      "Url": "https://news.ycombinator.com/item?id=50901760",
+      "Project": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T06:49:49Z",
+      "Title": "Canvas: A New Foundation for Graphics in Emacs [10]",
+      "Url": "https://news.ycombinator.com/item?id=50901724",
+      "Project": "https://emacsconf.org/2026/talks/canvas/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T06:18:45Z",
+      "Title": "Go Contributions in the LLM Era [18]",
+      "Url": "https://news.ycombinator.com/item?id=50901564",
+      "Project": "https://go.dev/blog/llm-era"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T06:10:31Z",
+      "Title": "Oracle said it sold Microsoft's abandoned GPUs [17]",
+      "Url": "https://news.ycombinator.com/item?id=50901512",
+      "Project": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T04:51:22Z",
+      "Title": "Go moves your stack. Rust makes you Box:pin and still overflows [11]",
+      "Url": "https://news.ycombinator.com/item?id=50901082",
+      "Project": "https://ajaychavda.com/blog/go-s-growable-stacks-vs-rust-s-box-pin"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T04:34:04Z",
+      "Title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C [30]",
+      "Url": "https://news.ycombinator.com/item?id=50900996",
+      "Project": "https://blog.cloudflare.com/programmable-flow-protection-ga/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T04:10:51Z",
+      "Title": "TextMate Homepage Is Dead [25]",
+      "Url": "https://news.ycombinator.com/item?id=50900836",
+      "Project": "https://macromates.com"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T03:22:07Z",
+      "Title": "Volvo delivers 5,000th electric semi [14]",
+      "Url": "https://news.ycombinator.com/item?id=50900524",
+      "Project": "https://electrek.co/2025/06/29/volvo-delivers-5000th-electric-semi-with-little-fanfare-sending-a-big-message/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T03:05:37Z",
+      "Title": "Make your own phone widgets with Claude [28]",
+      "Url": "https://news.ycombinator.com/item?id=50900415",
+      "Project": "https://claude.com/resources/articles/make-widgets"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T02:37:39Z",
+      "Title": "End of the Road for Oracle VirtualBox [92]",
+      "Url": "https://news.ycombinator.com/item?id=50900215",
+      "Project": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-15T02:03:24Z",
+      "Title": "A Short Note About Dario, His Horse, and the End of the World [15]",
+      "Url": "https://news.ycombinator.com/item?id=50899994",
+      "Project": "https://henrymichaelson1.substack.com/p/anthropic-update-a-short-note-about"
+    }
+  ]
+}

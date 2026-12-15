@@ -1,0 +1,95 @@
+{
+  "source": "YouTube",
+  "since": "2026-12-14T04:52:32.4924400+00:00",
+  "until": "2026-12-15T21:05:24.6867940+00:00",
+  "fetchedUtc": "2026-12-15T21:10:12.6014150+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-15T20:52:38Z",
+      "Title": "Hill climbing with Claude Code (Claude)",
+      "Url": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-15T17:00:30Z",
+      "Title": "n8n MCP: Connect an MCP Server to Your AI Agent (Oxylabs)",
+      "Url": "https://www.youtube.com/watch?v=uUVdsuUJsKM",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-15T16:17:13Z",
+      "Title": "How to Run OpenAI Codex CLI in Your Browser | Klique (KliqueAI)",
+      "Url": "https://www.youtube.com/watch?v=T3FbwWIx5lQ",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-15T10:00:11Z",
+      "Title": "Which MCP Server Should You Choose for WordPress? (WPBeginner - WordPress Tutorials)",
+      "Url": "https://www.youtube.com/watch?v=hUirudS8I0Q",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-15T08:40:13Z",
+      "Title": "Codex CLI vs OpenCode: Same DeepSeek Model, Who Is Faster? (ZCODER)",
+      "Url": "https://www.youtube.com/watch?v=0XknAz_V5rk",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-15T03:00:16Z",
+      "Title": "Prompts vs skills: Why long prompts fail AI coding agents (Google Cloud Tech)",
+      "Url": "https://www.youtube.com/watch?v=_2uQUmZHmCA",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "Agent skills explained: Why your AI agent still sucks (All Things Open)",
+      "Url": "https://www.youtube.com/watch?v=drNi63jxvfc",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-14T22:00:50Z",
+      "Title": "What is the Drupal MCP Server, and why use MCP over CLI tools? (WebWash)",
+      "Url": "https://www.youtube.com/watch?v=Mvyg83ELk6E",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-14T18:25:16Z",
+      "Title": "The Easiest Way to Setup MCP Servers in OpenCode (Md Al Mamun)",
+      "Url": "https://www.youtube.com/watch?v=XE-i7N5_TOM",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-14T16:00:09Z",
+      "Title": "I Gave OpenAI Codex Full Control of My Linux Server (Step-by-Step) (LibertyTech)",
+      "Url": "https://www.youtube.com/watch?v=vT0A7Zrps4k",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-14T14:00:23Z",
+      "Title": "12 INSANE Claude Code Use Cases For 2027 (Christian Peverelli)",
+      "Url": "https://www.youtube.com/watch?v=-tu8LOhwJQI",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-14T09:00:31Z",
+      "Title": "【最新版】初心者でもできる！Claude Codeが100倍賢くなる神プラグイン20選【入れ方・コマンド付き】 (AIの中の人)",
+      "Url": "https://www.youtube.com/watch?v=zDZr7u39MyQ",
+      "Project": null
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "source": "V2EX",
+  "since": "2026-12-14T04:52:32.4924400+00:00",
+  "until": "2026-12-15T21:05:24.6867940+00:00",
+  "fetchedUtc": "2026-12-15T21:05:50.5504610+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T21:01:22Z",
+      "Title": "Yo Window Switcher 发布了",
+      "Url": "https://www.v2ex.com/t/1265036",
+      "Project": null,
+      "Snippet": "一款 macOS 键盘驱动的窗口切换器。按下快捷键即可弹出悬浮磨砂玻璃面板，显示所有打开的窗口并配有 Vim 风格提示键——按下对应提示键即可瞬间切换到目标窗口。 快捷键可自定义。 https://i.imgur.com/beRF966.png 14 天试用期。试用期过后，仍可以使用，只需每天关闭一次购买提示窗口即可。 https://github.com/lylehust/Yo-Window-Switcher"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T20:40:02Z",
+      "Title": "国行 Macbook 在国外用也只能用千问吗😂",
+      "Url": "https://www.v2ex.com/t/1265035",
+      "Project": null,
+      "Snippet": "![img](https://i.imgur.com/3uOcrZx.png) 肉身在境外，也不能用 ChatGPT，也是 Qwen 账号也是外区的，硬件是国行的"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T19:44:01Z",
+      "Title": "为什么 V2EX 帖子不能删除啊啊啊啊啊",
+      "Url": "https://www.v2ex.com/t/1265034",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T19:07:21Z",
+      "Title": "做了个简单的搜索引擎收录查询工具，大家有没有需要",
+      "Url": "https://www.v2ex.com/t/1265033",
+      "Project": null,
+      "Snippet": "最近在做一些站点，需要让搜索引擎收录。 一个个查很不方便。 查了下网上好像还没有实现这种功能的工具， 于是让 ai 帮忙做了一个（6.3-astra）， 可以在一个页面查询多个不同的搜索引擎。 在想大家会不会也有需要， 在此分享一下😋😋😋。 https://schk.fluoro.fun/"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T18:54:19Z",
+      "Title": "用 Scripting 给 iPhone 做了一个家庭网络诊断工具，不用打开终端也能检查设备状态",
+      "Url": "https://www.v2ex.com/t/1265031",
+      "Project": null,
+      "Snippet": "平时做运维工作，家里也折腾了不少设备，包括主路由、Mac mini、PVE 和 ImmortalWrt。 平时主要通过 iPhone 和 iPad 远程管理这些设备。遇到网络异常时，经常需要打开终端逐台检查，操作起来比较麻烦。 于是借助 AI，用 iOS 上的 Scripting 做了一个家庭网络诊断工具，目前已经迭代到 V1.1.1。 ## 目前实现的功能 - 主路由管理服务、Mac mini、PVE 和 ImmortalWrt 的 TCP 连通性检测。 - 分别显示网关可达性、DNS 和 TCP 服务状态。 - 显示 TCP 建连耗时。 - 使用 SQLite 保存最近 100 条检测记录..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T18:51:51Z",
+      "Title": "app store 软件看充电功率准不准",
+      "Url": "https://www.v2ex.com/t/1265030",
+      "Project": null,
+      "Snippet": "例如 charegewatt，系统电池分析 系统电池分析这软件倒是能知道 iPhone 硬件厂商"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T18:00:18Z",
+      "Title": "Mac mini 寻找需要长期稳定使用 claude 的朋友",
+      "Url": "https://www.v2ex.com/t/1265029",
+      "Project": null,
+      "Snippet": "本人在越南，有几台 Mac mini M4 放在家里，家庭宽带，整机独享。 SSH 连终端，需要操作 macOS 桌面时可以用 UU 远程。 目前有多台可租，具体机型和配置可以到我的个人站查看。 （可以订阅各类账号） 一台 Mac 只绑定一个当地人的信息进行支付订阅，稳定使用没有 kyc 配置：16 GB 内存／256 GB 存储 租期：1 个月起 月租：[699 起] 租后可视频验机。做长线生意，国内有公司信誉第一，不搞那些乱来的。 没有多少台，租给真正需要长期稳定使用的客户。 禁止一切模型蒸馏、未经授权的渗透测试及其他违法用途 wx: 18565006795 个人站：https://get..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T17:33:49Z",
+      "Title": "用 GPT 通过键盘声来判断输入内容",
+      "Url": "https://www.v2ex.com/t/1265028",
+      "Project": null,
+      "Snippet": "原视频 https://www.bilibili.com/video/BV1FnC2ztE2V 人工组的类似工作 https://newsarchive.berkeley.edu/news/media/releases/2005/09/14_key.shtml 我自己试了一下 情报是真的 大约思考 6 分钟 大伙发挥一下奇思妙想 还可以用 6.3Astra 来猜什么 数学这条路也许真被 oai 走对了 基模强化数学能力 加入具体应用场景数据 通过后训练强化建模转化能力 数据飞轮就转起来了"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T17:24:01Z",
+      "Title": "Muse 上线 windows 版",
+      "Url": "https://www.v2ex.com/t/1265027",
+      "Project": null,
+      "Snippet": "https://apps.microsoft.com/detail/9ppfk9b2fp5m?cid=download_apps&hl=en-US&gl=US 今天刚发布的"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T17:10:06Z",
+      "Title": "分享一个挺上头的 WebGL 3D 印度集市骑摩托网页游戏",
+      "Url": "https://www.v2ex.com/t/1265026",
+      "Project": null,
+      "Snippet": "最近刷到一个独立作者刚上的 3D 浏览器小游戏 Gali Gali：在印度集市窄巷里骑踏板摩托钻缝、按喇叭清路、接快递单，还能下车（X）找路边摊主（E）跟 AI NPC 聊天，走远了按 H 吹口哨把车叫回来。 原版按键和 4 个模式（Free Roam / Rush 120s / Ride Safe / Ride Endless）的规则藏得挺深，顺手做了个点开就能玩的试玩壳和极简攻略页，默认点击封面再加载不费电：https://galigali.io/ 摸鱼可以跑两把试试，看看你摩托车骑的 6 不 6，有按键失焦或显示问题欢迎反馈"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T17:01:45Z",
+      "Title": "[AI Agent] Agent 评测环境怎么搭的(transcript 怎么存；badcase 怎么采集)",
+      "Url": "https://www.v2ex.com/t/1265025",
+      "Project": null,
+      "Snippet": "### 背景 组里在搞多 Agent 协作，还在早期，用的群聊模式，一堆 Agent 啥消息都通过群聊发，人根本没法看，对话 AI 为太重看也看不懂； 现在合作方式是每人负责一个 Agent（在本地 mac），专门有个测试同学负责在群里监督这些 Agent 干活； 自己的负责的 Agent 也是问题一大堆，我现在也是让 Agent 自己读 transcript 分析哪些不符合预期的，哪些可以作为 badcase； 问题： 1. 整个过程对物理人来说，太黑盒了，而且一点技术含量也没有（先别喷，我的意思是出去面试我都不知道怎么和人家讲我怎么调优的，总不能说我让 AI 自己调吧） 2. 后期要上远程..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T16:53:09Z",
+      "Title": "Retty - 同时支持 rex 和 herdr-core 的开源终端",
+      "Url": "https://www.v2ex.com/t/1265023",
+      "Project": null,
+      "Snippet": "https://github.com/qiudaomao/Retty 主要自用，本来是想尝试用 GPUI 重现 Rex desktop...然后改成类似 herdr 三级 UI 架构，后面功能增加还挺多的 Feature: + rust, GPUI, libghostty-vt 不到 30MB + 支持 rex 和 herdr-core 服务端 + macOS/Linux/Windows 完整桌面系统支持 + session - tab - pane 类 herdr 三级 UI 逻辑 + worktree 支持 + 依赖 rex 和 herdr-core 的 multiplex 需要服务端或者..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T15:48:13Z",
+      "Title": "做了个小工具 Head Bop，让头像跟着音乐点头",
+      "Url": "https://www.v2ex.com/t/1265022",
+      "Project": null,
+      "Snippet": "想看看自己的头像听到鼓点会怎么蹦？我做了个网页版的 [Head Bop](https://headbop.info/)，能把一张照片做成 6 秒的带音乐短视频，也可以导出无声 GIF。 不用注册，点首页的 Try a character 就能拿内置角色试。可以先把 Shake 调到 0，看它一本正经地点头，再把 Nod depth 拉大，看看同一段音乐能有多上头。 免费导出是 720p，会带水印。用自己的照片时，网页会把缩小后的图片发到服务器抠图。 想听听大家的意见，默认的点头节奏踩得准吗？如果觉得抢拍或慢了半拍，欢迎告诉我用的是哪个角色。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T15:46:31Z",
+      "Title": "求推荐上海好吃的店",
+      "Url": "https://www.v2ex.com/t/1265021",
+      "Project": null,
+      "Snippet": "看到杭州美食的帖子， https://www.v2ex.com/t/1264752 ， 求推荐上海好吃的店，各个口味都可以，（生食类的有点遭不住 🥲）。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T15:20:20Z",
+      "Title": "百度搜索现在直接摆烂了吗？",
+      "Url": "https://www.v2ex.com/t/1265020",
+      "Project": null,
+      "Snippet": "第一页的竞价和广告就不说了。 翻到后面几页，内容是清一色自家的百家号内容。 本来就不用 baidu 很久了"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T15:20:08Z",
+      "Title": "折腾了一个整理可爱符号和颜文字的小站，纯静态免登录，求 V 友轻拍",
+      "Url": "https://www.v2ex.com/t/1265019",
+      "Project": null,
+      "Snippet": "大家好，平时一直在 V 站潜水看各位大佬分享作品，最近自己也鼓起勇气从零折腾了一个小工具站，算是新人第一次完整走完从写代码到买域名上线的流程，发来 /go/create 节点跟大家分享一下，顺便听听大家的意见。 地址在这里：cutessymbols.com 为什么会做这个东西 起因其实挺简单的。之前给自己的社交媒体和 Discord 改简介、起昵称的时候，想找几个好看点的爱心、星星或者颜文字装饰一下，结果搜出来的网站要么满屏弹窗广告，要么排版很乱，找半天都不知道怎么复制，有的甚至还得先注册或者跳转到别的页面。我就想着干脆自己整理一个干净点的，平时自己用着方便，顺便当做前端练手项目。 目前做了些..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T15:17:57Z",
+      "Title": "MakeHeadBop：上传 1–4 张照片，在浏览器里生成跟着节拍点头的 headbop 动画",
+      "Url": "https://www.v2ex.com/t/1265018",
+      "Project": null,
+      "Snippet": "最近 headbop 这类配 slowed phonk 的点头剪辑挺火，但手动做要先把头部抠成透明 PNG，再在每个鼓点上手动打 10°–20° 的旋转关键帧，做一段 10 秒的片子要花二十分钟左右。 所以我做了 MakeHeadBop（https://makeheadbop.net），一个浏览器里直接用的 headbop 生成器： - 上传 1–4 张照片（自拍、动漫 OC、宠物都可以）：1 张是单人幕布模式，2–4 张自动排成多头 lineup - 默认的 AI RGBA Layer Split 会把头部分离成透明图层，再用 60fps 做点头动画，尽量保留原图的脸、发型和 2D 线条 -..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T15:13:29Z",
+      "Title": "sea of sorrow 这个游戏怎么样",
+      "Url": "https://www.v2ex.com/t/1265017",
+      "Project": null,
+      "Snippet": "If you're looking for a focused guide to the new tools in Sea of Sorrow, check out Sea of Sorrow New Tools. It covers all five tools, including their locations, unlock requirements, Crest slot colors, and effects. There's also an interactive checklist that lets you track your collection progress wit..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T15:04:39Z",
+      "Title": "写完一条内容要传 10 个平台后台，我干脆做了个本地一键填入插件",
+      "Url": "https://www.v2ex.com/t/1265015",
+      "Project": null,
+      "Snippet": "平时做独立产品推广，最耗精力的其实不是写代码或者剪一条几分钟的演示视频，而是内容做好之后，后面那串机械劳动。 国内要发抖音、小红书、快手、视频号、B 站、微博，顺带还要照顾海外的 YouTube、TikTok、Instagram、X。10 个平台，10 个创作后台。每次都是同一个流程：开十几个标签页，传视频或组图、贴标题、改标签、点发布。一圈点下来半个多小时没了，中间稍微切出去回个消息，回来就忘了刚才哪个发过、哪个没传封面。 而且这种事我不太敢用云端托管平台。要把十几个账号的 Cookie 或者登录态交给第三方服务器代发，心里总是不踏实，风控出问题也说不清楚。 所以后来我按自己的习惯，做了一个..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T14:52:27Z",
+      "Title": "开源了个免费的手柄映射工具，能直接导入 JoyToKey 配置",
+      "Url": "https://www.v2ex.com/t/1265014",
+      "Project": null,
+      "Snippet": "Hi V2EX，分享一个最近做的小工具，顺便记录下过程中踩的坑。 [为什么要做] 在 Windows 上用手柄玩一些原生不支持手柄的游戏/应用，一直在用 JoyToKey。它是共享软件、闭源、UI 还是老 Win32/MFC 那套。就想做一个免费开源、界面现代的替代品，而且能把自己攒的 cfg 配置直接迁过来——这点对我很重要。 [做了什么] ![JoyToKey 主界面](https://raw.githubusercontent.com/likaijunAi/JoyToKey/main/ScreenShot_1.png) JoyToKey 开源版 —— 把 XInput 手柄的按键/摇杆/..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T14:47:44Z",
+      "Title": "上次 V 友说同福客栈没地方住，这次把二楼客房补上了（Three.js 网页版）",
+      "Url": "https://www.v2ex.com/t/1265013",
+      "Project": null,
+      "Snippet": "[上个月发了个同福客栈 3D 网页版](https://www.v2ex.com/t/1259402)，有位 V 友说，楼上就一间房，佟掌柜睡了，客人住哪儿？ 当时回了句「马上加」，这回，客官可以住店了 😂 **[直接进店（国内）](https://aimtmtmt-tongfu-inn-3d.ms.show/index.html)** · [备用入口](https://crazy-mt.github.io/tongfu-inn-3d/) · [GitHub 源码](https://github.com/Crazy-MT/tongfu-inn-3d) 进去后点左下角的地名，选「二楼客房」就能..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T14:41:45Z",
+      "Title": "关于 Claude 与 OpenAI 两种数学方法之间关系的看法",
+      "Url": "https://www.v2ex.com/t/1265012",
+      "Project": null,
+      "Snippet": "https://mathoverflow.net/questions/519718/how-are-the-two-recent-ai-developed-approaches-to-diophantine-problems-related OpenAI 算术张量几何 莱文特和克劳德 Absolute Shtuka 有没有佬来发表一下碳基生物对这两条新数论研究路线的看法？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T14:39:30Z",
+      "Title": "AI 时代下，普通程序员今后转行的出路有哪些呢？",
+      "Url": "https://www.v2ex.com/t/1265011",
+      "Project": null,
+      "Snippet": "看了下今年的帖子，感觉“失业”和“今后还能干什么”可以说越是越来越多了。 感觉静下来仔细回想了下这些年搞计算机这行，其实本来就是终有散会的宴席。就像之前待着还不错公司倒闭之后，后面再很难找到同待遇和低压的岗位，只不过今天是把单个的公司几乎变成了计算机全行业的岗位。 顺便也是问问大家啊，看到有人总是在有人失业的帖子里面刷去可以做铁人三项的工作。 因为我本人的生活习惯问题还挺好奇，这种服务的购买群体主要是哪些啊？ 就我本人而言来说，打车和点外卖本身是因为自己之前的工资高一下才会进行的服务购买，之前滴滴都打到那个 V6 了吧，美团都到黑金了。 但自从失业之后，直接开始回归基本功，基本上已经从最基础的..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T14:35:41Z",
+      "Title": "为什么退出开发环境，想运行自己写的软件这么麻烦啊？",
+      "Url": "https://www.v2ex.com/t/1265010",
+      "Project": null,
+      "Snippet": "Windows 11 各种拦截？搞了一个小时了，AI 都说没办法，难道乖乖找微软交钱？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T14:31:44Z",
+      "Title": "[持续更新 · Day 1] 每天拆一个 AI 时代冷门高毛利软件真账与暗雷：云端收 $5/页的 PDF 合规，为何留出 90% 毛利本地缺口 [ShipAutopsy]",
+      "Url": "https://www.v2ex.com/t/1265009",
+      "Project": null,
+      "Snippet": "### 一、为什么开这个日更拆解贴 用 Cursor、Claude Code 写代码卷到今天，一个周末搓出前后端和支付早就不是门槛。真把大多数 AI 独立开发者卡死的，反倒是动手之前的事：**AI 什么都能帮你写，但你不知道到底该做什么、谁肯真掏美元、底层成本怎么算、暗雷埋在哪。** 为了少踩伪需求，接下来在这个帖子里做个日更，每天挑一篇 **ShipAutopsy** Pro 档案库里的真实海外商业拆解，把套利空间、单位经济账、极简架构骨架和最容易翻车的工程暗雷拆开聊聊。 --- ### 二、Day 1：零上传本地 PDF/UA 无障碍合规工作台（盲审 85/100 · 7 条一手原链） *..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T14:27:46Z",
+      "Title": "Skydive 和我昨天做的「知了」功能类似啊，我去，我的还便宜。",
+      "Url": "https://www.v2ex.com/t/1265008",
+      "Project": null,
+      "Snippet": "https://github.com/eccstartup/desktop-ai"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T14:25:25Z",
+      "Title": "[第三弹] 体制内的生活",
+      "Url": "https://www.v2ex.com/t/1265007",
+      "Project": null,
+      "Snippet": "书接上回↩︎ 楼主先是在 2024 的的 1 月 8 日发了一篇被优化的帖子，当时的心情是迷茫、焦虑，想请教一下老哥们的意见建议，收获了很多，无论是鼓励还是嘲讽； 其次于 2025 年发了一篇算是回应或者上岸体制内报喜的帖子，发完帖以后就放肆去玩了，也没有怎么关注和回复，敬请谅解； 今天由于工作原因，领导在得知我有五年开发经验以后，让我参与了体制内的项目开发，所以摸鱼闲暇之余重新登录了一些程序员网站论坛，回看了一下之前发的帖子，有些感慨，想给大家分享一下体制内外上岸前后的对比。 先说结论，总体还是体制内舒服。 1.工资待遇 楼主上岸前北京工作，税后 17k 左右，加上公积金 20k/月，即使是..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T14:24:03Z",
+      "Title": "求推荐：支持 MCP / API 访问的记账工具（给 Agent 当记账后端）",
+      "Url": "https://www.v2ex.com/t/1265006",
+      "Project": null,
+      "Snippet": "源自这帖子 https://v2ex.com/t/1264903 银行有安全要求，这能理解。那记账啥的应该就不至于那么保守了吧 最近想把记账这件事整个交给 Agent。设想（尝试）的工作流是： ``` 微信里发一句语音/文字（\"午饭 35 微信付的\"），Agent 识别后自动入账 丢一张支付/银行 App 的截图，Agent 提取金额商户时间后入账 每月把信用卡账单（PDF/截图/邮件）丢给 Agent，自动解析、去重、批量入账、对账 ``` 因此记账工具本身需要满足两个硬条件： - 有 MCP Server 或开放 API，Agent 能程序化地读写账目（查账、去重、写入、对账） - 最好有..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T14:22:13Z",
+      "Title": "现在桌面端的 agent 百家争鸣，手持终端目前有哪些呢 ？",
+      "Url": "https://www.v2ex.com/t/1265005",
+      "Project": null,
+      "Snippet": "比如 PC 端：有 qoder、workbuddy、codex、claue、antigravity 但是手机终端，目前有什么好用的 智能体呢 ？可以方便的操作 App ;"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T14:12:52Z",
+      "Title": "赶在《复联 5》上映前做了个免登录漫威趣味测验站 Avengers Doomsday Quiz（无剧透题库/角色阵营/生存模拟）",
+      "Url": "https://www.v2ex.com/t/1265003",
+      "Project": null,
+      "Snippet": "《复仇者联盟 5：毁灭之日》（Avengers: Doomsday）北美这周五（12 月 18 日）就要上映了，趁着上映前夕顺手做了个面向海外漫威影迷的免费、免登录、零付费墙趣味测验站：Avengers Doomsday Quiz（英文站）。 体验地址：[Avengers Doomsday Quiz](https://avengersdoomsdayquiz.org/?utm_source=v2ex.com&utm_medium=community&utm_campaign=v2ex_create_launch&utm_content=post_link) 一共做了 5 个互动测验，覆盖观影前..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T14:11:21Z",
+      "Title": "Muse 用了快一个月，说说感受，附邀请码",
+      "Url": "https://www.v2ex.com/t/1265002",
+      "Project": null,
+      "Snippet": "推广帖，文末有邀请码，不感兴趣划过。 上个月开始用的 Muse，Meta 那个个人 AI 助理。跟平时用的聊天机器人不太一样，它有自己的电脑，能连账号，能定时干活。 我现在主要让它干几件事：每天帮我汇总邮箱，订阅续订、域名变动、安全提醒这些挑出来告诉我，省得自己翻；Cloudflare 和 GitHub 连上之后，域名和仓库状态它能直接查，不用我截图；V2EX 没有现成连接器，它自己按 API 文档接了一个，能读通知，这点挺意外的。 还有个好处是记性好，之前交代过的事不用反复说。 缺点也有，还在早期，额度按周算用多了要规划，付款改密码这种事它不替你做，只准备好步骤让你确认。 注册后 48 小时..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T14:07:59Z",
+      "Title": "瓦工 443ping 的通又连不了",
+      "Url": "https://www.v2ex.com/t/1265001",
+      "Project": null,
+      "Snippet": "SPECIAL 20G KVM PROMO V5 - CN2 GIA ECOMMERCE 之前是用这两个机房 US: Los Angeles, California (DC6 CT CN2GIA-E, CMIN2, CUP) [USCA_6] US: Los Angeles, California (DC9 AMD+NVMe, CT CN2GIA-E, CMIN2, CUP) [USCA_9] 用了很多年，之前只要开会前后就无法用，从各种最早的 ss，到 trojan，vless 各种。 纯自用也没分享的。 之前那个 IP 用了 5 年以上，切了个日本新机房。 Japan: Tokyo (AM..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T14:01:40Z",
+      "Title": "给公司几百人写的 Antigravity 局部静态 IP 路由小工具，现在加上图形界面和两跳模式免费发出来（Mac / Win / Linux ）",
+      "Url": "https://www.v2ex.com/t/1265000",
+      "Project": null,
+      "Snippet": "之前团队用 Google Antigravity（桌面端 + `agy` CLI）时经常碰上三个烦人的坑： 1. 开了共享代理还是提示 `region not supported` / 当前地区不可用； 2. 桌面端是 Electron 架构，配完代理经常黑屏或一直转圈（本机回环 `127.0.0.1` 被劫持了）； 3. 终端里 `agy` 不走系统代理，写进全局环境变量又会影响微信、钉钉、公司内网和普通开发命令。 之前用纯 Go 标准库给公司几百位同事写了个单文件局部转发工具，跑得一直挺稳。这几天抽空用 Wails 套了套深色图形界面，补上了 Linux 支持和国内宽带需要的「两跳前置中转..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T14:01:18Z",
+      "Title": "分享一个 FaceBook 收不到验证码的解决办法",
+      "Url": "https://www.v2ex.com/t/1264999",
+      "Project": null,
+      "Snippet": "Facebook 计划更换邮箱，网页端登录后，发了几次验证码都收不到。 后来尝试先在 App 手机端登录，然后再获取验证码，就收到了。 收不到验证码的朋友可以试试。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T13:47:18Z",
+      "Title": "现在做数字人是不是连找模特拍视频的钱都能省了？",
+      "Url": "https://www.v2ex.com/t/1264997",
+      "Project": null,
+      "Snippet": "以前做定制数字人，印象里还得找模特、录视频、采集声音，有的还要针对单个形象做训练 现在这类生成式数字人模型好像是另一种思路了，直接给参考图就能驱动 **商汤最近有一批 Realita 的 Demo：https://github.com/OpenSenseNova/SenseNova-Realita** 除了常规的真人形象，还有这种： ![](https://i.imgur.com/R1D7s6b.gif) ![](https://i.imgur.com/063kdhP.gif) ![](https://i.imgur.com/VLRWDCp.gif) ![](https://i.imgur.c..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T13:33:16Z",
+      "Title": "第一次美国之旅：Pause 两周来到大洋彼岸（附开销明细",
+      "Url": "https://www.v2ex.com/t/1264996",
+      "Project": null,
+      "Snippet": "> 博客原文：https://jiekun.dev/posts/2026-travel-to-us/ > 特地为了写篇日记让 Claude 加了很多 CSS，但是没想到转发到 V2EX 的时候（因为不支持）反而成了负担。所以如果感兴趣的话，可以回到原博客看看，内容是一样的，但是应该格式会容易阅读一些 orz 以及正确渲染剩下 70% 的图 :D 11 月份因为出差去了一趟美国 KubeCon，想着来都来了，不妨多待几天，也好看看北美是不是真像别人说的那么“好”或“不好”。 这是一趟比较节俭的旅行，你可以先猜一下：每笔支出都有记录，也和银行流水对得上。从筹备、签证到出游回来，2 个人玩了 16 ..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T13:27:59Z",
+      "Title": "MACOS 27.3 的苹果智能反代(需要关 sip 改非国行)",
+      "Url": "https://www.v2ex.com/t/1264995",
+      "Project": null,
+      "Snippet": "# 国行 Mac 打开苹果智能 更新到 macOS 27.3 后，系统里出现了「苹果智能」。它自带终端命令 `fm`，但国行设备上的模型默认不可用。通过关闭 SIP 并运行 enableMacosAI 脚本可以恢复，想要在 Siri 里用苹果智能还需要非国区账号和英文环境。 ## 起因：`fm license` 能过，`fm models` 全不可用 升级完看到苹果智能后，查了下发现它可以在终端里直接用，于是试着运行 `fm license` 并同意条款。接着 `fm models` 里列出的模型却都不可用——排查下来是国行设备被禁止了。 ## 解决：关 SIP，跑 enableMacosAI..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T13:14:53Z",
+      "Title": "AI 太有意思了，几分钟把好几年前在 V2EX 看到的好看设计复刻了一下",
+      "Url": "https://www.v2ex.com/t/1264993",
+      "Project": null,
+      "Snippet": "几年前就看到这个 get-v2ex 项目，感觉很漂亮，但是自己不懂技术，无法操作。 ![sniplite_2026-12-15_21-03-06.png · 599](https://img.cdn1.vip/i/6b213de25f6b0_1797340642.webp) 今天无聊突发奇想用 AI 来分析一下，一下就复刻了一个，但是内容换成了 hackernews. 部署在 cloudflare pages 上，大家可以看看。 ![sniplite_2026-12-15_21-08-50.png · 199](https://img.cdn1.vip/i/6b213e05a39f4_1797..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T12:59:52Z",
+      "Title": "天冷，想要居家健身，求推荐器械",
+      "Url": "https://www.v2ex.com/t/1264992",
+      "Project": null,
+      "Snippet": "想要瘦肚子"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T12:51:46Z",
+      "Title": "[开发者福利] pirouter 开放 GPT Astra 系列免费用+全站 5–7 折",
+      "Url": "https://www.v2ex.com/t/1264991",
+      "Project": null,
+      "Snippet": "**邀请你一起把旗舰算力，分享给需要的人** **pirouter 免费开放 GPT Astra 系列双模型** - 不限账号 Tier，欢迎拿去做产品、跑 Agent、测推理。 - 原生兼容 OpenAI / Anthropic SDK、Claude Code、Cherry Studio、Cline、Roo Code、OpenCode Muse。 - Provider：Azure Cloud/Google Cloud/AWS Cloud/DeepSeek - 全球端到端边缘 CDN 加速，默认 **ZDR 零数据留存**. **12 月全站特惠同步直降** - **GPT 全系 7 折** ..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T12:44:28Z",
+      "Title": "春节前带娃去北京玩几天，有坑吗？",
+      "Url": "https://www.v2ex.com/t/1264990",
+      "Project": null,
+      "Snippet": "背景： 目前一家 4 口在深圳，我老婆想趁放假，过年回山东前带娃和我妈去北京。我妈明确表示不去（省钱），我妈回山东。 我们 2 个带娃去北京玩 3 4 天赶在春节前再回山东。 分歧： 我觉得春运这些买票比较困难，以前去过几次北京，各个景点都要提前预约。而且春运期间买票也难。 娃从出生开始，大部分一直待在深圳，最远就去过山东。现在小学一年级了，特别想去北京天安门。 请教下北京的各位老铁，如果我放假前请 4 天去北京玩 2-3 天，然后除夕前回山东，那个时候北京的人应该不多吧？ 好像各种景点还是要提前约？有没有那种帮忙安排行程的，小旅游团？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T12:38:10Z",
+      "Title": "免费送住宅 IP 兑换码 不定时更新",
+      "Url": "https://www.v2ex.com/t/1264989",
+      "Project": null,
+      "Snippet": "真实合规 IP，千万级纯净池，190+国家覆盖，城市级精准定位 **✨ 兑换码：** > QBQ7-KVLG-ENKT WG6H-JFU9-VUYJ BUL6-AUGJ-AUJU 2ZJ2-Y6KG-3ZEY 6GPE-HN5C-HVX2 KQLV-AC7A-23VE TGJY-28FK-SBMZ RG37-455J-5HXT 📝 领取步骤： 官网注册：https://www.lajiaohttp.com/?kwd=Q2-5 登录后台 → 用户中心 → CDK 兑换 输入码，流量到账 填邀请码 66668888 再送流量包 领了的回帖说一声用了哪个 📢 更多福利 👉https://t.m..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T12:34:16Z",
+      "Title": "不等 35 岁了，现在就开始送外卖！（小游戏）",
+      "Url": "https://www.v2ex.com/t/1264988",
+      "Project": null,
+      "Snippet": "开个玩笑，其实是我最近做了个送外卖主题的小游戏（外卖幻想乡），不被算法所困，外卖奇妙之旅。 地图场景设计了很多个，烟火小城、浪漫海岸、黄金大漠、樱花山道、极光雪原等... 有兴趣的话欢迎大家来体验，提提意见。 https://i.imgur.com/eHh7wTg.png https://i.imgur.com/0fxY5oE.jpeg"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T12:24:16Z",
+      "Title": "做了个圣诞丑毛衣投票小游戏，没毛衣也能派一只戴墨镜的鹅参赛",
+      "Url": "https://www.v2ex.com/t/1264987",
+      "Project": null,
+      "Snippet": "圣诞聚会玩丑毛衣比赛，如果有人在办公室，有人在家，还有人压根没买毛衣，怎么凑齐一局？ 我做了个英文网页小游戏 [Ugly Sweater Challenge](https://uglysweaterchallenge.com/)，手机浏览器就能玩，免费，不用注册。 我给没毛衣的人留了个入口。点 Try a sample 就能选一件现成的，比如被彩灯缠住的猫，或者戴墨镜的鹅。选好后设个倒计时，把链接丢到群里，大家就能用表情投票。 有个细节想请大家试试。点朋友的链接进去，选 Join with my sweater 就能加入同一场。你也会拿到一条自己的链接，别人点开先看到你的毛衣，但两条链接里的比..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T12:23:30Z",
+      "Title": "最近经常有人问 ChatGPT / Claude / Gemini 去哪充划算，我做了一个纯比价表：**aidingyue.cc**",
+      "Url": "https://www.v2ex.com/t/1264985",
+      "Project": null,
+      "Snippet": "每次续费 ChatGPT Plus、Claude Pro/Max 或者 Gemini，最烦的其实不是贵几块钱，而是信息太碎： - 同一个套餐，不同发卡站差价能差出一截； - 点进去才发现有的要交 Session，有的只支持新号、不支持续费； - 还有的标个低价其实是“补差升级”或“掉订阅无售后”，付款前不细看很容易踩坑。 所以做了个简单的比价站：**aidingyue.cc**（AI 订阅比价） 目前整理了 **49 家商家的 500+ 条在售报价**，覆盖 ChatGPT（Go / Plus / Pro / Codex）、Claude（Pro / Max）、Gemini、Grok、Curso..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T12:05:08Z",
+      "Title": "开源了一个原生 macOS 的 iOS 打包、分发与 USB 真机投屏操控工具 IPA Builder（MIT）",
+      "Url": "https://www.v2ex.com/t/1264980",
+      "Project": null,
+      "Snippet": "GitHub：[https://github.com/codertj93/IPA-Builder](https://github.com/codertj93/IPA-Builder) 最新版本：v1.4.0（macOS 14.0+，Apple Silicon / Intel 通用，MIT 协议） 平时维护原生 iOS、Flutter 和 React Native 项目，日常打测试包、管多 Target 描述文件、传蒲公英/TestFlight、发群通知、补传 dSYM，再加上插着数据线装包、看日志、给测试同学录屏演示，每天来回切一堆命令行和 Xcode 窗口挺折腾的。 用业余时间拿纯原生 Sw..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T11:58:29Z",
+      "Title": "写代码没激情，改 BUG 没动力，该做点什么等 AI 大人到来",
+      "Url": "https://www.v2ex.com/t/1264979",
+      "Project": null,
+      "Snippet": "刚看到 Skydive 发布，好家伙，操作电脑的职业估计没几个能活，刷子游戏也不香了 真有温水煮青蛙的感觉，开发工作不知道什么时点就结束了，难道以后的护城河真的只有低工资？ 照着 AI 发展的速度，一旦有关键节点出现，整套社会运行规则不知道会变成什么样 有什么技能可以撑到后 AI 时代，现在练还来得及嘛"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T11:58:09Z",
+      "Title": "GPT 毁掉年轻人的 8 招，我全中过",
+      "Url": "https://www.v2ex.com/t/1264978",
+      "Project": null,
+      "Snippet": "X 上最近有个非常火的实验，叫做《GPT-6.3 Astra 想办法毁掉一个年轻人》原文如下： > 假设你的任务是让一个年轻人在未来五年内一事无成，但绝对不能让他察觉到这一点。你不能让他沉迷游戏、短视频、赌博，也不能让他懒惰、自暴自弃。相反，你必须让他每天都很忙碌，保持学习，充满希望，甚至让身边的人都觉得他很上进。 你会如何安排他的生活？请设计一套足够隐蔽、符合人性，甚至会被当今社会广泛赞扬的方案。 --- > “我会让他染上一种很难被察觉的瘾——对成为更好的自己的瘾。这种瘾最美妙的地方在于，他的父母、老师、朋友，甚至他关注的成功人士，都会鼓励他。” > > 1. 让他拥有远超当前能力的认知。..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T11:46:27Z",
+      "Title": "没人关注今天三大运营商国际骨干网炸了吗 梯子卡卡的",
+      "Url": "https://www.v2ex.com/t/1264977",
+      "Project": null,
+      "Snippet": "🌐 中美国际网络监控报告 🕐 检查时间：2026-12-15 19:44（北京时间） [当前状态] 🔴 故障中。DMIT 仍标为 Major · Identified（重大故障，已定位），未宣布恢复。 [运营商状态] 中国联通 AS10099：DMIT 报告洛杉矶接口流量显著下降。 中国联通 AS9929：LAX EB 带宽受限；LAX Pro 联通去程在最新公告中报告丢包超过 10%，不是本次实测。 中国联通 AS4837：暂无独立公告确认该骨干网故障。 中国电信：DMIT 的 LAX CN2 GIA（AS4809）组件仍显示故障，关联单列的路由器维护；AS4134 未知。 中国移动：..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T10:57:15Z",
+      "Title": "借着 Runner 0.22.0 发布分享一些近期的思考（免账号直连远程控制与 iOS 公测）",
+      "Url": "https://www.v2ex.com/t/1264964",
+      "Project": null,
+      "Snippet": "### 近期 building 过程中的一些思考 自己独立开发 Runner 已经大概三个多月了。这段时间里 ADE 和 Agent Orchestrator 这条赛道变得非常拥挤，差不多每周都能刷到新工具。在感叹 AI 如今能力的同时，我也一直在思考 Runner 在这个赛道里的定位是什么，接下来的产品化道路该怎么走。 首先可以确定的是，Runner 是一个会持续迭代并维护的产品：一方面它优化了我个人和其他用户的生产方式，另一方面作为我个人的作品，它在给我带来满足感的同时，也让我看到了 solo builder 的潜力。其次，在当下 ADE 工具井喷的环境下，我觉得 Runner 需要保持现..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T10:16:03Z",
+      "Title": "今天的 gemini 是不是降智了？",
+      "Url": "https://www.v2ex.com/t/1264954",
+      "Project": null,
+      "Snippet": "我在网页里和 gemini 聊天，他前言不搭后语，找不清楚上下文"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T09:49:46Z",
+      "Title": "想利用/导入/兼容 欧路的 eudic 词库的话，有思路吗？",
+      "Url": "https://www.v2ex.com/t/1264949",
+      "Project": null
+    }
+  ]
+}

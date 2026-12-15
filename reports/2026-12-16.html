@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="aaa-daily-report" content="2026-12-16">
+  <title>AI 技术日报 · 2026 年 12 月 16 日</title>
+  <style>
+    :root { color-scheme: light; font: 17px/1.8 "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; color: #172e32; background: #f4f5f0; }
+    body { max-width: 44rem; margin: auto; padding: clamp(20px, 5vw, 72px) 24px; }
+    header { border-bottom: 2px solid #275b53; padding-bottom: 1rem; }
+    h1 { font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.2; margin: .25em 0; }
+    h2 { font-size: 1.25rem; margin: 1.6em 0 .45em; }
+    p { margin: .55em 0; }
+    time, footer { color: #4d625f; font-size: .86rem; }
+    blockquote { margin: 1rem 0; border-left: 3px solid #357569; padding: .7rem 1rem; background: #e5eeea; }
+    table { border-collapse: collapse; margin: .8rem 0; font-size: .92rem; }
+    th, td { border-bottom: 1px solid #bac7c0; padding: .3rem .8rem .3rem 0; text-align: left; }
+    td.n { text-align: right; font-variant-numeric: tabular-nums; }
+    a { color: #185b50; text-underline-offset: .16em; }
+    a:focus-visible { outline: 2px solid #185b50; outline-offset: 3px; }
+    footer { border-top: 1px solid #bac7c0; margin-top: 2rem; padding-top: .7rem; }
+  </style>
+</head>
+<body>
+  <header><time datetime="2026-12-16">2026 年 12 月 16 日 · 悉尼</time><h1>AI 技术日报</h1></header>
+  <main>
+    <h2>Anthropic 公开了内部多 agent 的数据：一个 Opus 5.5 比四个 Opus 5 还快；开头读题和拆分那一段加人几乎没用；约三分之一的输出花在检查上。给本项目派活时，先由主会话自己拆好题，再并行</h2>
+    <p><strong>Anthropic 自己的内部数据和测试，本机没有对照。</strong>Anthropic Institute 12 月 15 日发表的长文说，到 2026 年 10 月，内部主平台上约有 43,000 个 agent 同时运行，员工约 5,300 人；10 个以上 agent 组成一队的比例，从 3 月的 1% 升到 10 月的 72%。和本项目派活有关的几组数字：</p>
+    <table>
+      <tr><th>内部测试</th><th>结果</th></tr>
+      <tr><td>加速一个训练步骤：四个 Opus 5 vs 一个 Opus 5.5</td><td class="n">约 1.4 倍 vs 约 1.9 倍</td></tr>
+      <tr><td>100 个 agent 对 10 个 agent，达到最终得分 50% 的速度</td><td class="n">约快 4 倍，输出 token 约多 2.5 倍</td></tr>
+      <tr><td>同上，达到最终得分 95%</td><td class="n">约快 10 倍，输出 token 约多 1.14 倍</td></tr>
+      <tr><td>14 项测试的「团队扩展系数」（衡量队伍变大后快多少）</td><td class="n">0.38–0.91</td></tr>
+      <tr><td>10 月份输出 token 里用于检查的比例</td><td class="n">约三分之一</td></tr>
+      <tr><td>agent 改的代码一个月后还在的比例（人写的为 85%）</td><td class="n">约 75%</td></tr>
+    </table>
+    <p>原文解释加速有限的一个原因：每个任务开头都有一段准备期，agent 要读题、拆分工作、打好别人后面要用的基础，这一段多派 agent 也快不了多少。原文还举了一个反面例子：一个团队一天里向另一个 agent 请求许可 61,435 次，后来又加了 11 个 agent 专门处理这些手续。</p>
+    <p><strong>和本项目的关系：</strong>本项目由主会话拆题，再用 <code>dispatch.ps1</code> 把活派给 claude、codex、agy。这份数据支持三点做法：拆题这一步主会话自己做，不要外包；额度够时，难题交给最强的一个模型，不要拆给多个较弱的 agent 同时做；每个派出去的活都带验收步骤，检查本来就要占不小的份额，不算浪费。</p>
+    <p><strong>可以做的：</strong></p>
+    <blockquote>下次自由实验拆题时，主会话先读完材料，写出几块互不依赖的子任务和各自的验收命令（<code>-Check</code>），再并行派出去；子任务之间要互相等结果的，就不要拆开。拿不准时，比较「交给一家最强模型串行做」和「拆给几家并行做」，把两种方式的耗时和额度记进 <code>runs/</code>，就是本项目自己的扩展系数。</blockquote>
+    <p><strong>边界：</strong>这些数字来自 Anthropic 内部平台，规模是几十到上百个 agent，一部分任务时长是 Claude 自己估的，没有外部复现。原文的结论多是描述现象，不是给使用者的处方；「一个强模型胜过四个弱模型」只来自一项训练步骤加速测试。本项目同时只派 2–3 家，规模差很远，只能当作方向参考。<a href="https://www.anthropic.com/institute/scaling-agents">Anthropic 原文</a> · <a href="https://news.ycombinator.com/item?id=50902486">HN 讨论</a></p>
+    <p><code>反馈：有用 / 不要 https://www.anthropic.com/institute/scaling-agents</code></p>
+
+    <h2>Claude Code 的 VS Code 扩展 2.1.346 之后，有人测到命令输出塞进上下文的量变成原来的 3–7 倍；回退到 2.1.339 就恢复。用 VS Code 扩展时额度掉得快，先看版本</h2>
+    <p><strong>GitHub issue 里用户的测量，本机没有测。</strong>issue #116934 的报告者解析了自己的会话记录（<code>*.jsonl</code> 里每条消息的 <code>version</code> 和 <code>message.usage</code>）。在 Windows 11 的 VS Code 扩展上，从 2.1.339 升到 2.1.346 后：每次 Bash/PowerShell 结果的平均长度从约 1,450 字符涨到约 5,500 字符；每次调用的上下文增长从约 2,450 token 涨到约 5,800 token；一个会话在交接前能做的调用次数从 225 次降到 78 次。回退到 2.1.339 后，数字回到原来的范围。报告者说设置没变，<code>bashOutputMaxChars</code> 用的是默认值。GitHub 自动给这个 issue 打了 <code>regression</code>、<code>area:cost</code>、<code>has repro</code> 标签，状态是 Backlog，没有维护者回复。</p>
+    <p>原因还不清楚。更新日志里，2.1.345 给 VS Code 加了「让 Claude 看最近终端命令和输出」的工具，可能有关，但这只是我的猜测，没有证据。Reddit 标题里的「多用 350% token」本次打不开，没有采信。</p>
+    <p><strong>可以做的：</strong>如果你在 VS Code 里用 Claude Code，觉得额度掉得快，先在扩展页看版本；是 2.1.345 以后的，可以用 <code>ccusage</code> 比较升级前后每天的 token 量，再决定要不要像报告者那样暂时回退。</p>
+    <p><strong>边界：</strong>报告只来自 Windows 上的 VS Code 扩展，命令行 <code>claude</code>（本项目 <code>dispatch.ps1</code> 用的）和 macOS 都没有相关报告；最新版 2.1.348 的更新日志也没提到修复。<a href="https://github.com/anthropics/claude-code/issues/116934">GitHub issue #116934</a> · <a href="https://www.reddit.com/r/ClaudeCode/comments/1ylf75f/">Reddit 原帖（本次没能打开）</a></p>
+    <p><code>反馈：有用 / 不要 https://github.com/anthropics/claude-code/issues/116934</code></p>
+  </main>
+  <footer>截至悉尼 12 月 16 日，采样窗口为 UTC 12 月 14 日 04:52 至 12 月 15 日 21:05。13 个来源全部采到（complete=true）。粗分前候选池 433 项，agy 语义粗分全部成功（0 回退）。本轮打开了 Anthropic 官网、GitHub、METR、DeepSeek API 文档和 Latent Space 上的原文；Reddit 和 The New Stack 打不开。没写进正文的候选：Reddit 上「Claude Code 用 1M 上下文多花 37%、结果一样」（auto-compact 上限 400k 时 2,080 万 token、25.16 美元，1M 时 5,310 万 token、34.49 美元）和「8 周日志里 97.6% 的 token 是重读对话」，两帖都打不开，只看到摘要，不采信；第三方文章说 Claude Code 从 2.1.334 起在 1M 模型上默认约 400K 就压缩，可用 <code>/autocompact</code> 或 <code>CLAUDE_CODE_AUTO_COMPACT_WINDOW</code> 改，这一点本次没在官方文档里核实，所以没写建议。ChatGPT 与 Codex 共用额度，上期已经写过，没有新证据。METR 监测研究：在隐藏推理的条件下，监测模型进步至少和 agent 一样快，但原文没有给出各模型排名，也没有给出给使用者的做法。DeepSeek-V4.1-Flash-1214：模型名仍是 <code>deepseek-flash</code>，价格不变，跑分是厂商自报。OpenAI Skydive：实时看屏幕操作 Mac，只给 Pro（EEA、英国、瑞士除外）和 Business Premium，「快 17–26 倍」是厂商自报。Hachimi 是基于 agy 的自托管个人助理，1 星，没有评测数据。DeskDive、AgentWAF、Rusta + Devscriptor 的 DeepSWE 跑分（作者自测、Reddit 打不开）都没有核实。</footer>
+</body>
+</html>

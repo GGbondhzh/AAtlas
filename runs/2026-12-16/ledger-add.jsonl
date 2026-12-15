@@ -1,0 +1,18 @@
+{"url":"https://www.anthropic.com/institute/scaling-agents","source":"Feeds","status":"read","note":"Anthropic internal multi-agent data; selected: setup phase serial, one Opus 5.5 beat four Opus 5, ~1/3 tokens on verification"}
+{"url":"https://news.ycombinator.com/item?id=50902486","source":"HN Broad","status":"seen","note":"HN thread for Anthropic scaling-agents; used original article instead"}
+{"url":"https://github.com/anthropics/claude-code/issues/116934","source":"Reddit","status":"read","note":"VS Code ext 2.1.346 Windows: tool results 3-7x larger, rollback to 2.1.339 fixes; selected with Windows/VS Code boundary"}
+{"url":"https://www.reddit.com/r/ClaudeCode/comments/1ylf75f/","source":"Reddit","status":"parked","note":"Reddit unreachable; 350% token claim unverified","reopen":"if Reddit becomes fetchable or issue 116934 gets maintainer response"}
+{"url":"https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md","source":"GitHub","status":"read","note":"checked 2.1.340-2.1.348; no fix for tool result growth"}
+{"url":"https://www.reddit.com/r/ClaudeAI/comments/1ylmp9z/","source":"Reddit","status":"parked","note":"1M vs 400k autocompact cost post; Reddit unreachable, only snippet","reopen":"if Reddit fetchable or official docs confirm 400K autocompact default"}
+{"url":"https://www.reddit.com/r/ClaudeAI/comments/1yla5gi/","source":"Reddit","status":"parked","note":"97.6% tokens re-reading chat claim; Reddit unreachable","due":"2026-12-23"}
+{"url":"https://metr.org/blog/2026-12-15-monitorability/","source":"Feeds","status":"read","note":"monitors improved at least as fast as agents with hidden reasoning; no per-model ranking or practitioner advice"}
+{"url":"https://api-docs.deepseek.com/updates/","source":"Reddit","status":"read","note":"DeepSeek V4.1 Flash 1214; same model name and price; vendor benchmarks only"}
+{"url":"https://www.reddit.com/r/LocalLLaMA/comments/1ykl0uz/","source":"Reddit","status":"seen","note":"DeepSeek release thread; verified via official API docs"}
+{"url":"https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/","source":"Feeds","status":"read","note":"OpenAI Skydive realtime Mac control; Pro/Business Premium only; speedup vendor-reported"}
+{"url":"https://github.com/laijsg1/Hachimi","source":"Show HN","status":"rejected","note":"self-hosted personal agent on agy; 1 star, no eval data"}
+{"url":"https://news.ycombinator.com/item?id=50907067","source":"Show HN","status":"seen","note":"Show HN for Hachimi"}
+{"url":"https://thenewstack.io/claude-code-400k-autocompact/","source":"WebSearch","status":"rejected","note":"403 on fetch; autocompact 400K default only from secondary sources"}
+{"url":"https://github.com/vivekparikh-ideas/agentwaf","source":"Show HN","status":"seen","note":"not opened; MCP firewall, low relevance"}
+{"url":"https://github.com/lymvista/DeskDive","source":"HN Broad","status":"seen","note":"not opened; Skydive clone"}
+{"url":"https://www.reddit.com/r/ChatGPTCoding/comments/1ylgu5y/","source":"Reddit","status":"seen","note":"author self-run DeepSWE score; Reddit unreachable"}
+{"url":"https://news.ycombinator.com/item?id=50906936","source":"HN Broad","status":"seen","note":"ChatGPT/Codex shared limits; already covered 2026-12-15"}

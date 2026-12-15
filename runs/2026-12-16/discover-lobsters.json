@@ -1,0 +1,25 @@
+{
+  "source": "Lobsters",
+  "since": "2026-12-14T04:52:32.4924400+00:00",
+  "until": "2026-12-15T21:05:24.6867940+00:00",
+  "fetchedUtc": "2026-12-15T21:10:13.9802200+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Lobsters",
+      "TimeUtc": "2026-12-14T09:48:46Z",
+      "Title": "horb of the mivvel [52]",
+      "Url": "https://lobste.rs/s/bbxemn/horb_mivvel",
+      "Project": "https://dn42.burble.com/additional/horb/"
+    },
+    {
+      "Source": "Lobsters",
+      "TimeUtc": "2026-12-14T06:21:04Z",
+      "Title": "A Language For Nobody [69]",
+      "Url": "https://lobste.rs/s/byrvks/language_for_nobody",
+      "Project": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/"
+    }
+  ]
+}

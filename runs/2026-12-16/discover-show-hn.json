@@ -1,0 +1,179 @@
+{
+  "source": "Show HN",
+  "since": "2026-12-14T04:52:32.4924400+00:00",
+  "until": "2026-12-15T21:05:24.6867940+00:00",
+  "fetchedUtc": "2026-12-15T21:05:48.0928320+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T20:20:17Z",
+      "Title": "Show HN: Terno – a local email client for Mac, Windows and Linux",
+      "Url": "https://news.ycombinator.com/item?id=50910180",
+      "Project": "https://terno.app/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T20:18:04Z",
+      "Title": "Show HN: Ocelot – Compiled programming language for modelling programs with FSP",
+      "Url": "https://news.ycombinator.com/item?id=50910147",
+      "Project": "https://github.com/ocelotlang/ocelot"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T19:58:42Z",
+      "Title": "Show HN: TROLLEY",
+      "Url": "https://news.ycombinator.com/item?id=50909886",
+      "Project": "https://trolley.dantarcti.ca/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T19:41:30Z",
+      "Title": "Show HN: Hubnx Video – Free, open-source editor for talking videos with local AI",
+      "Url": "https://news.ycombinator.com/item?id=50909662",
+      "Project": "https://github.com/hubnx/video"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T19:41:01Z",
+      "Title": "Show HN: Hubnx Music – make full songs with vocals on your own computer",
+      "Url": "https://news.ycombinator.com/item?id=50909657",
+      "Project": "https://github.com/hubnx/music"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T19:37:54Z",
+      "Title": "Show HN: CapLeak – Security Check for Lovable, Bolt, and Cursor Apps",
+      "Url": "https://news.ycombinator.com/item?id=50909611",
+      "Project": "https://capleak.vercel.app/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T19:25:24Z",
+      "Title": "Show HN: PebbleOS running on an iPod Nano 7th gen",
+      "Url": "https://news.ycombinator.com/item?id=50909476",
+      "Project": "https://github.com/Shimku/OSoniPodNano"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T19:22:13Z",
+      "Title": "Show HN: AXM – The Universal CLI for Managing Agent Skills and Extensions",
+      "Url": "https://news.ycombinator.com/item?id=50909430",
+      "Project": "https://axm.sh/blog/introducing-axm"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T19:21:58Z",
+      "Title": "Show HN: Torii Defense – A lane tower defense game built with Godot 4",
+      "Url": "https://news.ycombinator.com/item?id=50909427",
+      "Project": "https://torii.gamercity.io"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T19:13:16Z",
+      "Title": "Show HN: Isolyn a policy-driven execution engine for Wasmtime and gVisor",
+      "Url": "https://news.ycombinator.com/item?id=50909334",
+      "Project": "https://github.com/aamirabid-org/isolyn"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T18:58:55Z",
+      "Title": "Show HN: Agent Honeypot",
+      "Url": "https://news.ycombinator.com/item?id=50909140",
+      "Project": "https://github.com/ndom91/AgentPot"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T18:36:51Z",
+      "Title": "Show HN: Still Human? A one-minute game about judging what AI agents ship",
+      "Url": "https://news.ycombinator.com/item?id=50908827",
+      "Project": "https://lazybuild.xyz/human"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T18:20:18Z",
+      "Title": "Show HN: JTWingman – Open-source JARVIS-like personal agent for macOS",
+      "Url": "https://news.ycombinator.com/item?id=50908576",
+      "Project": "https://github.com/JingtianWu/jtwingman"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T17:30:15Z",
+      "Title": "Show HN: Token counts from 144 coding-agent runs, with an offline viewer",
+      "Url": "https://news.ycombinator.com/item?id=50907834",
+      "Project": "https://github.com/voracompute/agent-token-traces"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T17:28:29Z",
+      "Title": "Show HN: Open AI video pricing index – 3,974 live rates across 100 platforms",
+      "Url": "https://news.ycombinator.com/item?id=50907811",
+      "Project": "https://aivideowatch.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T16:39:12Z",
+      "Title": "Show HN: Hachimi – Open-source personal agent on Google Antigravity (agy)",
+      "Url": "https://news.ycombinator.com/item?id=50907067",
+      "Project": "https://github.com/laijsg1/Hachimi"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T16:30:59Z",
+      "Title": "Show HN: ELI5 bot, know what an agent's PR -actually- does before you approve it",
+      "Url": "https://news.ycombinator.com/item?id=50906938",
+      "Project": "https://eli5bot.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T16:21:18Z",
+      "Title": "Show HN: AgentWAF – Sub-ms Go inline firewall and OS sandbox for MCP agents",
+      "Url": "https://news.ycombinator.com/item?id=50906807",
+      "Project": "https://github.com/vivekparikh-ideas/agentwaf"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T16:14:25Z",
+      "Title": "Show HN: Callback – Audio-level chaos testing for voice AI agents",
+      "Url": "https://news.ycombinator.com/item?id=50906706",
+      "Project": "https://github.com/imshivamb/callback"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T15:58:31Z",
+      "Title": "Show HN: Swipe-left – Tinder for your agent's slop",
+      "Url": "https://news.ycombinator.com/item?id=50906508",
+      "Project": "https://github.com/meffmadd/skills/blob/swipe-left/skills/swipe-left/README.md"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T15:25:33Z",
+      "Title": "Show HN: Caudal – attention memory that tells your agent what matters now",
+      "Url": "https://news.ycombinator.com/item?id=50906067",
+      "Project": "https://github.com/caudal-labs/caudal"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T15:03:55Z",
+      "Title": "Show HN: CV Maker – a local-first job search app that works with Claude (MCP)",
+      "Url": "https://news.ycombinator.com/item?id=50905802",
+      "Project": "https://github.com/Tibab222/cvMaker"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T14:55:57Z",
+      "Title": "Show HN: Blockwatch – Deterministic checks for rules you put in AGENTS.md",
+      "Url": "https://news.ycombinator.com/item?id=50905696",
+      "Project": "https://blockwatch.sh/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T14:33:32Z",
+      "Title": "Show HN: Mango – open-source agentic harness for end-to-end robot design",
+      "Url": "https://news.ycombinator.com/item?id=50905403",
+      "Project": "https://mango.keivalya.com/"
+    }
+  ]
+}

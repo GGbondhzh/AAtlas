@@ -1,0 +1,580 @@
+{
+  "triagedUtc": "2026-12-15T21:17:09.6210870+00:00",
+  "mergedUtc": "2026-12-15T21:10:30.4535680+00:00",
+  "mode": "llm",
+  "agent": "agy",
+  "poolBeforeCap": 433,
+  "droppedBarePrereleases": 8,
+  "inputCount": 400,
+  "validCount": 400,
+  "fallbackCount": 0,
+  "chunksTotal": 15,
+  "callsMade": 15,
+  "chunksBisected": 0,
+  "chunksFailed": 0,
+  "calls": [
+    {
+      "n": 1,
+      "items": 28,
+      "sec": 25.7,
+      "exit": 0,
+      "valid": 28,
+      "ok": true
+    },
+    {
+      "n": 2,
+      "items": 30,
+      "sec": 27.3,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 3,
+      "items": 28,
+      "sec": 25.9,
+      "exit": 0,
+      "valid": 28,
+      "ok": true
+    },
+    {
+      "n": 4,
+      "items": 26,
+      "sec": 24.3,
+      "exit": 0,
+      "valid": 26,
+      "ok": true
+    },
+    {
+      "n": 5,
+      "items": 25,
+      "sec": 25.2,
+      "exit": 0,
+      "valid": 25,
+      "ok": true
+    },
+    {
+      "n": 6,
+      "items": 32,
+      "sec": 28.5,
+      "exit": 0,
+      "valid": 32,
+      "ok": true
+    },
+    {
+      "n": 7,
+      "items": 26,
+      "sec": 24.4,
+      "exit": 0,
+      "valid": 26,
+      "ok": true
+    },
+    {
+      "n": 8,
+      "items": 22,
+      "sec": 23.8,
+      "exit": 0,
+      "valid": 22,
+      "ok": true
+    },
+    {
+      "n": 9,
+      "items": 30,
+      "sec": 27.9,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 10,
+      "items": 30,
+      "sec": 29.0,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 11,
+      "items": 30,
+      "sec": 27.7,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 12,
+      "items": 25,
+      "sec": 22.8,
+      "exit": 0,
+      "valid": 25,
+      "ok": true
+    },
+    {
+      "n": 13,
+      "items": 29,
+      "sec": 24.6,
+      "exit": 0,
+      "valid": 29,
+      "ok": true
+    },
+    {
+      "n": 14,
+      "items": 32,
+      "sec": 32.3,
+      "exit": 0,
+      "valid": 32,
+      "ok": true
+    },
+    {
+      "n": 15,
+      "items": 7,
+      "sec": 16.4,
+      "exit": 0,
+      "valid": 7,
+      "ok": true
+    }
+  ],
+  "top": [
+    {
+      "Id": "T383",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Anthropic empirical report on scaling 43,000 concurrent internal agent teams.",
+      "Entities": [
+        "Anthropic"
+      ],
+      "Key": "anthropic.com/institute/scaling-agents",
+      "TimeUtc": "2026-12-15T08:52:19Z",
+      "Title": "Evidence from Scaling Agents at Anthropic [29]",
+      "Snippet": "Anthropic 发布关于规模化智能体团队的研究长文，称截至 2026 年 10 月内部平台约有 43,000 个智能体同时运行，远超约 5,300 名员工，约四分之三的智能体以 10 个以上的团队协作。 🔗 阅读原文 via AIHOT · https://aihot.news/items/bv46ydj3kaw23qpp6k5zebenc",
+      "Url": "https://news.ycombinator.com/item?id=50902486",
+      "Project": "https://www.anthropic.com/institute/scaling-agents",
+      "Sources": [
+        "Feeds",
+        "HN Broad"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T225",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Actionable bug report showing >350% token usage spike in Claude Code VS update.",
+      "Entities": [
+        "Claude Code"
+      ],
+      "Key": "gh:anthropics/claude-code",
+      "TimeUtc": "2026-12-15T12:31:41Z",
+      "Title": "The massively reduced usage limits are not just pre release quantization. The new Claude Code VS update uses more than 350% tokens in this bug report. [r/ClaudeCode 490]",
+      "Snippet": "",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ylf75f/",
+      "Project": "https://github.com/anthropics/claude-code/issues/116934",
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T358",
+      "Track": "tool",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Sub-ms Go inline firewall and OS sandbox for securing MCP agents.",
+      "Entities": [
+        "AgentWAF",
+        "MCP"
+      ],
+      "Key": "gh:vivekparikh-ideas/agentwaf",
+      "TimeUtc": "2026-12-15T16:21:18Z",
+      "Title": "Show HN: AgentWAF – Sub-ms Go inline firewall and OS sandbox for MCP agents [3]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50906807",
+      "Project": "https://github.com/vivekparikh-ideas/agentwaf",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T228",
+      "Track": "research",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Large-scale METR benchmark evaluating 13 agent models and 27 monitors on covert actions.",
+      "Entities": [
+        "METR",
+        "SHUSHCAST",
+        "LinuxArena"
+      ],
+      "Key": "metr.org/blog/2026-12-15-monitorability",
+      "TimeUtc": "2026-12-14T16:00:00Z",
+      "Title": "[AIHOT] METR 评测 13 个模型的隐蔽行动能力与 27 个监测模型的表现",
+      "Snippet": "METR 发布研究，用 SHUSHCAST 和 LinuxArena 的 491 组任务、约 36.7 万组合（164 万条观测）评测 13 个模型作为 agent 的隐藏能力和 27 个模型作为监测器的检测能力。 🔗 阅读原文 via AIHOT · https://aihot.news/items/n71871znomb9xo9qlszm16iyl",
+      "Url": "https://metr.org/blog/2026-12-15-monitorability/",
+      "Project": "https://metr.org/blog/2026-12-15-monitorability/",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T294",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Major OpenAI quota policy change sharing limits across Chat, Work, and Codex.",
+      "Entities": [
+        "ChatGPT",
+        "Codex"
+      ],
+      "Key": "help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "TimeUtc": "2026-12-15T16:30:49Z",
+      "Title": "ChatGPT: Chat, Work and Codex now share usage limits [110]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50906936",
+      "Project": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "Sources": [
+        "HN Broad"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T082",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Rigorous cost and quality benchmark comparing 400k vs 1M context in Claude Code.",
+      "Entities": [
+        "Claude Code",
+        "Opus 5.5"
+      ],
+      "Key": "reddit:1ylmp9z",
+      "TimeUtc": "2026-12-15T17:57:46Z",
+      "Title": "I paid 37% more for Claude Code's 1M context window and got the exact same result [r/ClaudeAI 10]",
+      "Snippet": "53.1M tokens. That's what Claude Code read on one job when I gave it the full 1M context window. Same job, auto-compact capped at 400k: 20.8M tokens. 400k: $25.16 1M: $34.49 Same quality on hidden tests both ways. Opus 5.5, medium effort, fresh sessions. The only change was the auto-compact limit. The 1M run compacted fewer times, which is supposed to be the saving. But every t...",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ylmp9z/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 2
+    },
+    {
+      "Id": "T226",
+      "Track": "tool",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Open-source personal agent built on Google Antigravity.",
+      "Entities": [
+        "Hachimi",
+        "Google Antigravity"
+      ],
+      "Key": "gh:laijsg1/hachimi",
+      "TimeUtc": "2026-12-15T16:39:12Z",
+      "Title": "Show HN: Hachimi – Open-source personal agent on Google Antigravity (agy)",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50907067",
+      "Project": "https://github.com/laijsg1/Hachimi",
+      "Sources": [
+        "Show HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 6
+    },
+    {
+      "Id": "T333",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "OpenAI launches Skydive real-time voice Mac control mode, 17-26x faster.",
+      "Entities": [
+        "OpenAI",
+        "Skydive",
+        "Codex"
+      ],
+      "Key": "latent.space/p/ainews-template-substack-style-6ccd999f58f86e89",
+      "TimeUtc": "2026-12-15T07:03:53Z",
+      "Title": "[AIHOT] OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍",
+      "Snippet": "OpenAI 于 12 月 14 日发布 Skydive，一种可在用户说话或打字时实时操作 Mac 的 ChatGPT/Codex 模式，定位为新输入范式。 🔗 阅读原文 via AIHOT · https://aihot.news/items/eh0iexf5y3vo9ix7gvnu7ulle",
+      "Url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "Project": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T330",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Empirical DeepSWE benchmark (75.2%) using custom coding agent and LSP MCP.",
+      "Entities": [
+        "Rusta",
+        "Devscriptor",
+        "Kimi K3.1 Pro"
+      ],
+      "Key": "reddit:1ylgu5y",
+      "TimeUtc": "2026-12-15T13:54:04Z",
+      "Title": "Follow-up to my SWE-bench Multilingual post: Rusta + Devscriptor MCP solved 85/113 (75.2%) on DeepSWE with Kimi K3.1 Pro, and the model used the MCP tools in every run [r/ChatGPTCoding 1]",
+      "Snippet": "After my SWE-bench Multilingual post here, I ran DeepSWE v1.1 with Rusta (my terminal coding agent) and Devscriptor (my local code-graph and LSP server, over MCP): Kimi K3.1 Pro at max reasoning, one attempt per task, no web access. It solved 85 of 113 tasks (75.2%). DeepSWE is a much bigger test than Multilingual: \\- SWE-bench Multilingual is 300 real GitHub issues. Their refe...",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ylgu5y/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 2
+    },
+    {
+      "Id": "T361",
+      "Track": "tool",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Lightweight 16 MB Rust open-source alternative to OpenAI Skydive.",
+      "Entities": [
+        "DeskDive",
+        "OpenAI Skydive"
+      ],
+      "Key": "gh:lymvista/deskdive",
+      "TimeUtc": "2026-12-15T14:07:37Z",
+      "Title": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive [11]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50905062",
+      "Project": "https://github.com/lymvista/DeskDive",
+      "Sources": [
+        "HN Broad"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 6
+    },
+    {
+      "Id": "T209",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Official release of DeepSeek-V4.1-Flash-1214 model.",
+      "Entities": [
+        "DeepSeek-V4.1-Flash"
+      ],
+      "Key": "reddit:1ykl0uz",
+      "TimeUtc": "2026-12-14T11:46:49Z",
+      "Title": "DeepSeek-V4.1-Flash-1214 have been released. [r/LocalLLaMA 2271]",
+      "Snippet": "Link: https://api-docs.deepseek.com/updates/",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1ykl0uz/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 2
+    },
+    {
+      "Id": "T048",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Rigorous 8-week empirical token breakdown of Claude Code context re-reading.",
+      "Entities": [
+        "Claude Code"
+      ],
+      "Key": "reddit:1yla5gi",
+      "TimeUtc": "2026-12-15T07:05:07Z",
+      "Title": "I went through 8 weeks of my Claude Code logs. 97.6% of the tokens were Claude re-reading the chat. 0.36% were it writing. [r/ClaudeAI 147]",
+      "Snippet": "There are days when I'm just sitting there waiting for Claude to reply. It used to be so fast, now it gets slow. So I looked at what it's doing while I wait. I made this as a page on my own site, free, no sign-up needed. It plays back the real chat where I planned it, one reply at a time, and there's a box at the end where you can put in your own four numbers from ccusage to se...",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yla5gi/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 2
+    }
+  ],
+  "crossSourceEntities": [
+    {
+      "entity": "claude code",
+      "platforms": [
+        "feeds",
+        "github",
+        "reddit",
+        "trendshift",
+        "youtube"
+      ],
+      "platformCount": 5
+    },
+    {
+      "entity": "codex",
+      "platforms": [
+        "feeds",
+        "hn",
+        "juejin",
+        "reddit",
+        "trendshift"
+      ],
+      "platformCount": 5
+    },
+    {
+      "entity": "antigravity",
+      "platforms": [
+        "feeds",
+        "juejin",
+        "reddit",
+        "v2ex"
+      ],
+      "platformCount": 4
+    },
+    {
+      "entity": "cursor",
+      "platforms": [
+        "github",
+        "hn",
+        "reddit",
+        "trendshift"
+      ],
+      "platformCount": 4
+    },
+    {
+      "entity": "gpt-6.3 astra",
+      "platforms": [
+        "feeds",
+        "juejin",
+        "reddit",
+        "trendshift"
+      ],
+      "platformCount": 4
+    },
+    {
+      "entity": "deepseek",
+      "platforms": [
+        "juejin",
+        "trendshift",
+        "youtube"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "anthropic",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "chatgpt",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "deepseek harness",
+      "platforms": [
+        "juejin",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "gemini",
+      "platforms": [
+        "feeds",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "gemini 4",
+      "platforms": [
+        "feeds",
+        "juejin"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "gemini live",
+      "platforms": [
+        "feeds",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "google antigravity",
+      "platforms": [
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "lyria 4",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "mcp",
+      "platforms": [
+        "hn",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "openai",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "openai codex",
+      "platforms": [
+        "feeds",
+        "youtube"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "openai skydive",
+      "platforms": [
+        "hn",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "opencode",
+      "platforms": [
+        "reddit",
+        "youtube"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "skydive",
+      "platforms": [
+        "feeds",
+        "reddit"
+      ],
+      "platformCount": 2
+    }
+  ],
+  "suspiciousInstructions": []
+}

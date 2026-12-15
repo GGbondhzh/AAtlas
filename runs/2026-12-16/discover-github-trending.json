@@ -1,0 +1,179 @@
+{
+  "source": "GitHub Trending",
+  "since": "2026-12-14T04:52:32.4924400+00:00",
+  "until": "2026-12-15T21:05:24.6867940+00:00",
+  "fetchedUtc": "2026-12-15T21:10:27.2794340+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "heygen-com/hyperframes: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. [+3188 stars today]",
+      "Url": "https://github.com/heygen-com/hyperframes",
+      "Project": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. [+20076 stars this week]",
+      "Url": "https://github.com/stablyai/orca",
+      "Project": "https://github.com/stablyai/orca"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "twobirdsfly/Hentai-Park: 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls [+2655 stars today]",
+      "Url": "https://github.com/twobirdsfly/Hentai-Park",
+      "Project": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team [+1689 stars today]",
+      "Url": "https://github.com/BitterSecurity/Decepticon",
+      "Project": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "pingdotgg/t3code: The best way to control Claude Code, Codex and more from any computer or phone [+40791 stars this month]",
+      "Url": "https://github.com/pingdotgg/t3code",
+      "Project": "https://github.com/pingdotgg/t3code"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "BaaRai/ARTEX: ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. [+38397 stars this month]",
+      "Url": "https://github.com/BaaRai/ARTEX",
+      "Project": "https://github.com/BaaRai/ARTEX"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "horizon-rust/horizon: Minecraft 26.3 rewritten in Rust. [+1215 stars today]",
+      "Url": "https://github.com/horizon-rust/horizon",
+      "Project": "https://github.com/horizon-rust/horizon"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "magnitudedev/magnitude: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. [+8440 stars this week]",
+      "Url": "https://github.com/magnitudedev/magnitude",
+      "Project": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "hindsightai/hindsight: Hindsight: Agent Memory That Learns [+8313 stars this week]",
+      "Url": "https://github.com/hindsightai/hindsight",
+      "Project": "https://github.com/hindsightai/hindsight"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "Niko1221/Strata: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. [+7858 stars this week]",
+      "Url": "https://github.com/Niko1221/Strata",
+      "Project": "https://github.com/Niko1221/Strata"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 86 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. [+32907 stars this month]",
+      "Url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "Project": "https://github.com/elementalsouls/Claude-BugHunter"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "DietrichGebert/ponytail: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. [+6790 stars this week]",
+      "Url": "https://github.com/DietrichGebert/ponytail",
+      "Project": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "mksglu/context-mode: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. [+970 stars today]",
+      "Url": "https://github.com/mksglu/context-mode",
+      "Project": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory. [+904 stars today]",
+      "Url": "https://github.com/mattpocock/skills",
+      "Project": "https://github.com/mattpocock/skills"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "obra/superpowers: An agentic skills framework & software development methodology that works. [+24353 stars this month]",
+      "Url": "https://github.com/obra/superpowers",
+      "Project": "https://github.com/obra/superpowers"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "tt-a1i/archify: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. [+5274 stars this week]",
+      "Url": "https://github.com/tt-a1i/archify",
+      "Project": "https://github.com/tt-a1i/archify"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "langbot-app/LangBot: AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica [+5089 stars this week]",
+      "Url": "https://github.com/langbot-app/LangBot",
+      "Project": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "NousResearch/hermes-agent: The agent that grows with you [+671 stars today]",
+      "Url": "https://github.com/NousResearch/hermes-agent",
+      "Project": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "RinDig/icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one [+4326 stars this week]",
+      "Url": "https://github.com/RinDig/icm-architect",
+      "Project": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "danieldaeschle/rusty-teams: A fast, native Microsoft Teams chat client. [+616 stars today]",
+      "Url": "https://github.com/danieldaeschle/rusty-teams",
+      "Project": "https://github.com/danieldaeschle/rusty-teams"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "mvanhorn/last30days-skill: The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. [+17116 stars this month]",
+      "Url": "https://github.com/mvanhorn/last30days-skill",
+      "Project": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "PurpleDoubleD/locally-uncensored: The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. [+3737 stars this week]",
+      "Url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "Project": "https://github.com/PurpleDoubleD/locally-uncensored"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "HKUDS/CLI-Anything: \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ [+15006 stars this month]",
+      "Url": "https://github.com/HKUDS/CLI-Anything",
+      "Project": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-15T21:05:24Z",
+      "Title": "anthropics/skills: Public repository for Agent Skills [+14166 stars this month]",
+      "Url": "https://github.com/anthropics/skills",
+      "Project": "https://github.com/anthropics/skills"
+    }
+  ]
+}
