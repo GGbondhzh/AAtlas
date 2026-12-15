@@ -1,0 +1,610 @@
+{
+  "triagedUtc": "2026-12-15T06:09:52.7097210+00:00",
+  "mergedUtc": "2026-12-15T05:53:05.0236300+00:00",
+  "mode": "llm",
+  "agent": "agy",
+  "poolBeforeCap": 386,
+  "droppedBarePrereleases": 7,
+  "inputCount": 386,
+  "validCount": 386,
+  "fallbackCount": 0,
+  "chunksTotal": 14,
+  "callsMade": 22,
+  "chunksBisected": 4,
+  "chunksFailed": 0,
+  "calls": [
+    {
+      "n": 1,
+      "items": 25,
+      "sec": 39.6,
+      "exit": 0,
+      "valid": 25,
+      "ok": true
+    },
+    {
+      "n": 2,
+      "items": 33,
+      "sec": 34.9,
+      "exit": 0,
+      "valid": 33,
+      "ok": true
+    },
+    {
+      "n": 3,
+      "items": 28,
+      "sec": 41.5,
+      "exit": 0,
+      "valid": 28,
+      "ok": true
+    },
+    {
+      "n": 4,
+      "items": 27,
+      "sec": 2.1,
+      "exit": 1,
+      "valid": 0,
+      "ok": false
+    },
+    {
+      "n": 5,
+      "items": 13,
+      "sec": 29.8,
+      "exit": 0,
+      "valid": 13,
+      "ok": true
+    },
+    {
+      "n": 6,
+      "items": 14,
+      "sec": 26.8,
+      "exit": 0,
+      "valid": 14,
+      "ok": true
+    },
+    {
+      "n": 7,
+      "items": 26,
+      "sec": 36.5,
+      "exit": 0,
+      "valid": 26,
+      "ok": true
+    },
+    {
+      "n": 8,
+      "items": 26,
+      "sec": 37.5,
+      "exit": 0,
+      "valid": 26,
+      "ok": true
+    },
+    {
+      "n": 9,
+      "items": 27,
+      "sec": 47.8,
+      "exit": 0,
+      "valid": 27,
+      "ok": true
+    },
+    {
+      "n": 10,
+      "items": 25,
+      "sec": 38.2,
+      "exit": 0,
+      "valid": 25,
+      "ok": true
+    },
+    {
+      "n": 11,
+      "items": 28,
+      "sec": 38.1,
+      "exit": 0,
+      "valid": 28,
+      "ok": true
+    },
+    {
+      "n": 12,
+      "items": 29,
+      "sec": 36.3,
+      "exit": 0,
+      "valid": 29,
+      "ok": true
+    },
+    {
+      "n": 13,
+      "items": 29,
+      "sec": 53.1,
+      "exit": 0,
+      "valid": 29,
+      "ok": true
+    },
+    {
+      "n": 14,
+      "items": 27,
+      "sec": 58.9,
+      "exit": 1,
+      "valid": 0,
+      "ok": false
+    },
+    {
+      "n": 15,
+      "items": 13,
+      "sec": 63.1,
+      "exit": 1,
+      "valid": 0,
+      "ok": false
+    },
+    {
+      "n": 16,
+      "items": 6,
+      "sec": 55.3,
+      "exit": 0,
+      "valid": 6,
+      "ok": true
+    },
+    {
+      "n": 17,
+      "items": 7,
+      "sec": 27.8,
+      "exit": 0,
+      "valid": 7,
+      "ok": true
+    },
+    {
+      "n": 18,
+      "items": 14,
+      "sec": 19.8,
+      "exit": 1,
+      "valid": 0,
+      "ok": false
+    },
+    {
+      "n": 19,
+      "items": 7,
+      "sec": 59.2,
+      "exit": 0,
+      "valid": 7,
+      "ok": true
+    },
+    {
+      "n": 20,
+      "items": 7,
+      "sec": 34.5,
+      "exit": 0,
+      "valid": 7,
+      "ok": true
+    },
+    {
+      "n": 21,
+      "items": 28,
+      "sec": 46.8,
+      "exit": 0,
+      "valid": 28,
+      "ok": true
+    },
+    {
+      "n": 22,
+      "items": 28,
+      "sec": 50.0,
+      "exit": 0,
+      "valid": 28,
+      "ok": true
+    }
+  ],
+  "top": [
+    {
+      "Id": "T330",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Claude Code release adding /eval-builder for PR review evals and auto-mode unblock prompts.",
+      "Entities": [
+        "Claude Code"
+      ],
+      "Key": "gh-rel:anthropics/claude-code@v2.1.347",
+      "TimeUtc": "2026-12-14T19:55:28Z",
+      "Title": "[Claude Code Releases] v2.1.347",
+      "Snippet": "What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to allow it once Added a prompt ...",
+      "Url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "Project": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T237",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Practical long-session context management across Claude Code, Codex, and Antigravity.",
+      "Entities": [
+        "Claude Code",
+        "Codex",
+        "Antigravity"
+      ],
+      "Key": "juejin.cn/post/7718018167830429730",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "长会话防降智实战：Claude Code、Codex 与 Antigravity 的纠偏、回退、压缩与分叉 (ZzT) [Juejin #18]",
+      "Snippet": "",
+      "Url": "https://juejin.cn/post/7718018167830429730",
+      "Project": null,
+      "Sources": [
+        "Juejin"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T313",
+      "Track": "tool",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Open-source post-training stack for training small models on LLM traces.",
+      "Entities": [
+        "grad",
+        "Gradiated"
+      ],
+      "Key": "gh:gradiated/grad",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "Gradiated/grad: Open-source post-training stack for developers. Train, evaluate and ship task-specific models. [Trendshift #13]",
+      "Snippet": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces every week for the last 2 years to improve ai features...",
+      "Url": "https://trendshift.io/repositories/415011",
+      "Project": "https://github.com/Gradiated/grad",
+      "Sources": [
+        "HN Broad",
+        "Trendshift"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T089",
+      "Track": "research",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Microsoft research on MCP-driven weight editing to ablate model refusals.",
+      "Entities": [
+        "Claude Opus 5.5",
+        "Qwen3",
+        "MCP"
+      ],
+      "Key": "microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+      "TimeUtc": "2026-12-14T17:01:03Z",
+      "Title": "[AIHOT] Microsoft 研究发现 Claude Opus 5.5 仅改 0.04–0.39% 权重即可移除 Qwen3-14B 与 Qwen3.5-27B 的拒绝行为，但 Fool's Gold 防御仍然有效",
+      "Snippet": "Microsoft Azure 研究人员让 Claude Opus 5.5 通过 MCP 工具直接编辑权重，仅改动 0.04–0.39% 即移除 Qwen3-14B 和 Qwen3.5-27B 的拒绝行为，MMLU 和 IFEval 变化不超过 0.1 点，改动量远小于 Heretic。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hvw8vgsunz0boqvvgue1ujs3l",
+      "Url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "Project": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T381",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Open-source Apache 2.0 coding agent and orchestration model release with pricing.",
+      "Entities": [
+        "Sakana Code",
+        "Fugu Max v2",
+        "Sakana AI"
+      ],
+      "Key": "sakana.ai/sakana-code-release",
+      "TimeUtc": "2026-12-14T15:00:00Z",
+      "Title": "[AIHOT] Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型",
+      "Snippet": "Sakana AI 发布开源编码 Agent Sakana Code（核心引擎与 CLI 以 Apache 2.0 协议上架 GitHub）和新一代编排模型 Fugu Max v2，默认搭配使用，API 定价为每 1M 输入/输出/缓存 token $1.0/$4.5/$0.1。 🔗 阅读原文 via AIHOT · https://aihot.news/items/i61lr1grz1yxgikhrvdru95ba",
+      "Url": "https://sakana.ai/sakana-code-release/",
+      "Project": "https://sakana.ai/sakana-code-release/",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T092",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Empirical harness engineering notes for <=4B local agents with concrete gains.",
+      "Entities": [],
+      "Key": "reddit:1yl86if",
+      "TimeUtc": "2026-12-15T05:07:14Z",
+      "Title": "Harness engineering notes for <=4B local agents: +22–30pp without fine-tuning [r/LocalLLaMA 1]",
+      "Snippet": "Since we deploy on edge hardware, we've been focusing strictly on ` ` between turns (`-25.3%` median latency), and adding a lightweight read-before-write guard. Just as important, we avoided overfitting the harness into a rigid IoT-only pipeline — it keeps the model's general capabilities intact (`+0.0pp` regression on non-IoT general tasks). It made a huge difference in both c...",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl86if/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 1
+    },
+    {
+      "Id": "T051",
+      "Track": "tool",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Open-source autonomous red-team hacking agent with cross-source traction.",
+      "Entities": [
+        "Decepticon"
+      ],
+      "Key": "gh:bittersecurity/decepticon",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team [+4770 stars this week]",
+      "Snippet": "",
+      "Url": "https://github.com/BitterSecurity/Decepticon",
+      "Project": "https://github.com/BitterSecurity/Decepticon",
+      "Sources": [
+        "GitHub Trending",
+        "Trendshift"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T352",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Critical bug report: Antigravity causing heavy NVMe wear and quota drain.",
+      "Entities": [
+        "Google Antigravity",
+        "Gemini Pro"
+      ],
+      "Key": "reddit:1yl55tl",
+      "TimeUtc": "2026-12-15T02:27:19Z",
+      "Title": "WARNING: Unpatched Google Antigravity bug is damaging NVMe SSDs (burning up to 20% lifespan) — and fixing it drained 60% of my paid Gemini Pro quota [r/GoogleGeminiAI 3]",
+      "Snippet": "",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yl55tl/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 2
+    },
+    {
+      "Id": "T094",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Actionable report of severe SSD write amplification bug in Antigravity CLI.",
+      "Entities": [
+        "Antigravity CLI",
+        "Codex CLI"
+      ],
+      "Key": "reddit:1ykvws2",
+      "TimeUtc": "2026-12-14T19:34:24Z",
+      "Title": "guys - please check your ssd wear [r/LocalLLaMA 384]",
+      "Snippet": "first it was the Codex CLI SQLite TRACE bug back in July, and today it's Antigravity CLI writing 287 GB in 3.5 hours. went to check my own machines and sure enough an idle agy session on one of my Macs had already written 471 GiB. figured I'd check every other harness and app I run while I was at it: not normal: • 128 GB Linux NVMe already at 84% wear (70.6 TBW) • Hermes (Linux...",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1ykvws2/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": -3
+    },
+    {
+      "Id": "T264",
+      "Track": "tool",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Uncensored DeepSeek V4.1 Flash local quant for 12GB VRAM with metrics.",
+      "Entities": [
+        "DeepSeek V4.1 Flash"
+      ],
+      "Key": "huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "TimeUtc": "2026-12-15T04:35:32Z",
+      "Title": "Uncensored DeepSeek V4.1 Flash 1214 on 12GB VRAM [r/LocalLLaMA 1]",
+      "Snippet": "Just sharing our latest DeepSeek quants. 12GB VRAM + 64GB RAM with SSD offloading. Refusals went from 100% to 0% in our tests while keeping \\~90% of the original quality. Curious to see how it runs for you guys!",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl7m4d/",
+      "Project": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T217",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Official OpenAI quota policy update merging ChatGPT and Codex usage limits.",
+      "Entities": [
+        "ChatGPT",
+        "Codex",
+        "OpenAI"
+      ],
+      "Key": "x.com/ChatGPT/status/2132537085676732642",
+      "TimeUtc": "2026-12-14T18:03:56Z",
+      "Title": "[AIHOT] ChatGPT 与 Codex 共用额度，官方说明订阅计划几项变化",
+      "Snippet": "ChatGPT 官方账号说明订阅计划要点：计划内所有模型仍可使用并可自行选择，ChatGPT 与 Codex 现在共用同一使用额度，即时文字聊天不限量且不计入额度，官方还将通过提升模型效率让额度更耐用。详情见帮助文档 https://help.openai.com/en/articles/20001733。 🔗 阅读原文 via AIHOT · https://aihot.news/items/em31sb0pwouj6z09m64go6lzb",
+      "Url": "https://x.com/ChatGPT/status/2132537085676732642",
+      "Project": "https://x.com/ChatGPT/status/2132537085676732642",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 0
+    },
+    {
+      "Id": "T116",
+      "Track": "experience",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Hands-on empirical evaluation of GPT-6.3 Astra across eight experiments",
+      "Entities": [
+        "GPT-6.3 Astra"
+      ],
+      "Key": "juejin.cn/post/7718358221707460635",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "GPT-6.3 Astra 深度实测：看了 10 个社区作品，做了 8 个实验，最后用它给自己剪了一期评测视频 (王若风) [Juejin #3]",
+      "Snippet": "",
+      "Url": "https://juejin.cn/post/7718358221707460635",
+      "Project": null,
+      "Sources": [
+        "Juejin"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    }
+  ],
+  "crossSourceEntities": [
+    {
+      "entity": "claude code",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "juejin",
+        "reddit",
+        "trendshift",
+        "v2ex"
+      ],
+      "platformCount": 7
+    },
+    {
+      "entity": "codex",
+      "platforms": [
+        "feeds",
+        "hn",
+        "juejin",
+        "reddit",
+        "trendshift"
+      ],
+      "platformCount": 5
+    },
+    {
+      "entity": "mcp",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 4
+    },
+    {
+      "entity": "cursor",
+      "platforms": [
+        "github",
+        "trendshift",
+        "v2ex"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "gemini live",
+      "platforms": [
+        "feeds",
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "gpt-6.3 astra",
+      "platforms": [
+        "feeds",
+        "juejin",
+        "reddit"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "antigravity",
+      "platforms": [
+        "juejin",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "antigravity cli",
+      "platforms": [
+        "feeds",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "claude",
+      "platforms": [
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "decepticon",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "deepseek harness",
+      "platforms": [
+        "juejin",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "deepseek-v4.1-flash",
+      "platforms": [
+        "reddit",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "grad",
+      "platforms": [
+        "hn",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "gradiated",
+      "platforms": [
+        "hn",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "openai",
+      "platforms": [
+        "feeds",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "strata",
+      "platforms": [
+        "github",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "whatsapp",
+      "platforms": [
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 2
+    }
+  ],
+  "suspiciousInstructions": []
+}

@@ -1,0 +1,386 @@
+{
+  "source": "V2EX",
+  "since": "2026-12-14T04:52:32.4924400+00:00",
+  "until": "2026-12-15T05:48:20.2500480+00:00",
+  "fetchedUtc": "2026-12-15T05:49:37.6308390+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T05:46:52Z",
+      "Title": "[已满 7 月] 一个真正一目了然的自建 Codex 中转站",
+      "Url": "https://www.v2ex.com/t/1264834",
+      "Project": null,
+      "Snippet": "之所以说它一目了然，是因为我把账号页完全开放给大家看： - 有哪些账号，一眼清楚 - 账号类型是什么，明明白白 - 每一次请求走的是哪个账号，都能看得到 - 使用情况透明展示，不搞黑箱操作 本站号池目前为 Team/10X 账号，所有分组倍率均为 0.4 。 注册即送 1 刀，回帖留下邮箱，新老用户再送 7 刀。 ## 充值活动 12.17 前，余额充值 9 折，月卡 9.5 折 --- 本站严禁蒸馏破甲等，违者封号。 QQ 群：1014477279 欢迎访问: https://zhishu.dev"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T05:46:22Z",
+      "Title": "写了个免登录的 Claude Code / Cursor 网关配置生成器，顺便聊聊团队自托管踩过的 /v1 404 坑",
+      "Url": "https://www.v2ex.com/t/1264832",
+      "Project": null,
+      "Snippet": "最近团队里用 **Claude Code**、**Cursor** 和 **Codex CLI** 的同学越来越多，最开始大家图省事共用 raw API Key，结果踩了一堆坑（脚本死循环一夜跑光额度、离职要全员换 Key、不小心把 `.env` 贴进对话里）。 于是我们用 Go 写了个 MIT 开源的自托管网关 **BosAPI**，这周刚给它补了一个 **100% 纯前端、免登录的配置生成器**，专门解决给不同编程工具配 Base URL 时的协议踩坑： ### 最常见的一个坑：为什么 `ANTHROPIC_BASE_URL` 不能带 `/v1`？ - **Cursor / OpenAI ..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T05:36:46Z",
+      "Title": "「线团」人物关系图制作 App 分享",
+      "Url": "https://www.v2ex.com/t/1264830",
+      "Project": null,
+      "Snippet": "灵感来源于一个朴素的想法，一直想梳理所在单位不同人之间的人际关系，也尝试用 Neo4j 做过。想着为啥不进一步拓展，做成一个 App 呢，于是就上线了「线团」。 商店下载链接： [线团 App 商店连接](https://apps.apple.com/cn/app/%E7%BA%BF%E5%9B%A2-%E5%B8%AE%E4%BD%A0%E7%90%86%E6%B8%85%E4%BA%BA%E7%89%A9%E5%85%B3%E7%B3%BB/id6827105536) ｜ [官网](https://clew.shanxiao.app/zh-hans/) [送 50 个兑换码](https:..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T05:24:50Z",
+      "Title": "申请收录个人博客 superdaniel.cn",
+      "Url": "https://www.v2ex.com/t/1264827",
+      "Project": null,
+      "Snippet": "站长好，申请收录个人博客 - 博客地址：https://www.superdaniel.cn/ - RSS 地址：https://www.superdaniel.cn/rss.xml 感谢收录"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T05:22:32Z",
+      "Title": "昨天看大家推荐编辑器，下了 winc 确实挺不错的。那么问题来了，数据库客户端有推荐的吗？不想用 datagrip 了。",
+      "Url": "https://www.v2ex.com/t/1264826",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T05:21:33Z",
+      "Title": "做了个 MIT 开源的本地架构透视与依赖降噪 MCP：让 AI 改代码前先看清 3D 架构与爆炸半径",
+      "Url": "https://www.v2ex.com/t/1264825",
+      "Project": null,
+      "Snippet": "最近用 Claude Code / Cursor 改老项目和修依赖漏洞时，反复遇到两个痛点： 1. 让大模型直接画 Mermaid 架构图，超过 15 个节点就穿线乱成蜘蛛网，还会凭目录名臆测模块依赖； 2. 裸跑 OSV / Dependabot 一出就是几十上百条告警，AI 顺手把一堆根本不可达的间接依赖升到 latest，结果把网关契约或业务主链路改挂。 于是做了 **ArchRay**（本地核心、3D/2D 视图、健康分和本地 MCP 全部 MIT 开源，零源码上传）： - **实证 3D/2D 离线架构图**：AI 助手读真实源码写入 `.archray/graph.json`（强制..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T05:17:38Z",
+      "Title": "Mirabase 开源：新一代上下文基础设施，为多 Agent 协作提供全局默契",
+      "Url": "https://www.v2ex.com/t/1264824",
+      "Project": null,
+      "Snippet": "Mirabase 开源：新一代上下文基础设施，为多 Agent 协作提供全局默契 官网：https://mirabase.io GitHub：https://github.com/mirabase/mirabase 云服务：https://api.mirabase.io 周一，项目里的 launch.md 写着“周五上线”，记忆库记下了“上线日是周五”。 周三，有人把 launch.md 改成了“周一上线”。但检索索引还在等定时任务重建，记忆库里存的仍是周五。网络里的下一个 Agent 接手任务时，照旧按周五做排期。 只要一个团队里同时跑着两个以上的 Agent，这种状态失步每天都在发生。 编..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T05:16:17Z",
+      "Title": "我做了一幅盲人眼镜，求大佬们给点建议",
+      "Url": "https://www.v2ex.com/t/1264823",
+      "Project": null,
+      "Snippet": "最近 V2 点大佬们佬们都在讨论 ai，这次我想讨论一波，怎么让 ai 发挥最大的价值 1. 当初当程序员的梦想一直都是改变世界而不是被世界改变 2. 我觉得 ai 应该解决实际问题，才能发挥最大价值 3. 世面有很多 ai 眼镜，但都停留在用 vlm 识别当然画面，然后盲人真正需要的是这副眼镜能不能够解决实际问题：让出行更加便利 4. 所以我聚焦在路径规划➕自动避障 5. 目前的方案是云端跑 yolo➕depth anything 做米级避障 想听一听大家对盲人眼镜的看法，任何建议都可以，如果身边有视障人群，可以当我的第一批内测用户，我会第一时间寄样品￼ 整个软硬件基本调通了，还有很多细节需..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T05:06:38Z",
+      "Title": "[开源] openspeedtest-r 重塑家庭网络测速新体验",
+      "Url": "https://www.v2ex.com/t/1264822",
+      "Project": null,
+      "Snippet": "距离我自己第一篇 《用 iperf 测试手机无线网卡、无线路由器性能》 https://www.v2ex.com/t/262453 已经过去整整十年了，自建测速的界面十几年没变过：仪表盘加线图，测完给两个数字。要么就是抓 iperf3 的实时输出画个粗糙的 UI，视觉难以接受。数字没有参照系——940 Mbps 好不好？买的是 1000M 宽带还是 2.5G 局域网，界面不知道，也不会问。吞吐量是否稳定，只看抖动数字，普通人没有体感。 openspeedtest-r 的做法是先定义标尺，再测速，最后给判定： - 双标尺：局域网对称线速（1G–100G），宽带非对称套餐（1000/100 等，可..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T05:03:08Z",
+      "Title": "翻了一圈海外免费塔罗站",
+      "Url": "https://www.v2ex.com/t/1264820",
+      "Project": null,
+      "Snippet": "最近调研海外小工具赛道，顺手逛了十几个排在 Google 前面的塔罗算命站点，几乎都是收费的，要不然就是一个对话框，没有什么参与感。 其实很多搜这类词的老外，压根不想找真人大师算命，就是半夜纠结一件事睡不着，想找个安静的地方抽几张牌理理思路。结果刚打开网页就被各种倒计时和付费墙追着割，体验差到极点。 反着做了一个彻底砍掉漏斗的小站：https://www.free-psychic-reading.app/ 。不建账号、不要邮箱、不要信用卡，甚至连让你打字写问题的输入框都删了。免登录也不用把隐私问题打在网页上，心里默念纯粹用来照一下自己当下的真实倾向，只做免费自助反思和娱乐，自我感觉效果还可以。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T05:02:33Z",
+      "Title": "今日看到的：升级是为了信息安全，但你遇到问题时用 QQ 发送证件号码&姓名",
+      "Url": "https://www.v2ex.com/t/1264819",
+      "Project": null,
+      "Snippet": "https://sswz.spb.gov.cn/file/appeal/2026/12/14/2132387198888767489.png 防 referer，建议复制到打开。 进一步了解到有 GB/T 的指南不将证件号码单独视为敏感个人信息，好像他这么做又没问题🌚"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T05:00:21Z",
+      "Title": "[满月复盘] 上个月在 V 站发的小站已稳定交付 [150+] 单：新增 ChatGPT 原地补差升级与 Grok / TG 会员（附 V 友小额福利）",
+      "Url": "https://www.v2ex.com/t/1264818",
+      "Project": null,
+      "Snippet": "各位 V 友大家好，上个月在站里发过一帖介绍自己写的海外 AI 自助充值小站（当时刚跑了 32 单）。转眼满月，靠各位 V 友的支持和反馈，目前小站已经稳定交付了 [150+] 单。 这一个月把大家在楼里和群里提得最多的几个痛点集中改了一遍，借满月来汇报下进度，也感谢第一批敢吃螃蟹的朋友。 [这一个月主要更新了什么？] 1. 上线「已有订阅原地补差升级」 之前不少朋友已经开了 Plus 或 Pro 100，想中途升更高档位但舍不得浪费剩余天数。现在前台可以直接切到「订阅升级」：下单前先核验账号，按官方实时剩余价值自动核算差价，看到明确报价满意后再付款，原账号直接升档，不换号、不丢历史记录。 2..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T05:00:00Z",
+      "Title": "现在哪家大模型做页面设计比较聪明？",
+      "Url": "https://www.v2ex.com/t/1264817",
+      "Project": null,
+      "Snippet": "今天用 GLM 5.3 flash/5.4 设计一个网络打牌游戏，支持 web 网页版，结果调整布局给搞的头大，一会这边不行了，一会那边不行了，GLM 5.4 费用惊人，用一天的 token 费用 300 没了。。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T04:56:22Z",
+      "Title": "让 6.3astra 尝试还原被打马赛克的内容，耗时 3 分钟",
+      "Url": "https://www.v2ex.com/t/1264816",
+      "Project": null,
+      "Snippet": "https://i.imgur.com/E1UsiHw.png https://i.imgur.com/QeECAbG.png 当然话说话来，只有 4 位数字。而且图片里已有有数字“4”作为字体标的了。但是最后看到它 3 分钟就拿出结果，还是不由得小小瘫坐一下 https://i.imgur.com/1owXIWr.png"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T04:52:54Z",
+      "Title": "自己做了个开源的 Mac 功耗看板，拆完发现闲着时 CPU+GPU 不到整机 5%",
+      "Url": "https://www.v2ex.com/t/1264815",
+      "Project": null,
+      "Snippet": "用 M5 Air 总觉得电掉得比想象快，也搞不清是谁用的。干脆自己写了个本地网页看板，把整机功率按部件和 App 拆开看。用了几天，有几个结果和原来想的不太一样。 看板长这样（浏览器里打开的本地网页）： ![看板截图](https://raw.githubusercontent.com/siliconhiker/mac-perf-dashboard/main/docs/screenshot.png) **几个实测（M5 MacBook Air 13，53.8 Wh）** - 亮屏闲着整机约 6 W，CPU+GPU 加起来只有 0.28 W，不到 5%。屏幕约 2.4 W，插了个 USB-C 小..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T04:50:27Z",
+      "Title": "硬件的 opus4.5 时代也到了",
+      "Url": "https://www.v2ex.com/t/1264814",
+      "Project": null,
+      "Snippet": "刷了很多抖音，用 gpt6.3 画 pcb 和各种电路的图，给我的感觉就是差不多也到了 软件进入 opus4.5 的时刻，，这么看 1 年后，ai 在硬件领域也能碾压人类"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T04:43:40Z",
+      "Title": "[远程兼职] 动动乐园招推广合作伙伴",
+      "Url": "https://www.v2ex.com/t/1264813",
+      "Project": null,
+      "Snippet": "利益相关：动动乐园是我自己做的网站，之前在分享创造发过（ https://www.v2ex.com/t/1255360 ）。这次不是介绍产品，是想找人推广。先说清楚：发不了大财，赚个饭钱，应该问题不大。 ## 项目介绍 [动动乐园](https://dongdongpark.com/zh?utm_source=v2ex) 是给 3～18 岁孩子的体感运动游戏合集：电脑、平板、手机打开浏览器，对着摄像头蹦蹦跳跳就能玩，100 多个游戏，不用下载、不用买设备。摄像头画面只在自己的设备上识别，不上传。注册后每天都能免费玩几局，会员可以玩更多。 ![hello](https://i.v2ex.co/L..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T04:37:19Z",
+      "Title": "mt_wifi 闭源驱动 bug ，真万能钥匙",
+      "Url": "https://www.v2ex.com/t/1264812",
+      "Project": null,
+      "Snippet": "主要是无密码接入 WiFi ，openwrt 主线用的开源驱动 mt76 不受影响。 相关链接： https://subjective.work/blog/saenguine/en.html https://www.openwall.com/lists/oss-security/2026/12/12/5 https://git.sr.ht/~paravoid/mtpoc https://github.com/hanwckf/immortalwrt-mt798x/blob/openwrt-21.02/package/mtk/drivers/mt_wifi/patches-7673/022-fix..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T04:33:56Z",
+      "Title": "[内推]阿里云智能-解决方案架构师（AI Infra 方向）-华东大区（杭州/南京/上海）40-70k",
+      "Url": "https://www.v2ex.com/t/1264811",
+      "Project": null,
+      "Snippet": "帮领导招人，简历会直接发给他， 薪资：40-70k 阿里云正编，有意向可以直接发送简历：hemu20260714@gmail.com 基础信息 所属部门: 云智能集团 学历:本科及以上，任一学历满足 985/211/qs 前 100 即可 工作年限:3 年以上，35 岁以下 职位描述 1. 方案规划设计:面向银行、保险、证券等金融客户,负责 AI 基础设施与大模型训推解决方案的端到端规划设计,帮助客户在阿里云 GPU 服务器及国产 AI 算力平台(PPU)上,以高性能、低成本部署大模型及 Agent 应用。 2. 全链路架构设计:负责从算力规划、集群组网、存储体系到推理服务部署的全链路技术架构..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T04:25:13Z",
+      "Title": "发现一个 VPP 代码中的未定义行为 BUG",
+      "Url": "https://www.v2ex.com/t/1264808",
+      "Project": null,
+      "Snippet": "简化后的复现如下，VPP 使用的 clang 编译，启动了 -O3 优化： ```bash echo@debian ~/c_undefined_behaviors> cat main.c #include #include __attribute__((noinline)) uint64_t good(double seconds) { uint8_t ts = (uint8_t)(uint32_t)(seconds / 60.0); return ((uint64_t)ts) gcc main.c -o main_gcc -O3 -g echo@debian ~/c_undefined_be..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T04:19:58Z",
+      "Title": "查了一圈蛇梦的解释，发现六个文化传统里说的居然互相打架",
+      "Url": "https://www.v2ex.com/t/1264807",
+      "Project": null,
+      "Snippet": "前阵子整理梦境符号资料时注意到一个挺有意思的事。像“梦到蛇”这种搜索量极高的意象，网上大多数页面都会特别笃定地给你一段结论，仿佛全人类对蛇梦只有一种标准答案。 但真把不同文化和心理学传统摊开看，说法基本是反着来的：有的当成警示，有的当成蜕变或疗愈，而且蛇是绿的还是黑的、有没有咬到你、你当时是跑还是僵住，换一个细节意思就全偏了。把这么复杂的东西硬压成一句吉凶定论，其实挺敷衍人的。 后来做站点时我干脆给蛇梦单独做了个只读对照页：https://www.dream-interpreter.app/dream-meaning/snakes 。不设输入框也不收数据，纯粹把六种互相分歧的传统并排摆出来自己..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T04:15:49Z",
+      "Title": "NAS 也能用的 AI 阅读器（支持 PDF / EPUB、自定义 API），庆祝正式上架飞牛应用中心，送码啦",
+      "Url": "https://www.v2ex.com/t/1264806",
+      "Project": null,
+      "Snippet": "# 庆祝“学习工具箱”上架飞牛应用中心 ![学习工具箱上架飞牛应用中心的截图](https://i.imgur.com/x8Mbx9l.png) 各位朋友大家好，前几天为我的工具箱申请上架飞牛应用中心，终于正式通过了。 为了分享喜悦，给大家准备了一点福利。 **回帖留邮箱即送月卡** --- 用飞牛的朋友直接到应用中心搜索“学习工具箱”即可安装使用。 其他 NAS 的话直接用 Docker 安装即可。 国内高速镜像：docker.cnb.cool/kejueai/study-toolkit:latest Docker Hub：kejueai/study-toolkit:latest 电脑版下载..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T04:12:25Z",
+      "Title": "🍻，我的开源项目被阮一峰老师的科技爱好者周刊选中了！",
+      "Url": "https://www.v2ex.com/t/1264805",
+      "Project": null,
+      "Snippet": "周刊地址：https://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html 项目地址：https://github.com/zwyyy456/gitstride GitStride（迹程） 是一款开源（MIT）的原生 GitHub Projects 客户端，基于 Swift 6 与 Apple 原生框架开发，支持 macOS 14+ 和 iOS 17+。感兴趣的可以看看，觉得有用的话，欢迎点个✨。 - **常驻菜单栏 + 三种原生视图**：菜单栏可随时速查和快速创建 Issue；主界面支持看板、表格和路线图（支持拖拽调整排期并写回 Gi..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T04:11:18Z",
+      "Title": "Google AI Ultra 20x 官方正价订阅代开 / 独享（首月 1100 / 续费 1050）",
+      "Url": "https://www.v2ex.com/t/1264804",
+      "Project": null,
+      "Snippet": "自用渠道顺手接一点 Google AI Ultra 20x 官方正价订阅代开与整车独享，非漏洞/学生车，支持按月长期续费。 价格：首月 1100 元，次月起续费 1050 元/月。 两种方式可选： 1. 整车独享家庭组（只拉你 1 人，不跟别人拼）：不用提供账号密码，近 12 个月未进过家庭组即可。 2. 原号官方正价代开 / 独立成品号：官方订阅可查账单（原号需干净、无历史反代封号记录）。 权益包含：20x Antigravity 反重力额度、Gemini Web、30TB 存储、YouTube 及 Flow（不含 Colab 算力）。 说明：仅限正常个人自用，严禁挂第三方反代/中转/脚本刷..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T04:09:02Z",
+      "Title": "150 万行 Rust 开源新数据库 WodenBase, 50MB, 完全兼容 MySQL, 超高性能与大量 AI 特性",
+      "Url": "https://www.v2ex.com/t/1264803",
+      "Project": null,
+      "Snippet": "之前介绍过 MyDB 预览版，得到大家很多反馈，非常感谢。 经过几周的完善，增加了 30+特性，解决了 1000+issue，已经有业务在生产系统上验证通过了。 这次发布正式版本，产品名字使用 WodenBase，安装包 50MB，性能秒杀 MySQL，TPC-H 测试是 MySQL 的 20 倍，无索引场景最高提升了 6000 倍。 用 Rust 写的开源数据库 WodenBase，采用 Apache 2.0 协议。 github 开源地址：https://github.com/yzsind/wodenbase 官网可以直接体验：https://wodenbase.com/zh-cn/pla..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T04:02:28Z",
+      "Title": "macOS 上最新版微信的内存占用是不是有点无法无天了？",
+      "Url": "https://www.v2ex.com/t/1264802",
+      "Project": null,
+      "Snippet": "吐槽一下，我的微信版本是 4.2.1.13，冷启动就要占 2.6G 内存，用过一段时间后甚至能到 4G 以上。让 AI 统计了一下超过 100M 占用的所有子进程： | 排名 | PID | 进程/用途 | 当前占用 | |---:|---:|---|---:| | 1 | 4269 | `WeChat`：Qt 主界面主进程 | 981 MB | | 2 | 4283 | `WeChatAppEx`：Chromium/Web 运行时主进程 | 377 MB | | 3 | 11310 | Renderer：`type 7`，client-id 36 | 340 MB | | 4 | 4360 ..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T04:00:01Z",
+      "Title": "Gemini 学生认证代过上了个引流价，丑话先说前面",
+      "Url": "https://www.v2ex.com/t/1264801",
+      "Project": null,
+      "Snippet": "这两天问 Gemini Pro 学生认证的人太多，店里刚上架：人工手搓代过，¥29.9。 口径写死，不绕弯子：认证失败包退或重做；认证被官方回收不保——全网没人能保这个，谁保证谁忽悠。买家要自备 Google 账号、能绑的信用卡或美区 PayPal、海外网络。自己点过认证链接的先找客服确认资格，锁了就别下单，省得退来退去。 过完记得关自动续费，不然 0 元期结束按原价扣。 其他主力款：Plus 直充 138、Gemini Pro 代充 158、Claude Pro 159、Ultra 5x 车位 309 / 20x 419，付款自动确认、人工快速交付。新客首单到 12 月 31 日，满 100..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T03:56:24Z",
+      "Title": "上架 deepseek-v4.1-flash-1214，送 ¥10 测试，全天闲时价",
+      "Url": "https://www.v2ex.com/t/1264800",
+      "Project": null,
+      "Snippet": "接上贴 https://v2ex.com/t/1264013 自己 Vibe 的平台，需要各种复杂场景的测试，欢迎大家测试。 https://beemesh.dev/ 现在有 deepseek、claude、gpt 的模型"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T03:53:50Z",
+      "Title": "做了一个清爽无广告的颜文字（Kaomoji）工具站，支持一键复制、收藏和在线 DIY 拼装",
+      "Url": "https://www.v2ex.com/t/1264799",
+      "Project": null,
+      "Snippet": "最近折腾上线了一个面向全球用户的纯文本颜文字（Kaomoji）站点：https://thekaomoji.com ，趁着刚更新完一波内容，发布一下。 为什么做这个站 平时聊天、写 Bio、发评论时，有时候觉得 Emoji 太像图片、不同平台渲染风格也不统一，反而纯 Unicode 文本拼出来的颜文字 (◕‿◕)、¯\\_(ツ)_/¯、(=^･ω･^=) 更有表达张力。但以前搜颜文字时，搜出来的老站点大多充斥着弹窗广告、排版杂乱，或者分类不清，手机上复制起来非常别扭。 所以就想做一个「点开即用、不折腾」的颜文字小站：不用注册登录、没有多余弹窗，把核心体验集中在快速查找和一键复制上。 目前做了哪些功..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T03:53:49Z",
+      "Title": "做了一个面向 AI 订阅（ChatGPT/Claude/Cursor）和跨境广告的虚拟卡平台 RDVCC",
+      "Url": "https://www.v2ex.com/t/1264798",
+      "Project": null,
+      "Snippet": "分享一个我们做的预付虚拟 Visa/Mastercard 平台 **RDVCC**（https://rdvcc.com/ ），主要解决独立开发者和出海团队订阅 ChatGPT Plus、Claude Pro、Cursor、OpenAI/Anthropic API 以及投放 Google/Meta/TikTok 广告时的绑卡与风控隔离痛点。 几个核心点： - 50+ 美国及全球 BIN 号段，按 AI 订阅（https://rdvcc.com/en/scene/ai ）与广告投放（https://rdvcc.com/en/scene/ads ）场景区分； - 0 月费，开卡 $1 起，USDT ..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T03:52:46Z",
+      "Title": "「诗境」：用 Astra 6.3 做的，中国古诗和现代中式美学的别样演绎",
+      "Url": "https://www.v2ex.com/t/1264797",
+      "Project": null,
+      "Snippet": "花了点业余时间，做了一个中国古诗的现代演绎。灵感来自周末的西溪湿地雨中漫步，满脑子都是苏轼的定风波。所以为什么不用现代审美演绎下古诗呢？ 下面是几首诗的截图。插画实际是动态的，还有音频，会更有意境。 网址：https://poem.ethanbuilds.app/ ![](https://i.imgur.com/F73QA0g.png) ![](https://i.imgur.com/7TF8W8H.png) ![](https://i.imgur.com/ZFyfNX8.png) ![](https://i.imgur.com/g5s09yH.png) ![](https://i.imgur..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T03:51:01Z",
+      "Title": "rust 很好，就是很伤硬盘",
+      "Url": "https://www.v2ex.com/t/1264796",
+      "Project": null,
+      "Snippet": "https://i.imgur.com/VDk9MGf.png 真是刺激，cargo 缓存还是找个移动硬盘吧"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T03:49:22Z",
+      "Title": "感觉人生没什么新鲜的事物",
+      "Url": "https://www.v2ex.com/t/1264795",
+      "Project": null,
+      "Snippet": "不知道是年纪大了还是什么 感觉获取知识的渠道变少了 每天三点一线 家 健身房 公司 除了旅游看看不同地方的风景 平常感觉见不到什么有意思的人或者事物 也就跑去面试调戏 HR 比较有意思 能见到不同的人 高低认知的人 好坏的人 ytb 也没啥看的内容 人生建议这类感觉都听过了 没什么新鲜的内容 看书的话 都是听书 感觉很多书的内容写的都是废话 一本书能汲取到的道理感觉很少 有那种知识的书又不能听 因为要想要品 偶尔出去吃饭一时兴起 跟老婆聊一些人生道理 她都挺赞同的（她比我年轻 我经历的事情比她多一些） 每天感觉认知、知识、能力停滞不前 身体机能衰退、攒不下钱 人是不是应该去学点什么东西？ 还是..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T03:48:02Z",
+      "Title": "中国电信 APP，上架应用商店更新要几天。。。",
+      "Url": "https://www.v2ex.com/t/1264794",
+      "Project": null,
+      "Snippet": "目前安装使用的 APP 版本是 13.5。 从 11 日开始，每次打开应用都会提示有新版本 14.0。同时“中国电信”“湖南电信”等公众号同步推文介绍船新版本。 由于通过电信自己提供的链接，下载到的安装包是 32+64 位合集，所以一直在等待应用商店更新。 截至目前使用 obtainium 搜索出来的 vivo 和 Hw 都还是 13.5。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T03:47:30Z",
+      "Title": "IOS27.3 国行正式版发布，大家有什么感想",
+      "Url": "https://www.v2ex.com/t/1264793",
+      "Project": null,
+      "Snippet": "几年后国行终于迎来了 apple 智能，但是居然是几年前的初代。 虽然早就知道，但是正式版出来，还是很感叹。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T03:45:13Z",
+      "Title": "[开源免费]字幕求索：搜索和播放字幕的效率工具",
+      "Url": "https://www.v2ex.com/t/1264792",
+      "Project": null,
+      "Snippet": "历时 7 个多月每天高强度开发打磨，macOS 原生（系统要求 13.0+，只支持 Apple Silicon）。 核心流程很简单：添加包含同名视频和字幕的文件夹并索引 - 搜索字幕 - 进入全部搜索结果的队列并观看。本地测试，几百个动漫字幕，搜索の，返回 78000 个结果，页面完全加载只花了 600 多 ms。 它解决的核心问题是：消除从自己喜欢的材料中循序渐进学习语言的所有摩擦。台词的身份是稳定的、播放是快捷的、导出是方便的、历史记录是可追溯的。 在核心流程的基础上拓展了一些功能，例如摘录台词（收藏）、导出为 Anki 卡片、导出表格、深度链接、字幕浮层界面、长截图、命令面板等。 其它诸..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T03:45:03Z",
+      "Title": "推荐一个 个人用的 mac 软件",
+      "Url": "https://www.v2ex.com/t/1264791",
+      "Project": null,
+      "Snippet": "vitals 活动监视器类型软件 不同于 mac 垃圾的活动监视器用进程看 cpu 的方法，vitals 用 app 来区分占用，非常好用，且会非常合时宜提醒你 vitals 在状态栏常驻，且显示效果比 stats 和 istats 很多。 vitals 可以自动获取 ai 订阅用量，在 agy 完成时候丝滑从灵动岛提醒你 动效丝滑 个人看来最好用的监视软件，appstore 自行下载 3 天试用，现在 新年优惠 15 刀可以永久，无 aff 真心推荐各位可以试试 ![](https://i.imgur.com/u6b5ZBe.jpeg)"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T03:41:20Z",
+      "Title": "ChatGPT plus/pro 官方套餐订阅代充值，欢迎 V 友咨询",
+      "Url": "https://www.v2ex.com/t/1264790",
+      "Project": null,
+      "Snippet": "充您自己的帐号，可以续费，不绑定任何 ID 和卡。 OpenAI 官方直充，长期稳定使用，全程质保包售后服务。 GPT Plus 订阅代充值 139 元/月。 https://maxsubs.com/price/"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T03:36:29Z",
+      "Title": "做了个每日网页小游戏的导航站，顺手做了个跨年倒数",
+      "Url": "https://www.v2ex.com/t/1264788",
+      "Project": null,
+      "Snippet": "像 Wordle 这种一天一题的网页小游戏越来越多，但同一个游戏经常有好几个山寨站，几点换题、有没有往期也得自己去翻。 所以做了个英文目录站 Daily Games Digest，12 月 3 日上线，现在有 14 个游戏页、4 个分类页，还有 games like Krillion、games like Seldom 两个合集和一个圣诞专题。 跟别的合集站不太一样的地方是每个游戏单独一页，写清楚哪个是官网、几点换题、免不免费、有没有往期或无限模式，山寨站会标出来。只链官网，不嵌入，也不发答案。 网站是借助 AI 工具一起做的。 地址：https://dailygamesdigest.com/..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T03:35:51Z",
+      "Title": "为什么不是三万？不是三百万？而是三十万。",
+      "Url": "https://www.v2ex.com/t/1264787",
+      "Project": null,
+      "Snippet": "当你经历过就知道这句话的含金量了。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T03:34:41Z",
+      "Title": "独立开发挣到 130 美元啦",
+      "Url": "https://www.v2ex.com/t/1264785",
+      "Project": null,
+      "Snippet": "前情提要：https://www.v2ex.com/t/1239969 这是我第一次做产品，踩了很多的坑，也收获了很多经验。在 20 天前我上线了付费功能，经过不断的定价与功能调整，到今天总共收获了 130 美元，虽然不是很多，但是足够我的 token 订阅支出，也足够激励我继续下去。 同样的行业和地址就不说了，不卖课，仅仅做纪念和交流"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T03:28:45Z",
+      "Title": "Manus 还能去么",
+      "Url": "https://www.v2ex.com/t/1264782",
+      "Project": null,
+      "Snippet": "收到 Manus 的面试邀约（其实我的水平大概率过不了） 这家之前一阵子爆火后来收购风波后，就没听到过多少消息了，我以为没了呢。。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T03:00:13Z",
+      "Title": "AI 时代已经没有人关注软件质量了吗？",
+      "Url": "https://www.v2ex.com/t/1264768",
+      "Project": null,
+      "Snippet": "听说 RSCode 使用 rust 重构，性能非常好， 我下载最新版试了一下， 打开目录直接闪退 😂 https://i.imgur.com/Z6a5tqt.png"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T02:29:46Z",
+      "Title": "MacMini M4 扩展硬盘有推荐的方案吗？",
+      "Url": "https://www.v2ex.com/t/1264759",
+      "Project": null,
+      "Snippet": "之前买的 Mac mini M4 的 256G 的硬盘，安装了 xcode、ios 模拟器、android stdio、安卓模拟器，后来又安装了鸿蒙的模拟器，最近想安装 unity 硬盘已经不够用了。 问了下 gpt Mac mini 雷电 4 接口支持 40Gbps 速率，最大速度也就 3400MB/s。 目前打算买个 M2 固态硬盘再搞个硬盘盒，有没有老哥推荐下用过的靠谱品牌型号。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T02:21:39Z",
+      "Title": "你们的城市有开源项目评定人才认定？",
+      "Url": "https://www.v2ex.com/t/1264756",
+      "Project": null,
+      "Snippet": "人才认定 500 差了 300…可惜了，你们的城市也有类似的吗？坐标宁波 ![](https://imgur.com/a/1fGRPb1) https://github.com/dromara/fast-request ，IDEA 版 Postman，但是似乎现在用 IDEA 的人少了很多，当时也掀起过一阵波澜 :sweat_smile: 如果同在一个城市，可以帮你举荐"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T01:52:43Z",
+      "Title": "codex 重置节奏",
+      "Url": "https://www.v2ex.com/t/1264740",
+      "Project": null,
+      "Snippet": "现在 codex 重置是什么节奏，今早打开发现重置了（而且重置时间就是我打开 codex cli 的时间）"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-15T00:43:33Z",
+      "Title": "antigravity 刚启动和启动一段时间后的设置界面为什么不一样",
+      "Url": "https://www.v2ex.com/t/1264721",
+      "Project": null,
+      "Snippet": "刚启动时设置页面是这样的 https://i.imgur.com/Lp4mlN0.png 启动后加载一段时间后是这样的 https://i.imgur.com/VxIVNyK.png 修改配置需要等启动之后全部加载完成才能操作，大家都是这样的吗？"
+    }
+  ]
+}

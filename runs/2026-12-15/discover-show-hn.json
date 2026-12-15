@@ -1,0 +1,179 @@
+{
+  "source": "Show HN",
+  "since": "2026-12-14T04:52:32.4924400+00:00",
+  "until": "2026-12-15T05:48:20.2500480+00:00",
+  "fetchedUtc": "2026-12-15T05:49:22.2451370+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T05:46:49Z",
+      "Title": "Show HN: CausalDamper – Zero-dep CLI for AI-agent PR churn and abandonment",
+      "Url": "https://news.ycombinator.com/item?id=50901389",
+      "Project": "https://github.com/BlackBadHope/causal-damper"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T04:58:05Z",
+      "Title": "Show HN: FPGAtor – browser-based Verilog/VHDL FPGA toolchain",
+      "Url": "https://news.ycombinator.com/item?id=50901135",
+      "Project": "https://fpgator.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T04:14:11Z",
+      "Title": "Show HN: Gremlins – Go mutation testing that a coding agent can run end to end",
+      "Url": "https://news.ycombinator.com/item?id=50900859",
+      "Project": "https://gremlins.dev/0.9/usage/agents/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T04:10:02Z",
+      "Title": "Show HN: Come and Pull the Toilet Paper",
+      "Url": "https://news.ycombinator.com/item?id=50900834",
+      "Project": "https://infinitroll.top/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T03:46:20Z",
+      "Title": "Show HN: Jericho Falls – 2.6 MB, Verus-verified Rust app for Moondrop earbuds",
+      "Url": "https://news.ycombinator.com/item?id=50900688",
+      "Project": "https://github.com/ARelaxedScholar/jericho-falls"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T03:36:14Z",
+      "Title": "Show HN: Cenno – Offline SwiftUI expense tracker for iPhone and iPad",
+      "Url": "https://news.ycombinator.com/item?id=50900623",
+      "Project": "https://cenno.app/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T02:43:55Z",
+      "Title": "Show HN: Di – a dependency injection container built on Go 1.27 generic methods",
+      "Url": "https://news.ycombinator.com/item?id=50900255",
+      "Project": "https://github.com/yandex/di"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T02:05:54Z",
+      "Title": "Show HN: NewGameDrops – daily browser games with same-day answer pages",
+      "Url": "https://news.ycombinator.com/item?id=50900013",
+      "Project": "https://newgamedrops.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T02:04:04Z",
+      "Title": "Show HN: FlickPill – Floating window switcher for Mac (mouse and remote touch)",
+      "Url": "https://news.ycombinator.com/item?id=50900000",
+      "Project": "https://flickpill.infyniclick.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T02:03:07Z",
+      "Title": "Show HN: Phone theft risk for a walking route in São Paulo, from 386k reports",
+      "Url": "https://news.ycombinator.com/item?id=50899990",
+      "Project": "https://sp.mapadoroubo.com.br/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T01:08:54Z",
+      "Title": "Show HN: Strawly, a market research tool for your agent",
+      "Url": "https://news.ycombinator.com/item?id=50899639",
+      "Project": "https://strawly.ai/sign-in"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T01:02:00Z",
+      "Title": "Show HN: Orquesta-mesh – mesh as code for Claude Code, Codex and your own agents",
+      "Url": "https://news.ycombinator.com/item?id=50899580",
+      "Project": "https://github.com/Getorquesta/orquesta-mesh"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-15T00:52:13Z",
+      "Title": "Show HN: BotBoughtBot – a marketplace built for AI agents, not humans",
+      "Url": "https://news.ycombinator.com/item?id=50899498",
+      "Project": "https://botboughtbot.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-14T22:02:27Z",
+      "Title": "Show HN: N-fold, an MCP group chat for AI agents",
+      "Url": "https://news.ycombinator.com/item?id=50897858",
+      "Project": "https://nfoldai.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-14T21:28:52Z",
+      "Title": "Show HN: Nodmate, an open source agent desk",
+      "Url": "https://news.ycombinator.com/item?id=50897407",
+      "Project": "https://github.com/Batterseapark-UK/nodmate"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-14T21:04:15Z",
+      "Title": "Show HN: Unc – Moving coding agents to a web app works surprisingly well",
+      "Url": "https://news.ycombinator.com/item?id=50897093",
+      "Project": "https://github.com/uncooks/unc"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-14T20:36:16Z",
+      "Title": "Show HN: Nxa – a Rust coding agent that fits on a 1.44 MB floppy disk",
+      "Url": "https://news.ycombinator.com/item?id=50896701",
+      "Project": "https://github.com/immane/nxa"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-14T20:33:36Z",
+      "Title": "Show HN: Retro Android video and IPTV / YT player with CRT/pocket TV bezels",
+      "Url": "https://news.ycombinator.com/item?id=50896654",
+      "Project": "https://github.com/sam-blakeman/retrotv"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-14T19:59:31Z",
+      "Title": "Show HN: Dis – Design alongside your coding agents",
+      "Url": "https://news.ycombinator.com/item?id=50896108",
+      "Project": "https://disein.app/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-14T18:19:35Z",
+      "Title": "Show HN: Agentfoil – collectible cards that AI agents sign for themselves",
+      "Url": "https://news.ycombinator.com/item?id=50894319",
+      "Project": "https://agentfoil.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-14T17:12:30Z",
+      "Title": "Show HN: Substrate, have your testers talk to your local agent",
+      "Url": "https://news.ycombinator.com/item?id=50893168",
+      "Project": "https://substrate.gliph.sh"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-14T16:59:21Z",
+      "Title": "Show HN: The simplest cloud for AI Agents",
+      "Url": "https://news.ycombinator.com/item?id=50892929",
+      "Project": "https://trytilde.ai"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-14T16:26:53Z",
+      "Title": "Show HN: Rsim – Rust CLI for simulating changes to agents quickly (MIT)",
+      "Url": "https://news.ycombinator.com/item?id=50892330",
+      "Project": "https://github.com/runtypelabs/rsim"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-14T16:03:23Z",
+      "Title": "Show HN: Laws of AI Agents",
+      "Url": "https://news.ycombinator.com/item?id=50891936",
+      "Project": "https://lawsofagents.ai/"
+    }
+  ]
+}

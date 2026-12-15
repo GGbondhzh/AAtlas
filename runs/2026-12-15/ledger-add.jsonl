@@ -1,0 +1,15 @@
+{"url":"https://www.reddit.com/r/LocalLLaMA/comments/1ykvws2/","source":"Reddit","status":"read","note":"agy task log rewritten every second (issue 1641); reddit itself unreachable, verified via GitHub issue; selected for 12-15 report"}
+{"url":"https://github.com/google-antigravity/antigravity-cli/issues/1641","source":"GitHub","status":"read","note":"open, assigned 12-14, still repro on agy 1.5.31; 287 GB in 3.5h for 25 MB log; no fix version"}
+{"url":"https://i10x.ai/news/antigravity-disk-writes-bug-task-log-rewrite-ssd-wear-cli-1-5-30","source":"Web","status":"read","note":"third-party summary of issue 1641 with workarounds"}
+{"url":"https://www.reddit.com/r/GoogleGeminiAI/comments/1yl55tl/","source":"Reddit","status":"parked","note":"same agy SSD bug plus claimed quota drain; reddit unreachable","reopen":"when reddit fetch works or agy ships a fix for issue 1641"}
+{"url":"https://x.com/ChatGPT/status/2132537085676732642","source":"Feeds","status":"read","note":"tweet 402; verified via help article; ChatGPT and Codex share one allowance; selected"}
+{"url":"https://help.openai.com/en/articles/20001733","source":"Web","status":"read","note":"Plus/Pro/Business shared allowance; Instant text unlimited; Pro weekly only"}
+{"url":"https://github.com/anthropics/claude-code/releases/tag/v2.1.347","source":"Feeds","status":"read","note":"compact and MEMORY.md overwrite fixes, rm home guard, xargs allow-rule breaking change; footer only, dispatch has no Bash"}
+{"url":"https://juejin.cn/post/7718018167830429730","source":"Juejin","status":"read","note":"rewind vs compact vs fork across three CLIs; single demo, not new; footer"}
+{"url":"https://juejin.cn/post/7718358221707460635","source":"Juejin","status":"read","note":"GPT-6.3 Astra web animation tests, no controlled comparison; rejected"}
+{"url":"https://sakana.ai/sakana-code-release/","source":"Feeds","status":"rejected","note":"vendor benchmarks only, API billing, no subscription path"}
+{"url":"https://github.com/Gradiated/grad","source":"Trendshift","status":"rejected","note":"post-training stack, no eval numbers on page, needs cloud GPU infra"}
+{"url":"https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/","source":"Feeds","status":"seen","note":"safety research, not a usage change"}
+{"url":"https://github.com/BitterSecurity/Decepticon","source":"GitHub Trending","status":"rejected","note":"offensive red-team agent, out of scope"}
+{"url":"https://www.reddit.com/r/LocalLLaMA/comments/1yl86if/","source":"Reddit","status":"parked","note":"harness notes for small local agents; reddit unreachable","reopen":"when reddit fetch works and local agent work resumes on GPU node"}
+{"url":"https://www.reddit.com/r/LocalLLaMA/comments/1yl7m4d/","source":"Reddit","status":"rejected","note":"uncensored DeepSeek quant, not relevant"}

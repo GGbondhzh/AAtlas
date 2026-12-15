@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="aaa-daily-report" content="2026-12-15">
+  <title>AI 技术日报 · 2026 年 12 月 15 日</title>
+  <style>
+    :root { color-scheme: light; font: 17px/1.8 "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; color: #172e32; background: #f4f5f0; }
+    body { max-width: 44rem; margin: auto; padding: clamp(20px, 5vw, 72px) 24px; }
+    header { border-bottom: 2px solid #275b53; padding-bottom: 1rem; }
+    h1 { font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.2; margin: .25em 0; }
+    h2 { font-size: 1.25rem; margin: 1.6em 0 .45em; }
+    p { margin: .55em 0; }
+    time, footer { color: #4d625f; font-size: .86rem; }
+    blockquote { margin: 1rem 0; border-left: 3px solid #357569; padding: .7rem 1rem; background: #e5eeea; }
+    table { border-collapse: collapse; margin: .8rem 0; font-size: .92rem; }
+    th, td { border-bottom: 1px solid #bac7c0; padding: .3rem .8rem .3rem 0; text-align: left; }
+    td.n { text-align: right; font-variant-numeric: tabular-nums; }
+    a { color: #185b50; text-underline-offset: .16em; }
+    a:focus-visible { outline: 2px solid #185b50; outline-offset: 3px; }
+    footer { border-top: 1px solid #bac7c0; margin-top: 2rem; padding-top: .7rem; }
+  </style>
+</head>
+<body>
+  <header><time datetime="2026-12-15">2026 年 12 月 15 日 · 悉尼</time><h1>AI 技术日报</h1></header>
+  <main>
+    <h2>agy 跑后台命令时，会把整份任务日志每秒重写一遍：25 MB 的日志 3.5 小时写了 287 GB 进硬盘。到 12 月 15 日的 1.5.31 还没修好，本项目派给 agy 的写代码活要留意</h2>
+    <p><strong>以下都是别人报告的数字，本机没有测。</strong>Antigravity CLI 的 GitHub issue #1641 写明：agy 用后台 <code>run_command</code> 跑一个持续输出的命令（每秒刷新进度的测试、开发服务器、文件监视器）时，不是往 <code>task-N.log</code> 末尾追加，而是大约每秒把整个文件清空、重写一次。日志越长，写盘越多。原报告用的是 agy 1.5.11，跑在 Linux 上；之后有人在 macOS arm64 上用 1.5.23、1.5.27、1.5.30 复现，12 月 15 日又有人在 1.5.31 上复现。桌面版 Antigravity 2.40.0 也有同样问题。</p>
+    <table>
+      <tr><th>报告者的情况</th><th>写盘量</th></tr>
+      <tr><td>1.5.11 Linux，测试进度日志涨到 25 MB</td><td class="n">约 3.5 小时 287 GB</td></tr>
+      <tr><td>1.5.23 macOS，70 秒命令输出 9.6 MB</td><td class="n">约 446 MB（46 倍）</td></tr>
+      <tr><td>1.5.30，一次约 22 小时的会话</td><td class="n">36.0 GB</td></tr>
+      <tr><td>按每秒 1 KB 输出的开发服务器推算</td><td class="n">8 小时约 400 GB</td></tr>
+    </table>
+    <p>维护者 12 月 14 日给这个 issue 打了 bug 标签并认领，但还没有技术答复，也没有修复版本。有评论说桌面版 2.40.1 已改成追加写，问能不能同步到 agy 1.5.32 以后的版本，这一点没有官方确认。对立的说法也有：一位 Windows 用户开着应用 8 小时只写了 9.23 MB，说明写盘多少取决于有没有长时间吵闹的后台命令。Reddit 上「一个闲置的 agy 会话已经写了 471 GiB」的帖子本次打不开，GitHub 上也没找到「闲置会话大量写盘」的报告，所以这一说法不采信。</p>
+    <p><strong>和本项目的关系：</strong><code>dispatch.ps1</code> 会给 agy 派 <code>-Kind code</code> 的活，并用 <code>-Check</code> 跑测试命令；agy 粗分日报的调用每次几十秒，不跑后台命令，风险小。真正危险的是 agy 在写代码时自己起开发服务器或监视器，而且回合结束后没有关掉。</p>
+    <p><strong>可以做的：</strong></p>
+    <blockquote>在 Mac 上打开「活动监视器」→「磁盘」，按「写入字节」排序，看 <code>agy</code> 和 <code>language_server</code> 的累计写入量；再看 <code>~/.gemini/antigravity-cli/brain/</code> 下有没有很大的 <code>task-*.log</code>。给 agy 派活时，在提示词里加一句：「不要把开发服务器、文件监视器或带进度条的命令放到后台运行；测试用安静模式（如 <code>--silent</code>、<code>CI=1</code>）一次跑完，结束前停掉你启动的所有后台进程。」</blockquote>
+    <p><strong>边界：</strong>写盘数字多是进程级计数，不等于 SSD 实际写入；本机的 agy 版本和写入量本次都没查（无人值守不运行程序、不读项目外的文件）。社区的规避脚本（把日志放到内存盘、用 hook 截断输出）都是非官方的，没有下载试过。<a href="https://github.com/google-antigravity/antigravity-cli/issues/1641">GitHub issue #1641</a> · <a href="https://i10x.ai/news/antigravity-disk-writes-bug-task-log-rewrite-ssd-wear-cli-1-5-30">i10x 汇总</a> · <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ykvws2/">Reddit 原帖（本次没能打开）</a></p>
+    <p><code>反馈：有用 / 不要 https://www.reddit.com/r/LocalLLaMA/comments/1ykvws2/</code></p>
+
+    <h2>ChatGPT 和 Codex 现在共用一份额度：在 ChatGPT 里用思考模型、生图、语音，都会吃掉 Codex 的额度。不需要推理的聊天切到 Instant，它不计额度</h2>
+    <p><strong>OpenAI 帮助文档原文，本机没有对照额度变化。</strong>帮助文档写明：Plus、Pro 和 Business 套餐里，ChatGPT 和 Codex 现在共用一份按 token 计算的额度。高推理、高级模型、语音和生图都会计入；Instant 模型的文字聊天不限量、不计额度，就算用到联网搜索、文件问答或 Python 也不算，但深度研究即使选了 Instant 也可能计入。Plus 和 Business 标准席位同时受 5 小时和每周两道限制；Pro 和 Business 高级席位只受每周限制。新规则正在向 Plus、Pro、Business 推送，文档没写生效日期。</p>
+    <p><strong>和本项目的关系：</strong><code>quota.ps1</code> 读 Codex 的 5 小时和每周余量，决定还能不能派活。今后你白天在 ChatGPT 里用思考模型或生图，晚上能派给 Codex 的余量就会变少，看到 Codex 余量掉得比平时快，未必是 agent 用多了。如果你是 Pro，5 小时那一项可能不再限制你，停手线实际只由每周余量决定。你的套餐档位本次没有核实。</p>
+    <p><strong>可以做的：</strong>日常查资料、改文字这类不需要深度推理的 ChatGPT 对话，先切到 Instant；留着思考模型给真正难的题，把共用额度省给 Codex。</p>
+    <p><strong>边界：</strong>ChatGPT 官方推文本次打不开（返回 402），内容只核实了帮助文档；文档没说不同用法各扣多少，「通过提升模型效率让额度更耐用」只是官方说法。<a href="https://help.openai.com/en/articles/20001733">OpenAI 帮助文档</a> · <a href="https://x.com/ChatGPT/status/2132537085676732642">ChatGPT 官方推文（本次没能打开）</a></p>
+    <p><code>反馈：有用 / 不要 https://x.com/ChatGPT/status/2132537085676732642</code></p>
+  </main>
+  <footer>截至悉尼 12 月 15 日，采样窗口为 UTC 12 月 14 日 04:52 至 12 月 15 日 05:48。13 个来源里有 12 个采到；<strong>YouTube 4 组搜索全部失败（yt-dlp 退出码 1），这部分没能核实</strong>。粗分前候选池 386 项，agy 语义粗分全部成功（0 回退）。本轮打开了 GitHub、OpenAI 帮助文档、Sakana 官网、掘金和第三方技术新闻上的原文；Reddit 和 X 都打不开。没写进正文的候选：Claude Code v2.1.347 修了 <code>/compact</code> 后 Claude 被告知「继续上个任务、什么都别问」，也修了覆盖没读过的记忆或别的会话写进 <code>MEMORY.md</code> 的内容；它还加了拒绝 <code>rm</code> 家目录和整盘的检查，并有一项不兼容改动：<code>Bash(rm *)</code> 这类放行规则不再覆盖经 <code>xargs</code> 执行的命令，在 <code>claude -p</code> 里会被拒绝。本项目 <code>dispatch.ps1</code> 调 Claude 时不开 Bash，所以不受影响。新增的 <code>/eval-builder</code> 要拿过去的 PR 来试，本项目直接推 main，用不上。掘金「长会话防降智」的要点是走错方向就用 <code>/rewind</code> 回退，不要用 <code>/compact</code>，因为压缩会把错误方案也写进摘要；但证据只是作者一个演示仓库的单次操作，做法也不新。掘金 GPT-6.3 Astra 实测是做网页动效，作者估算 8 个项目用了约 5% 的 100 美元套餐额度，没做对照。Sakana Code 与 Fugu Max v2 的跑分全是厂商自报，要用 Sakana 账号按 API 计费。Gradiated/grad 页面没有效果数据。Microsoft 用 Claude 改权重去除拒绝行为的研究、Decepticon 渗透工具、DeepSeek 去审查量化、4B 以下本地 agent 的 harness 笔记（Reddit 打不开），都和这里的用法无关或没能核实。</footer>
+</body>
+</html>

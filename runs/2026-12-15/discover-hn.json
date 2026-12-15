@@ -1,0 +1,179 @@
+{
+  "source": "HN",
+  "since": "2026-12-14T04:52:32.4924400+00:00",
+  "until": "2026-12-15T05:48:20.2500480+00:00",
+  "fetchedUtc": "2026-12-15T05:49:53.6338840+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T04:58:05Z",
+      "Title": "Show HN: FPGAtor – browser-based Verilog/VHDL FPGA toolchain [4]",
+      "Url": "https://news.ycombinator.com/item?id=50901135",
+      "Project": "https://fpgator.com"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T04:46:46Z",
+      "Title": "Profiting from Uber with GPS Spoofing [3]",
+      "Url": "https://news.ycombinator.com/item?id=50901056",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T03:30:32Z",
+      "Title": "UK orders Meta to open WhatsApp to third-party AI agents [4]",
+      "Url": "https://news.ycombinator.com/item?id=50900592",
+      "Project": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T03:26:01Z",
+      "Title": "I'm Climbing Cringe Mountain [3]",
+      "Url": "https://news.ycombinator.com/item?id=50900548",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T01:24:02Z",
+      "Title": "Brazil's Nubank will provide an MCP server for AI agents [25]",
+      "Url": "https://news.ycombinator.com/item?id=50899739",
+      "Project": "https://nu-mcp.nubank.com.br/?lang=en"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T01:02:00Z",
+      "Title": "Show HN: Orquesta-mesh – mesh as code for Claude Code, Codex and your own agents [4]",
+      "Url": "https://news.ycombinator.com/item?id=50899580",
+      "Project": "https://github.com/Getorquesta/orquesta-mesh"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T00:58:23Z",
+      "Title": "Proton Launches open source Lumo Code zero knowledge coding agent [6]",
+      "Url": "https://news.ycombinator.com/item?id=50899547",
+      "Project": "https://proton.me/blog/lumo-code-api"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T00:58:01Z",
+      "Title": "Show HN: Rewriting Nginx/OpenResty in C++23 for Higher Performance [3]",
+      "Url": "https://news.ycombinator.com/item?id=50899544",
+      "Project": "https://github.com/fiber-net-gateway/fiber-gateway-cpp"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T00:33:19Z",
+      "Title": "Map of possible stone walls in New England [8]",
+      "Url": "https://news.ycombinator.com/item?id=50899322",
+      "Project": "https://mapstonewalls.com"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T00:16:57Z",
+      "Title": "A high schooler built a live showcase for AI-coded apps and games [4]",
+      "Url": "https://news.ycombinator.com/item?id=50899207",
+      "Project": "https://vcac-app.vercel.app/submit"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T00:03:15Z",
+      "Title": "Update on Student Access to Google Search and Built-In AI Features [4]",
+      "Url": "https://news.ycombinator.com/item?id=50899072",
+      "Project": "https://www.cps.edu/media/community-updates/2026/december/ai-features/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T00:02:57Z",
+      "Title": "FreeBSD 15.2-RELEASE Now Available [4]",
+      "Url": "https://news.ycombinator.com/item?id=50899065",
+      "Project": "https://lists.freebsd.org/archives/freebsd-announce/2026-December/000375.html"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-14T22:29:40Z",
+      "Title": "Fall, my A.I. agent did something I never did: graduate from college [6]",
+      "Url": "https://news.ycombinator.com/item?id=50898170",
+      "Project": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-14T21:55:17Z",
+      "Title": "Ask HN: What word to use for \"old\" agents now? [5]",
+      "Url": "https://news.ycombinator.com/item?id=50897772",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-14T21:46:22Z",
+      "Title": "The New Science of Managing Agents: Organizing and Scaling AI Agent Systems [3]",
+      "Url": "https://news.ycombinator.com/item?id=50897649",
+      "Project": "https://agent-sciences.org/blog/ams/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-14T21:04:15Z",
+      "Title": "Show HN: Unc – Moving coding agents to a web app works surprisingly well [3]",
+      "Url": "https://news.ycombinator.com/item?id=50897093",
+      "Project": "https://github.com/uncooks/unc"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-14T20:53:10Z",
+      "Title": "I Built Claude Code. Here's Where I Think AI Is Headed [4]",
+      "Url": "https://news.ycombinator.com/item?id=50896934",
+      "Project": "https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-14T20:36:16Z",
+      "Title": "Show HN: Nxa – a Rust coding agent that fits on a 1.44 MB floppy disk [3]",
+      "Url": "https://news.ycombinator.com/item?id=50896701",
+      "Project": "https://github.com/immane/nxa"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-14T20:13:20Z",
+      "Title": "UK competition regulator orders Meta to allow rival AI agents on WhatsApp [6]",
+      "Url": "https://news.ycombinator.com/item?id=50896342",
+      "Project": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-14T19:59:31Z",
+      "Title": "Show HN: Dis – Design alongside your coding agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50896108",
+      "Project": "https://disein.app/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-14T17:28:56Z",
+      "Title": "Gemini Live becomes a proactive personal agent [3]",
+      "Url": "https://news.ycombinator.com/item?id=50893462",
+      "Project": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-14T17:01:34Z",
+      "Title": "Gemini Agent [9]",
+      "Url": "https://news.ycombinator.com/item?id=50892974",
+      "Project": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-14T16:26:53Z",
+      "Title": "Show HN: Rsim – Rust CLI for simulating changes to agents quickly (MIT) [5]",
+      "Url": "https://news.ycombinator.com/item?id=50892330",
+      "Project": "https://github.com/runtypelabs/rsim"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-14T15:50:47Z",
+      "Title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web [67]",
+      "Url": "https://news.ycombinator.com/item?id=50891739",
+      "Project": null
+    }
+  ]
+}

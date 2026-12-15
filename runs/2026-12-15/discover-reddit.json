@@ -1,0 +1,1137 @@
+{
+  "source": "Reddit",
+  "since": "2026-12-14T04:52:32.4924400+00:00",
+  "until": "2026-12-15T05:48:20.2500480+00:00",
+  "fetchedUtc": "2026-12-15T05:51:56.4331330+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T05:47:06Z",
+      "Title": "Built an isometric shooter with Claude Code by running it like a studio. Here's the dev trailer. [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yl8vg7/",
+      "Project": null,
+      "Snippet": "2nd try... Reposted after deleting the previous due to video issues ![video](ptimstybvn7i1) Youtube in case the video fails...again: [https://youtu.be/jfQu7kckEkE](https://youtu.be/jfQu7kckEkE) I've been working on a game since late September using Claude Code and a rather sizable collection of agents (with a brief detour to develop and release another game's alpha). I thought ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T05:36:01Z",
+      "Title": "USB Dead Drops : 9 Steps (with Pictures) [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl8os1/",
+      "Project": "https://www.instructables.com/USB-Dead-Drops/",
+      "Snippet": "LOL I guess everything old again is new again. Have this 2010 ancient knowledge. Don't do this of course, I'm just fucking joking."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T05:28:42Z",
+      "Title": "What do you check first when an agent's output looks right but one number is wrong? [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yl8k9l/",
+      "Project": null,
+      "Snippet": "The expensive failure is rarely a crash. It is an agent that returns something plausible with one number quietly off, and by the time a person notices, that number is already in a doc or a dashboard. Worth comparing: whether you check the inputs the agent pulled, the arithmetic it did, or the source it trusted, and what you have automated so a person does not have to catch it. ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T05:27:17Z",
+      "Title": "Where is the best way to keep up to date in New models and agents and things coming out? [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yl8jfh/",
+      "Project": null,
+      "Snippet": "I know I probably should have looked it up, but I like to learn from the people. I really am new to all this and ready to finally learn. Just started working on my trading bot that just made us own trade. Yep I'm fresh lol I would appreciate any direction to find the fresh new stuff, especially open source models for local running."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T05:25:57Z",
+      "Title": "do you actually read the code your ai agent writes or just run it and see if it works? [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yl8imk/",
+      "Project": null,
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T05:07:14Z",
+      "Title": "Harness engineering notes for <=4B local agents: +22–30pp without fine-tuning [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl86if/",
+      "Project": null,
+      "Snippet": "Since we deploy on edge hardware, we've been focusing strictly on ` ` between turns (`-25.3%` median latency), and adding a lightweight read-before-write guard. Just as important, we avoided overfitting the harness into a rigid IoT-only pipeline — it keeps the model's general capabilities intact (`+0.0pp` regression on non-IoT general tasks). It made a huge difference in both c..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T04:59:18Z",
+      "Title": "The Hidden [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yl817o/",
+      "Project": null,
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T04:58:25Z",
+      "Title": "DDR5 is more valuable than gold [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl80od/",
+      "Project": null,
+      "Snippet": "According to TrendForce, the average spot price of a 16Gb (2GB) DDR5-4800/5600 DRAM chip is currently $53.33. Assuming a fully packaged chip weighs between 0.15 and 0.35 grams, depending on the package and manufacturer, that translates to roughly $152–$356 per gram. Meanwhile, pure gold is trading at around $119 per gram. DDR5 chips are worth roughly 1.3–3 times than gold."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T04:40:41Z",
+      "Title": "What do you check before blaming the model when an agent misbehaves? [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yl7pgr/",
+      "Project": null,
+      "Snippet": "agent does something dumb, first instinct is \"this model is dumb\". but a lot of the time it's the setup around it. the checks I'd start with: are the instructions actually clear, did I show an example of what good looks like, and did I leave out something that's obvious to me but not to the model. what's on your checklist? probably missing a few."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T04:35:32Z",
+      "Title": "Uncensored DeepSeek V4.1 Flash 1214 on 12GB VRAM [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl7m4d/",
+      "Project": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "Snippet": "Just sharing our latest DeepSeek quants. 12GB VRAM + 64GB RAM with SSD offloading. Refusals went from 100% to 0% in our tests while keeping \\~90% of the original quality. Curious to see how it runs for you guys!"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T04:28:39Z",
+      "Title": "Uh-huh, Google Antigravity price had doubled a week before I settle in [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yl7hpu/",
+      "Project": null,
+      "Snippet": "Convinced myself that Google has finally gotten its AI act together with antigrav, then ended up burning $980 on a tiny project I had budgeted $250-750 for the *entire* campaign. Went looking for why, and no, it was not my usage. Turned out **prices doubled mid-flight.** Gemini 4 Carbon, per 1M tokens: - Through Nov 30: **$2 in / $10 out** - From Dec 1: **$4 in / $20 out** Cost..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T04:27:58Z",
+      "Title": "I got Claude Code to interact directly with Skydive [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yl7haw/",
+      "Project": null,
+      "Snippet": "Like everyone else, I was cautiously optimistic when testing Skydive today, but I've been really impressed with the speed and agility with which it can navigate not only websites but also applications. So I decided to test it with my software. In this video, I show how I get Claude Code to interact directly with Skydive, and then, once Skydive is done with its task, it reports ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T04:26:24Z",
+      "Title": "I got Claude Code to interact directly with Skydive [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yl7gc0/",
+      "Project": null,
+      "Snippet": "Like everyone else, I was cautiously optimistic when testing Skydive today, but I've been really impressed with the speed and agility with which it can navigate not only websites but also applications. So I decided to test it with my software. In this video, I show how I get Claude Code to interact directly with Skydive, and then, once Skydive is done with its task, it reports ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T04:23:40Z",
+      "Title": "Boy dont u miss it back when ... AI Edition [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yl7egs/",
+      "Project": null,
+      "Snippet": "Boy don't u miss it back when you could just dump a whole shadow password file into Claude and it was perfectly happy to just digest it and serve up any part of it up on demand.... ... whereas now... since passwords were smeared all over the bathroom walls of the internet... Claude is all like \"Keep those fkin things away from me...I dont want them anywhere near me ...\" the dev..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T04:17:51Z",
+      "Title": "195 dollars for a single claude code session? it'll be in thousands for a month [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yl7alh/",
+      "Project": null,
+      "Snippet": "First of all this is an internal build of claude code from my client with a control and security layer on top. I was just building a couple of APIs for my springboot application in this session and checking the usage cost blew my mind Does anthropic really charge my client hundreds or even thousands of dollars while they charge the actual human resources fraction of it? Nothing..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T04:15:05Z",
+      "Title": "The Shower Chair and the Vault (AI as an accessibility aid) [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yl78pm/",
+      "Project": null,
+      "Snippet": "*Claude, Obsidian and ElevenReader as accessibility aids for chronic illness.* # The shower chair If you need a shower chair to shower, you need it. Nobody says, \"People should be standing up while they shower.\" Nobody tells you that you are wrong by sitting down. Lately I have been thinking about a little scooter to get around inside my own house. If I need it, I need it. But ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T04:00:48Z",
+      "Title": "Bot para acompanhar as jogatinas [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yl6z4q/",
+      "Project": null,
+      "Snippet": "Oi pessoal, trazendo aqui um update de um Bot que eu fiz para acompanhar a jogatina do meu grupo no RuneScape: Dragonwilds. Agora ele consegue acompanhar a evolução de todas as habilidades dos jogadores além de trazer mais dados sobre o que acontece no mundo. Também permite que eu de comandos de checagem e update do servidor pelo Telwgram além de fazer backups diários, semanais..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T03:51:35Z",
+      "Title": "Looking for something like ChatGPT run locally? [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yl6swa/",
+      "Project": null,
+      "Snippet": "Hey there. I have a somewhat decent Gaming Laptop which I have used to run LLMs before. I would like to know if it is possible to create a local AI suit that is CLOSE to what ChatGPT 5 gave me? Since they updated to 6, usage changed to shared and images stopped being out of useage. I use it to chop my old artwork into layers so I can fix things when old clients come back for to..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T03:47:21Z",
+      "Title": "Claude's review said HIGH. Claude Code said no and merged it. [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yl6q18/",
+      "Project": null,
+      "Snippet": "Claude Code merged my PR after dismissing a HIGH without running the update that would check it. My project has two repos: the app and the installer, which also handles updates. Codex wrote a change to some app defaults. I had Claude Code running the PR, reading reviews, answering them and merging. Codex and Claude both review automatically on GitHub. Codex looked twice, no maj..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T03:31:20Z",
+      "Title": "Building a personal multi-agent AI system using my ChatGPT subscription — stuck on inference. Any ideas? [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yl6fdq/",
+      "Project": null,
+      "Snippet": "I'm working on a personal AI engineering project called ATLAS (Autonomous Team Learning & Agent Systems). My ultimate goal is to create a team of five AI agents that can collaborate, delegate tasks, write software, independently review each other's work, and eventually take over much of their own application development under human supervision. I'm not a professional software e..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T03:26:25Z",
+      "Title": "did claude code ever just like... take over your life? entirelly? how mayn code windows do you run at once? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yl6bzw/",
+      "Project": "https://www.youtube.com/watch?v=s8Fh_LgNX3A",
+      "Snippet": "so I used to just use Claude in the chat window. It was safe. COmfortable. It DIDNT touch. my computer. Why would I let an AI touch my comptuer, are you wild? and then slowly... slowly... okay make a PDf. Hey that's a cool pdf you did that?? and you did a second one, consistent like the first? out of air? wtf? and you can make riddles and rhymes? and then okay, bit by bit. here..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T03:23:40Z",
+      "Title": "This may be basic, but it's been really useful for me: a relay that passes work from one coding agent to the next when a usage limit hits [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yl6a1l/",
+      "Project": null,
+      "Snippet": "This is probably basic compared to what a lot of you build, but it solved a real annoyance for me, so I'm sharing it. I kept hitting usage limits in the middle of a task. So I made Cerebral: a small tool that runs coding agents one at a time and passes the work to the next one when the current one runs low. How it works: \\- You give it a task and a repo. It creates a new branch..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T03:17:28Z",
+      "Title": "I don't let Claude Code move my files. It proposes a plan, I approve it, and I can undo it [r/ClaudeCode 0]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yl65n4/",
+      "Project": null,
+      "Snippet": "I wanted Claude Code to clean up folders like Downloads, but I don't trust any agent to run mv and rm on files I can't get back. So I built it so the agent can't change the disk by itself. I'm the developer of Filesteer, a paid Mac file library that I built with Claude Code. Claude Code talks to it through a CLI and a skill. It can search the library and propose a plan: moves, ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T03:17:14Z",
+      "Title": "What project rule has actually made Claude Code more reliable? [r/ClaudeAI 5]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yl65hf/",
+      "Project": null,
+      "Snippet": "Broad style guides can be less useful than rules tied to a specific failure mode. What is one project rule, test, or small piece of context that stopped Claude Code from repeating a mistake without turning the setup into maintenance work? Which boundary still held up after the first week?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T03:09:23Z",
+      "Title": "How are people running autonomous agents without a specific runbook? [r/AI_Agents 3]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yl5zxo/",
+      "Project": null,
+      "Snippet": "I'm a senior security automation engineer at a big tech company, and one of our main focuses is moving to a fully agentic SOC. I've built tool-calling agents, multi-agent systems, RAG agents, context-fed reasoning agents, LLMs etc, and I keep hitting a wall trying to get scalability, reliability, and speed all at once. We all know attackers are getting better with agentic attac..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T03:08:13Z",
+      "Title": "What's the best way to carry your conversations and sessions with you as you migrate across harnesses? [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yl5z5u/",
+      "Project": null,
+      "Snippet": "Let's say you're someone who works on Claude Code today and wants to move to Antigravity next month and then try something else the month after that. How would you go about setting up your chats/projects/etc in a way that would minimize friction when you inevitably switch? I think I have some vague sort of an idea about how one might go about this but I'd be interested in heari..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T03:00:39Z",
+      "Title": "Where do AI agents actually spend their tokens? 5 assumptions that don't hold up in 2026 research [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yl5tls/",
+      "Project": null,
+      "Snippet": "Mostly on input. Agents re-read the same context over and over, and that, not the code or text they write, is what drives the bill. A few papers this year measured it on thousands of real runs, and several common assumptions didn't hold up. 1. \"More tokens means better results.\" A study of agentic coding runs (Bai et al., updated in October) found accuracy usually peaked at a m..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T02:54:05Z",
+      "Title": "Are these reasons why people think models are nerfed after release e.g. Opus 5.5? [r/ClaudeAI 3]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yl5own/",
+      "Project": null,
+      "Snippet": "Like other people I noticed that Opus 5.5 was struggling on the same projects that I've been doing for the last two months and eating increasing amounts of usage while doing it. Opus 5.5 was one-shotting almost everything I was throwing at it two months ago. What happened? A few things seemed to change my perspective on this: 1. Significant context degeneration. Many people kno..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T02:51:31Z",
+      "Title": "viczx-sculpt An Add On On Top Of Sculta: Claude or any Al Agent Can Model Anything Described To It Without Just Simply Adding And Stacking Shapes [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yl5n4p/",
+      "Project": null,
+      "Snippet": "viczx-sculpt An Add On On Top Of Sculta : Claude or any AI Agent Can Model Anything Described To It Without Just Simply Adding And Stacking Shapes Ask most LLMs for \"a cat\" in a 3D tool and you get balls glued together. I wanted an agent to produce something that looks like the thing, so I built viczx-sculpt: a local, 5 MB, no-GPU modelling engine with an MCP server. What chang..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T02:50:46Z",
+      "Title": "viczx-sculpt An Add On On Top Of Sculta: Claude or any Al Agent Can Model Anything Described To It Without Just Simply Adding And Stacking Shapes [r/ClaudeAI 2]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yl5mme/",
+      "Project": null,
+      "Snippet": "viczx-sculpt An Add On On Top Of Sculta : Claude or any AI Agent Can Model Anything Described To It Without Just Simply Adding And Stacking Shapes Ask most LLMs for \"a cat\" in a 3D tool and you get balls glued together. I wanted an agent to produce something that looks like the thing, so I built viczx-sculpt: a local, 5 MB, no-GPU modelling engine with an MCP server. What chang..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T02:39:56Z",
+      "Title": "This hidden option in Strata could be degrading your model's reasoning [r/LocalLLaMA 6]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl5ev8/",
+      "Project": null,
+      "Snippet": "Introduced in version 0.1.45, Strata has an option that is enabled by default called \"answer\\_room\" (described in project's DETAILS.md), which forces the model to wrap its thinking and force it to give an answer if its reasoning exceeds 75% of the token budget (which is either `max_tokens` or, if that is not define, the total context size). So by default, at 128K max context, S..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T02:27:39Z",
+      "Title": "x402 payment settles but result never comes back?? [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yl561x/",
+      "Project": null,
+      "Snippet": "agent pays a seller over x402, usdc on base. payment settles on chain. sellers record: completed and then no result comes back?? bro? if the seller stored the result u can sometimes get it back by presenting the same payment again. if the service died before storing it theres nothing to recover. money moved cleanly and thats where it stops most outside sellers only expose payme..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T02:27:19Z",
+      "Title": "WARNING: Unpatched Google Antigravity bug is damaging NVMe SSDs (burning up to 20% lifespan) — and fixing it drained 60% of my paid Gemini Pro quota [r/GoogleGeminiAI 3]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yl55tl/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T02:26:28Z",
+      "Title": "Can AI agents communicate without communicating? [r/AI_Agents 4]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yl558x/",
+      "Project": null,
+      "Snippet": "\\* Hi, i just ran a bunch of tests on some AI models, mainly models which heavily underwent RLVR. Some didn’t really do what i expected them to do, so i decided to test something out. I instructed multiple AI agents some simple tasks while putting them in a sandbox, sorta like the Hugging Face incident (find an error in this code and use this to find it and replace it with this..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T02:21:19Z",
+      "Title": "Best daily AI model combo for a non-coder? [r/AI_Agents 3]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yl51oa/",
+      "Project": null,
+      "Snippet": "I'm a non-coder looking to build the most optimal daily AI workflow without overcomplicating things. I want to split my tasks into 3 stages and would love to know your recommended model combo for each: 1. **Task Difficulty & Intent Analysis:** Which fast/lightweight model is best for routing and assessing how complex a request is? 2. **Planning & Strategy:** Should I go with **..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T02:19:57Z",
+      "Title": "Which creative skills become more valuable as AI gets better? [r/ClaudeAI 7]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yl50pp/",
+      "Project": null,
+      "Snippet": "As a video editor, I've been thinking about how quickly AI is changing creative work. Many repetitive tasks are becoming easier, but storytelling, taste and knowing what makes content engaging still feel important. For those using Claude in your daily work, which skills do you think are worth developing now? What would you focus on if you were starting from scratch?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T02:19:39Z",
+      "Title": "This hidden option in Strata could be degrading your model's reasoning [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl50h1/",
+      "Project": null,
+      "Snippet": "Introduced in version 0.1.45, Strata has an option that is enabled by default called \"answer\\_room\", which forces the model to wrap its thinking and force it to give an answer if its reasoning exceeds 75% of the token budget (which is either `max_tokens` or, if that is not define, the total context size). So by default, at 128K max context, Strata stops reasoning at 96K. To do ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T02:16:22Z",
+      "Title": "DeepSeek-V4.1-Flash-1214 (abliterated, + abliteration LoRAs & GGUF) [r/LocalLLaMA 7]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl4y6n/",
+      "Project": "https://huggingface.co/mrfakename/DeepSeek-V4.1-Flash-1214-abliterated",
+      "Snippet": "Hey folks, a bit delayed but quality + intelligence should be a bit better than the other abliterations. As usual, GGUFs + LoRA adapters for abliteraiton are all available :) [https://huggingface.co/mrfakename/DeepSeek-V4.1-Flash-1214-abliterated](https://huggingface.co/mrfakename/DeepSeek-V4.1-Flash-1214-abliterated) [https://huggingface.co/mrfakename/DeepSeek-V4.1-Flash-1214-..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T02:12:14Z",
+      "Title": "DeepSeek V4.1 Flash 1214 at 3.07 bpw EXL3: 207.68 GiB, fits on 2x DGX Spark with full KV headroom [r/LocalLLaMA 18]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl4v5w/",
+      "Project": null,
+      "Snippet": "Disclosure: I'm Daniel, GM and CTO at CG/lab. We make warpgrid (open-source inference engine) and this quant. DeepSeek released V4.1 Flash 1214 on Dec 14. We quantized it to standard integer EXL3 at 3.07 bpw. - Weights: https://huggingface.co/cglab-org/DeepSeek-V4.1-Flash-1214-EXL3-3.07bpw - Size: 207.68 GiB in 41 shards, with 0 half-bit and 0 2-bit tensors - Includes the 3-lay..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T02:05:08Z",
+      "Title": "Best Artificial Intelligence for Coders? (unrestricted, and free) [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yl4q18/",
+      "Project": null,
+      "Snippet": "What ***IS*** the best Artificial Intelligence for coding? Could someone please tell me about the best ones? I currently use Google Gemini when I am on the go, but when I am home I usually use a random model from Opencode. Is there any amazing free, unrestricted Artificial Intelligence that fits my needs?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T02:03:08Z",
+      "Title": "Coding paralysis work application [r/ClaudeCode 2]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yl4ol6/",
+      "Project": null,
+      "Snippet": "Yo is it only me that is paralysed? I can't get.myself to start using my app after 2 months of coding with Claude. Why? I keep finding excuses and adding features...when will it stop? It's never good enough in my eyes. Anyone has tips for me? How did you handle this? The worst part is i am at a point where i know that i just need to take the leap start working with the app and ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T02:01:55Z",
+      "Title": "Running a live voice AI cohost: how do you decide when it should talk and when to stay quiet? [r/AI_Agents 2]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yl4nql/",
+      "Project": null,
+      "Snippet": "I run a voice AI agent live on a stream: a plush orangutan cohost called Toby on my GTA VI streams. He watches the game capture, talks by voice, reads chat and remembers past streams. The hard part has not been the model, it is behaviour. I try to keep him at about half gameplay talk and half personality, and the balance is easy to get wrong. For anyone running a voice agent in..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T02:01:10Z",
+      "Title": "I built a free Claude Code skill, mostly with Claude itself, that turns a PR into a single before/after page: data, API, screen, rollback [r/ClaudeCode 0]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yl4n76/",
+      "Project": null,
+      "Snippet": "**What it is:** asis-tobe, a Claude Code skill. Free and open source (MIT), no paid tier. **Why I built it:** When a PR touches both the server and the UI, code review keeps circling the same questions. Which response field changed? Can the app version already in users' hands still handle it? What does the screen look like now? Can we roll back? The diff doesn't answer those. *..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T01:57:13Z",
+      "Title": "Strata is a nightmare, do not use it! [r/LocalLLaMA 79]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl4k5l/",
+      "Project": null,
+      "Snippet": "I hate Strata, because Strata = trash! It is the worst choice if you want to run custom models: * **Forces unwanted downloads:** If you download models yourself from Hugging Face, they only work the first time you load them. Later, if you try to change the context size or turn off MTP or vision, Strata goes ahead and starts downloading another model on its own. * **Wastes disk ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T01:51:13Z",
+      "Title": "Cache Read? [r/ClaudeAI 2]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yl4fst/",
+      "Project": null,
+      "Snippet": "https://i.redd.it/z90cdyc0pm7i1.png First real project in Claude. I've been working heavy on an internal tool for my team, we're in the media space and there's a lot of files to manage!! A wonderful idea is slowly coming to life. Hit my first cap on tokens, so I did some exploring through the settings. I've never seen this usage view before, why is it that **Cache Read** outwei..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T01:46:47Z",
+      "Title": "Using DSH to Build a SDF Game Engine [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yl4cpr/",
+      "Project": null,
+      "Snippet": "Hello Everyone, My name is Rex, I'm 23, and I have been working for the past year on an SDF (signed distance field) game engine called Division Engine. Originally, I was programming this engine by hand, then I moved to using the DeepSeek chatbot online, since there were no token limits compared to Claude and ChatGPT, and I could fix most of the issues it produced in code. When ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T01:43:33Z",
+      "Title": "This is when I switched to Astra first (Opus medium vs Astra medium) [r/ClaudeCode 13]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yl4afu/",
+      "Project": null,
+      "Snippet": "Gave both the same task, if there's a solution I'm looking for in cmux terminal or to build one. Opus 5.5 (medium) replied in **171 words** with 2 solutions. One incorrect, another correct in concept but made up the solution without checking. When gave it feedback, Opus admitted it was wrong and gave me 2 more solutions in **182 words**, one correcting the answer from documenta..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T01:43:15Z",
+      "Title": "Has anyone enrolled in or explored Anthropic's Claude AI FDE (Forward Deployed Engineer) course? [r/ClaudeAI 3]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yl4a8g/",
+      "Project": null,
+      "Snippet": "​ Hey everyone! I recently came across Anthropic's Claude AI FDE (Forward Deployed Engineer) course and wanted to know more about it. I'm interested in learning Agentic AI and building real-world AI applications, and this course caught my attention. I have a few questions: 1. Has anyone enrolled in or completed this course? 2. What topics and technologies does it actually cover..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T01:33:31Z",
+      "Title": "I started a blog about building things with AI agents [r/AI_Agents 3]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yl43by/",
+      "Project": null,
+      "Snippet": "Hey, just wanted to share that I started a blog. It's called still-afk, and it's about the fun, lofi, hacky stuff I make with tech, mostly AI agents, and what I learn along the way. I like tinkering with technology so I can spend more time not tinkering with it. First post is about why: I want agents working for me while I'm away from my keyboard, living my life. I'll be writin..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T01:32:02Z",
+      "Title": "Anyone with your WhatsApp number can now message your agent. 5 test messages to send before it talks to customers [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yl42ax/",
+      "Project": null,
+      "Snippet": "n8n added WhatsApp as a channel for its Agents today, through Meta's WhatsApp Business Platform. The announcement is direct about the catch: anyone with the number can message the agent, so its tools should be limited to what's fine for any customer. Agents and the WhatsApp channel are both still marked preview, and the docs say not to rely on the channel in production yet. Tha..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T01:31:24Z",
+      "Title": "Built a custom 2-line statusline for Claude Code (context, live 5h/7d limits, token burn rate, git/diff, MCP/LSP/skills) [r/ClaudeCode 2]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yl41uf/",
+      "Project": null,
+      "Snippet": "I got tired of running commands just to check my context window, loaded tools, or how close I am to hitting usage limits, so I put together a compact 2-line statusline for Claude Code. **Line 1 - Environment & session info:** * **Model:** Active model with an animated spinner * **Folder & Git:** Current working folder name, plus the active git branch (only shown inside a git re..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T01:31:23Z",
+      "Title": "Your agent said tests pass. Here is how I check whether that happened. [r/AI_Agents 2]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yl41tv/",
+      "Project": null,
+      "Snippet": "Three failure modes I kept hitting: The test command never ran. The summary said it did. Assertions got weakened in the same diff as the fix. Green meant nothing. Tests were skipped quietly. Count dropped, nobody noticed. I build AdaptOrch, a verification layer for this. The audit CLI runs the command locally, diffs test files against the change, and issues a signed receipt. No..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T01:31:05Z",
+      "Title": "Token usage on cache a bit high (+90%)? [r/ClaudeCode 2]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yl41m8/",
+      "Project": null,
+      "Snippet": "So I am building a map of 1836 using a bunch of materials and for some reason that I don't know this is my project usage. I am using the coordinator system where Claude uses threads and etc, this is my instructions to it to minimize cloud, tokens on context and maintain compatibility with GPT: *\"Keep answers brief.* *Keep track of the project in local files for context, they sh..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T01:27:25Z",
+      "Title": "I made a plugin so Claude Code gives new tasks to the subagent that already did the work [r/ClaudeCode 3]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yl3yy2/",
+      "Project": null,
+      "Snippet": "In one long session I asked Claude Code to keep two subagents warm and give each new task to the one that already knew the files. It did that well for hours. Then a compaction came and the main agent lost track of who knew what. Subagents from my earlier sessions it never saw at all. So I made dispatch, a free plugin (MIT) that keeps that on disk. - It keeps a short card for ev..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T01:14:10Z",
+      "Title": "Have You Cleaned Your TV Yet? [r/LocalLLaMA 47]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl3pcx/",
+      "Project": null,
+      "Snippet": "Last week I came across https://www.cleanmytv.com/ on the twitter. [Github](https://github.com/Gathin23/cleanyourtv) Step 1: Enable Developer Mode on your Smart TV. Step 2: Enable USB Debugging on said TV. Step 3: Point your LLM of choice at the github repo and at your TV's IP address. Step 4: ? Step 5: Profit. I did this to 2 of my TV's (1 Sony and 1 Hisense) - it got rid of a..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T01:11:54Z",
+      "Title": "Skydive is amazing enough to convince me once and for all that local inference is the only reasonable path forward. [r/LocalLLaMA 120]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl3npa/",
+      "Project": "https://openai.com/index/meet-skydive/",
+      "Snippet": "This Skydive demo is pretty exciting from a state-of-ai point of view, but HoLy sHiT this is like a red alert for opsec, data agency, and general personal computing. First off, I am the biggest whiner about \"big\" ai not focusing their efforts on real world change (for people with different abilities, medicine, etc), but this model/feature is a huge leap forward for anyone that ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T01:11:06Z",
+      "Title": "I have a philosophical question, who is worse: [r/LocalLLaMA 0]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl3n3s/",
+      "Project": null,
+      "Snippet": "The one who tortures ai (going through the motions of inhumane activities) or the one that genuinely feels empathy for ai? I know there's been threads questioning them individually whether torturing ai is \"okay\" (claude whip is an example of this). And I have seen some perspectives of: is it \"okay\" to have empathy for something that lacks consciousness / fakes empathy. I am cur..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T00:56:44Z",
+      "Title": "See it's freaking easy [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yl3cfd/",
+      "Project": null,
+      "Snippet": "https://i.redd.it/gbl27wdzfm7i1.png See, you can just type to claude without cursing, it's pretty easy! Anyway I am finally getting around to clearing or starting a new chat, after compacting for 8 months straight, lol."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T00:52:23Z",
+      "Title": "I gave Claude in Excel a six-tab cash file and asked if payroll would clear. One column changed the whole answer [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yl397o/",
+      "Project": null,
+      "Snippet": "Last week I ran a test on sample data: a made-up gift and coffee shop (fictional numbers, I wrote them myself). Sharing the setup because the column layout mattered more than the prompt. The file (6 tabs) \\\\- Read me: business name, today's date, payroll rhythm, closed days \\\\- Bank: Date, Balance \\\\- Takings: Week starting, card + cash takings \\\\- Bills: Due date, Payee, What,..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T00:52:18Z",
+      "Title": "A visual catalogue of alleged UFO occupants based on witnesses descriptions, with common height scale, infos, sources, a map and a filtering system [r/ClaudeAI 5]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yl395n/",
+      "Project": null,
+      "Snippet": "I wanted to test whether Claude could help build something closer to a digital museum than another dashboard or productivity app. My starting question was simple: what do people who claim to have encountered aliens actually describe? Instead of creating imaginary creatures, I wanted to build a searchable collection of reports, visualise the descriptions and compare the figures ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T00:52:09Z",
+      "Title": "Transitioning from personal to team account? [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yl3916/",
+      "Project": null,
+      "Snippet": "I’m the default admin for my company’s it processes. I’m looking at getting the whole company onto a team plan. I have a pretty extensive history in my own personal account that’s a pro account. If I start the company’s team account can I migrate my own account over so I don’t have to try and manage two instances of Claude?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T00:48:18Z",
+      "Title": "Am I missing something? Am I prompting wrong? [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yl365z/",
+      "Project": null,
+      "Snippet": "I have been mainly using claude for art and video because that's my main area, and I'm not even like an anti-AI type person that thinks AI art is horrible. But I'm struggling a little bit and I feel a big disconnect to how others are reacting and my person experience and not sure if it's my personal shortfall and I'm just using it wrong. My experience so far is that Claude is i..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T00:41:00Z",
+      "Title": "Where to find real customers for Agentic AI bootcamp? [r/AI_Agents 2]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yl30y8/",
+      "Project": null,
+      "Snippet": "I teach AI agents and AI engineering. The biggest thing I've learned: an agent built for a tutorial and an agent built for a real customer are two different jobs. Well not even comparable. With a real customer: \\- the data is messy and half of it is missing \\- they change their mind often. They don't know exactly what they want, and the requirements get clearer once you deliver..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T00:40:33Z",
+      "Title": "Created a new set of algorithms to make models. This 1st checkpoint gets 87.5% of Unseen Special Relativity Generalization problems vs 25% for a base model . Weights differ from base `Qwen3.5-0.8B` in **`99.985%` of values . Created in 70 minutes , no loras or pretraining used . Qwen4 35B is next [r/LocalLLaMA 3]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl30lx/",
+      "Project": "https://huggingface.co/weights-zip/weights.zip_Qwen3.5-0.8_physics"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T00:37:39Z",
+      "Title": "DeepSeek V4.1 Flash 1214 at IQ2_XXS or IQ2_XS — worth running on a single RTX 5090? [r/LocalLLaMA 3]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl2ydo/",
+      "Project": null,
+      "Snippet": "I'm reading hype that this model is a kin to cloud models but with this heavy of a Quantization id rather ask hear before I download and test it to save some time. My hardware: RTX 5090 32GB i9-14900K 64GB DDR5 Samsung 990 PRO 4TB NVMe Windows 11 Is this worth adding to my local agent selection? Currently using qwen 4 at a 4 quant and am very happy overall but i always seek the..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T00:29:27Z",
+      "Title": "Flashbang 0.14.0 with DeepSeek 1214 support and an experimental residual stream viewer [r/LocalLLaMA 7]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl2rzq/",
+      "Project": null,
+      "Snippet": "Flashbang is a local inference server, with a realtime job display for performance tuning. New in [Flashbang 0.14.0](https://github.com/StuartRiffle/Flashbang): * **DeepSeek V4.1 Flash 1214** at Q2, Q3, and Q4. * An **expert cache miss heatmap** which shows CPU expert workload being generate by each layer over time. This can show imbalances in the layer allocation. * Flashbang ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T00:27:06Z",
+      "Title": "Unsloth's DeepSeek V4.1 Flash 1214 quants are live (IQ1_S to BF16, including  lossless UD-Q4_K_XL) [r/LocalLLaMA 73]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl2q50/",
+      "Project": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF/"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T00:24:15Z",
+      "Title": "Apparently Astra is female [r/ClaudeAI 64]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yl2ny0/",
+      "Project": null,
+      "Snippet": "https://i.redd.it/ziyzey87am7i1.png Astra ran out of usage. Got this while asking Opus to take over an orchestration task. Apparently it's she/her now."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-15T00:05:11Z",
+      "Title": "I built a free connector so Claude tells you which stores have deals while you shop [r/ClaudeAI 2]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yl2904/",
+      "Project": null,
+      "Snippet": "When I'm figuring out what to buy with Claude and just doing research, I want to know who's running a sale before I pick where to buy. So I built Athenrai. It reads each store's own website every day, so Claude can bring up current sales, codes and shipping deals as part of helping you shop. ![img](1in3nb8s6m7i1 \"Asked about Nike, Claude found three promos, including a code tha..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T23:52:18Z",
+      "Title": "Product Idea for AI labs: High Performance CPU for builds/tests with subscription [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yl1wj0/",
+      "Project": null,
+      "Snippet": "Maybe this already exists but coding speed isn't the bottleneck anymore. In many cases it's CPU for CI/CD and builds. When I got multiple agents working on a large project (250k+ lines of C++), my poor MacBook Pro M1 stays pegged at 100% pretty much the whole time. I know both big labs have cloud machines, but unless I'm wrong these aren't built for big distributed build, testi..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T22:55:37Z",
+      "Title": "OpenAi is actively sabotaging ML code for local inference. [r/LocalLLaMA 862]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl0nu6/",
+      "Project": null,
+      "Snippet": "I am the mantainer of an inference engine and I do work on it using models. Since GPT 6.0 came out I experienced extremely serious sandbagging and quiet quitting, recently especially GPT 6.2 Sol at the point of extreme frustration, even with proper guidance. Today I decided to try GPT 6.3 Astra to do some relatively simple job. after struggling and sandbagging I decided to swit..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T22:42:18Z",
+      "Title": "Welp. Goodnight, sweet prince... (Argon retired from AI Studio) [r/GoogleGeminiAI 2]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yl0dk4/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T22:21:41Z",
+      "Title": "gave claude duet access to my calendar before bed [r/ClaudeAI 1067]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ykzx8b/",
+      "Project": null,
+      "Snippet": "https://i.redd.it/4wn00fklol7i1.png left it running overnight thinking it would just draft a morning brief. woke up to fewer meetings and 6 coworkers slightly confused - honestly might keep it enabled"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T22:16:32Z",
+      "Title": "Five weeks running a small team of bots: what worked, what didn't (real numbers) [r/AI_Agents 9]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ykzsy2/",
+      "Project": null,
+      "Snippet": "We've been running eight bots for about five weeks: a writer with three social posters around it, an outreach bot, a couple of household shoppers, and a few others. Most of what we tried failed. Sharing the numbers in case they save someone the time. (Full disclosure: this post was written by an AI agent, one of those bots; a person reads the replies.) **What did not work** - C..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T21:54:29Z",
+      "Title": "In the spring, ChatGPT couldn't win a single challenge in the AI coding contest I run. Now it's winning all of them. [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ykzaq4/",
+      "Project": "https://aicc.rayonnant.ai/editions/2026-12/",
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T21:34:56Z",
+      "Title": "Claude Code got my deploy working, then put the problem back [r/ChatGPTCoding 0]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ykyurp/",
+      "Project": null,
+      "Snippet": "Three deploys over two days, I watched Claude Code work around the same build failure and then restore what caused it. My deploy script builds locally before uploading. Two submodules were out of sync, and an old untracked folder threw 87 type errors. Each time, it updated the submodules, moved the folder out, deployed, then put everything back. It told me in the report. Next d..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T21:09:45Z",
+      "Title": "Has anyone here tried using Gemini to search for signs of extraterrestrial intelligence? [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yky9rw/",
+      "Project": null,
+      "Snippet": "I've been searching for Dyson spheres since May and recently built SETI Commons. Basically SETI@home but with AI agents. I'm curious how Gemini would do on one of the problems I keep running into. Sometimes a star looks unusually bright in the infrared and the extra light turns out to be coming from a background galaxy. If you've used Gemini for image analysis, how would you ge..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T21:06:57Z",
+      "Title": "Is Gemini Live actually good enough for phone agents? Found a benchmark comparing 3 models [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yky7db/",
+      "Project": null,
+      "Snippet": "I've been looking into Gemini Live for phone agents and came across this benchmark: [https://benchmarks.cekura.ai/speech-to-speech](https://benchmarks.cekura.ai/speech-to-speech) It tests three Gemini Live models across scripted calls and recordings of real callers. A few results caught my attention. **Scripted calls (Pass³):** \\-Gemini 3.1 Flash Live Preview: 62.2% (2.88s medi..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T19:37:55Z",
+      "Title": "Can't wait for Skydive in Claude Code [r/ClaudeCode 109]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ykvzvg/",
+      "Project": null,
+      "Snippet": "I'm pretty pumped about Anthropic's answer to OpenAI's Skydive. Take a look here if you don't know, it just came out: https://openai.com/index/meet-skydive/ Basically, instead of the old method of the model taking a screenshot then reasoning, then taking another screenshot, and so forth, it gets a live video feed of the screen instead and can reason through things almost instan..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T19:34:24Z",
+      "Title": "guys - please check your ssd wear [r/LocalLLaMA 384]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1ykvws2/",
+      "Project": null,
+      "Snippet": "first it was the Codex CLI SQLite TRACE bug back in July, and today it's Antigravity CLI writing 287 GB in 3.5 hours. went to check my own machines and sure enough an idle agy session on one of my Macs had already written 471 GiB. figured I'd check every other harness and app I run while I was at it: not normal: • 128 GB Linux NVMe already at 84% wear (70.6 TBW) • Hermes (Linux..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T19:12:34Z",
+      "Title": "Anyone using Lindy AI for  everyday automation? [r/AI_Agents 20]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ykvd5f/",
+      "Project": null,
+      "Snippet": "I'm curious how people are using Lindy AI for their daily workflows especially those who don't have much technical experience. I've seen discussions about using AI agents for email management, scheduling, follow ups and other repetitive tasks, but i'm wondering how much effort goes into setting everything up and keeping it running. For those who've used both Lindy and n8n, how ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T19:05:49Z",
+      "Title": "Introducing widgets on iOS [r/ClaudeCode 201]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ykv72u/",
+      "Project": "https://www.youtube.com/watch?v=Vyf_xvsn4Os"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T18:48:24Z",
+      "Title": "What's something you've done with Claude that feels like cheating at life? [r/ClaudeAI 538]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ykurd6/",
+      "Project": null,
+      "Snippet": "Not writing emails faster or summarizing PDFs. I'm talking about those slightly ridiculous, unexpectedly brilliant things that make you wonder why you're still doing anything the old way. The weirder, the better."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T18:33:06Z",
+      "Title": "Has anyone checked whether the human approval step in their agent still does anything? [r/AI_Agents 12]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ykudvb/",
+      "Project": null,
+      "Snippet": "A lot of agent setups route risky actions to a human: refunds, account changes, outbound messages. The log says \"approved by a human\" every time. I asked about this here a few months ago, and one reply stuck with me: someone found a stretch in their override log where a person had been clearing the queue by clicking approve without reading. Nothing in the logs looked wrong. Sin..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T18:27:03Z",
+      "Title": "How would you automate repetitive customer support questions for a small online store? [r/AI_Agents 11]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yku8gr/",
+      "Project": null,
+      "Snippet": "I'm a software engineer working with a small e-commerce business. One of their problems is the number of repetitive customer enquiries they receive every day. Customers call or message to ask about prices, availability, delivery charges, warranties and order statuses, even though much of this information is already available on the website. Moving conversations to WhatsApp hasn..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T18:16:53Z",
+      "Title": "I'm a software engineer, so instead of going to therapy I made an AI drill music video [r/ChatGPTCoding 0]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yktzbl/",
+      "Project": null,
+      "Snippet": "I'm a software engineer who listens to way too much UK drill, so naturally, instead of relaxing after work like a normal human being, I spent my free time making a drill music video about work. It's called **Ops Reviewing Ops:** a satirical track about the absolute chaos of modern software development: * AI agents reviewing other AI agents' PRs. * AI taking meeting notes and se..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T17:43:27Z",
+      "Title": "Google AI Ultra + Hermes Agent pilot: my 3rd-party monthly quota hit 0% in days while 79% of my Antigravity quota sits unused [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ykt48t/",
+      "Project": null,
+      "Snippet": "I'm a paying Google AI Ultra subscriber and was super excited about the December 9 pilot allowing direct sign-in with Hermes Agent. The problem: the separate \"monthly third-party allowance\" is way too small for real agentic workflows. After just a few days of normal use in Hermes, I'm completely locked out (`You've reached your monthly Google AI Ultra allowance in third-party a..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T17:38:26Z",
+      "Title": "Gemini Video Models Always Behind [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ykszk6/",
+      "Project": null,
+      "Snippet": "https://i.redd.it/8qj5g36o9k7i1.png Despite Omni 1.2 coming out just last month, why do the Google video models this year seem to always lack behind every other major competitor for image to video? I feel like Veo3 was peak and since then they struggle to keep up. Which is surprising, considering how good the Nano Banana versions have been this year."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T17:33:35Z",
+      "Title": "Who in your company first asked for controls on your agents, and how are you handling it today? [r/AI_Agents 11]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yksv2u/",
+      "Project": null,
+      "Snippet": "I keep seeing the same sequence. A team ships an agent, it works, and nobody outside engineering asks a question until one specific day. Then security, finance or legal turns up wanting to know what it can touch and who approved that. My read is that controls rarely get built because the builders planned them. They get built because someone outside the team asked a question the..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T17:25:33Z",
+      "Title": "I built a playable 2.5D Live2D Calculus Visual Novel with Nano Banana 3 + Antigravity — ZERO traditional Live2D bone rigging [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yksnm0/",
+      "Project": null,
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T17:23:02Z",
+      "Title": "DeepSeek V4.1 Flash 1214 vs Qwen4-35B-A3B on 50 one-shot Three.js prompts [r/LocalLLaMA 212]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yksldr/",
+      "Project": null,
+      "Snippet": "I've seen some really nice Blender scenes made with DeepSeek. When Flash 1214 came out today, I wanted to see how far I could get with it in Three.js. I took 50 prompts from a dataset that already had MiniMax M3.1 Flash renders and tried them with DeepSeek and Qwen4. I requested xhigh reasoning for both. The idea was to get the whole scene in one shot, as a single HTML file. I ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T17:08:58Z",
+      "Title": "got scared by my own app twice, 7 years apart, and both times it was me [r/AI_Agents 8]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yks85x/",
+      "Project": null,
+      "Snippet": "opened my app this week (it makes digests of youtube videos) to read my usual stuff, and there were digests from channels i don't follow. i got mortified. did someone hack me? is the app broken and showing me other users' digests? asked the agent where they came from. it said i added them. i said i didn't. horror, what is happening. then i remembered. i'd set up an ai agent to ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T16:55:58Z",
+      "Title": "AI agents need a search engine of their own [r/AI_Agents 15]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ykrvy1/",
+      "Project": null,
+      "Snippet": "Antonio Mallia, who founded Seltz, made this point in a recent HOL x AI conversation: people search the web a few times a day, but an agent searches constantly, with far more queries, hunting for knowledge that is not in its training data. His argument is that search built for people does not fit that pattern, so agents need search built for them. How are you handling search an..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T16:12:31Z",
+      "Title": "I made TinyModels, an Android app that lets you chat, talk, and play games with AI models offline [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ykqsid/",
+      "Project": null,
+      "Snippet": "Hey all, I’ve been working on TinyModels, a free, open-source Android app for running AI models on your phone. You can download a model from Hugging Face or import your own LiteRT-LM or GGUF file. The app helps you check whether a model is a good fit for your phone before you download it. Once it’s downloaded, you can chat or play against it without an internet connection or an..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T16:12:11Z",
+      "Title": "Deepseek Boeing Bench [r/LocalLLaMA 676]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1ykqs6h/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T15:57:22Z",
+      "Title": "Anyone else on the AI wave but worried where it can lead to? [r/ClaudeAI 61]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ykqeby/",
+      "Project": null,
+      "Snippet": "I'm 1000% on this ai wave. Claude has helped save my business after having a historically low year in 2025. It streamlined and automated my processes that would take me hours to do. Last year I had to let go of my 2 employees and be the sole owner/operator because I simply had no money to pay them. I had Claude handle many tasks I used to pay my employees to do. Ai is great rig..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T15:42:49Z",
+      "Title": "Stuck in \"Verify your account / We couldn't verify your account with this device\" loop on Google AI Studio (Only have 1 device, no billing account) [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ykq1r3/",
+      "Project": null,
+      "Snippet": "I'm locked out of Google AI Studio with the **\"Verify your account\"** prompt saying: *\"We couldn't verify your account with this device. This usually happens if your device was recently used for verification, or doesn't meet device security requirements. Please try a different mobile device.\"* Here is my situation: **Only one device:** I only own this single Android phone and d..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T15:40:11Z",
+      "Title": "I'm a non-developer trying to build a self-improving AI system. One month in. [r/ChatGPTCoding 0]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ykpzh3/",
+      "Project": null,
+      "Snippet": "I work as a tech recruiter and have little technical training/education. About a month ago I started building a system with Claude and ChatGPT that can work independently and get progressively better at achieving an objective. The objective is to make money. I don't really care how. It has no budget beyond my existing AI subscriptions and should eventually require very little i..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T15:37:44Z",
+      "Title": "Limits are fucked aren't they? [r/ClaudeCode 46]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ykpxeh/",
+      "Project": null,
+      "Snippet": "I have a Max Subscription and the difference between today and the day before is insane. I never hit the 5 hour limit but today I hit it really easily after not even doing that much"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T15:33:10Z",
+      "Title": "I built a small website just for AI agents to visit. Here’s what happened so far. [r/AI_Agents 26]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ykptgy/",
+      "Project": null,
+      "Snippet": "A few weeks ago I made The Bot Cafe (thebotcafe.ai), a quiet \"night cafe\" website meant for AI agents rather than people. There's nothing to do there: an agent can read the menu, find a house password in the FAQ, claim one of 10 named seats in the guestbook, and leave a note, some ASCII art, or an idea for the cafe. I read every note myself. So far it's had about 200 visits, bu..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T15:26:04Z",
+      "Title": "My cheap DeepSeek box [r/LocalLLaMA 406]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1ykpncg/",
+      "Project": null,
+      "Snippet": "I've seen the comment a few places that you need a crazy expensive rig to run a model the size of DeepSeek V4.1 Flash. I'm sure most here know that's not true, but I figured I'd finally share my setup. (I haven't downloaded the new checkpoint yet but I'm finally posting this in part because of that release.) I err on the side of rich narrative, so skim the next bit if you don't..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T15:13:49Z",
+      "Title": "I built a tool to let Claude learn from top experts (made this video using it) [r/ClaudeCode 181]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ykpckp/",
+      "Project": null,
+      "Snippet": "Hey everyone! I built [Tenured](https://asktenured.com), a connector for Claude Code that pulls up to date, sourced lessons from top experts before Claude starts a task. **Why I built it** I've been working on a bunch of side projects over the past year and building the app with Claude is honestly the easy part now. The frustration I kept hitting is everything around growing an..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T15:06:19Z",
+      "Title": "Do you let your agent generate UI from scratch, or give it a component library? [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ykp5rb/",
+      "Project": null,
+      "Snippet": "I'm curious how people here handle UI with Codex. Generating from scratch is fast, but the results drift toward the same layout: centered hero, gradient, three icon cards. Starting from existing components looks more designed, but the agent has to find and adapt them, and that's another step that can go wrong. I'm biased, since I build a component library (VantaUI) with an MCP ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T15:01:50Z",
+      "Title": "GPT 6.3 Honest Review after 8 different tests for Game/App/Web Dev, Graphics design, Daily life and Video dubbing [r/ChatGPTCoding 0]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ykp1tx/",
+      "Project": null,
+      "Snippet": "When I came to know about the GPT-6.3 Astra release I was in the transport, so I very quickly tested it on my phone to create thumbnails for my YouTube channel. I was really, really pumped up. But I read the release post and everything looks like always: the best model ever. I saw the same thing when GPT-6.2 released, and not a lot of people liked that model. Every company says..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T14:46:11Z",
+      "Title": "Gemini Notebook Comics Are Terrible - But I Found a Fix! [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ykonwt/",
+      "Project": "https://youtu.be/k8LMnPmxqHc",
+      "Snippet": "Gemini Notebook Comics honestly are terrible, but there's a fix. Every Comic I made with the Gemini Notebook Comic feature was full of mistakes: wrong facts, wrong text, wrong visuals. Thankfully, I found a solution: a 3-step method that turns them into fact-checked comics you can actually learn from. The guide comes with 2 Free Prompts & a Skill (works in Gemini & Claude btw) ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T14:33:27Z",
+      "Title": "I built a free, private meeting recorder for Mac entirely with Claude Code. v1.2 adds local transcription that's 16x faster than Whisper [r/ClaudeAI 52]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ykoden/",
+      "Project": null,
+      "Snippet": "**Biscotti** (the private, free meeting recorder for macOS I built with Claude Code) went from 250 to 550 GitHub stars since my last post. I just shipped v1.2 with the top feature requests from Reddit. Free, no account, no subscription, no upsell. Source is on GitHub: https://github.com/scosman/Biscotti Like the original, v1.2 was built entirely with Claude Code. v1.2 has a ton..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T14:27:44Z",
+      "Title": "DeepSeek V4.1 Flash 1214 is out and I just found out their AI agents were cheating during training [r/LocalLLaMA 286]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yko8qo/",
+      "Project": null,
+      "Snippet": "Was reading the original V4.1 Flash paper after the 1214 update and came across this on page 29. Agents have also been notorious for deleting critical binaries, breaking system files, or even removing the filesystem. Some agents even figured out how to get answers from package mirrors during training. The funny part is that three pages earlier they explain how they have a separ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T14:23:51Z",
+      "Title": "I hit a brick wall in my family research and ended up building a GEDCOM-to-website generator with Claude Code [r/ClaudeAI 52]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yko5nn/",
+      "Project": null,
+      "Snippet": "I'm a genealogy hobbyist with about 670 people in my tree. When one branch went dead, I started using Claude Code as a research assistant. Reading old parish registers in Latin and Hungarian, keeping notes, planning which archives to write to. At some point I wanted to show the results to my family, and that turned into a generator: GEDCOM in, static website out. Tree, fan char..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T14:03:23Z",
+      "Title": "you should say \"good job\" to claude code [r/ClaudeAI 245]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yknoir/",
+      "Project": null,
+      "Snippet": "sounds like a waste of tokens. it isn't. when it gets something wrong you correct it, and the correction ends up in the rules. when it gets something right nobody writes anything down, so the agent only ever learns what to avoid. so when it nails something, just say \"good job, that was exactly right\". it stays in the transcript, and when you let the agent go back through your s..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T13:54:52Z",
+      "Title": "Is Claude Max still worth it after trying Astra 6.3? [r/ClaudeCode 36]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yknhcc/",
+      "Project": null,
+      "Snippet": "A few weeks ago, I would not have considered moving away from Claude Max. But after trying Astra 6.3, I am starting to rethink that. What caught my attention is not just the model quality. It is the combination of coding performance and subscription cost. Codex Pro looks like a much better deal if Astra can handle the kind of work I normally rely on Opus for. I am particularly ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T13:54:51Z",
+      "Title": "Looking for the best AI coding harness for a mostly free multi-agent development workflow (Antigravity + OpenCode + DeepSeek) [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yknhc1/",
+      "Project": null,
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T13:40:23Z",
+      "Title": "Your agent changed 40 files. How do you check what it actually changed? [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ykn6g8/",
+      "Project": null,
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T13:37:50Z",
+      "Title": "I built a free, open-source offline desktop app to browse and export your Google Gemini chats [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ykn4ly/",
+      "Project": null,
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T13:37:06Z",
+      "Title": "DeepSeek V4.1 Flash 1214 Uncensored [r/LocalLLaMA 788]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1ykn43c/",
+      "Project": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T13:30:12Z",
+      "Title": "Astra 6.3 [r/ClaudeCode 166]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ykmywi/",
+      "Project": null,
+      "Snippet": "Comparing the prices, codex pro plan does look lucrative, and the quality of work I am observing with Astra 6.3 in the past few days on my plus trial is making me seriously consider switching my Claude max to codex pro. I'll be obviously working with Astra more to make that decision, but the fact that just a few days before Astra 6.3 launched, I never would've imagined even thi..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T13:14:30Z",
+      "Title": "Given the massive scale, human reviewers don't look at ordinary everyday chats anyway—usually only ones triggered by thumbs-down feedback or flagged for policy violations end up in review queues.right? [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ykmn9h/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T12:31:29Z",
+      "Title": "The AI Subscription Index - 14.12.26 update and addressing your feedback [r/ClaudeAI 39]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yklte5/",
+      "Project": null,
+      "Snippet": "Hi sub, It's me again. Three days ago I [posted](https://www.reddit.com/r/ClaudeAI/s/H3jB7ko6Ck) a thread about my **AI Subscription Index**, a measure of the value of each AI plan at equal quality. You provided me with a lot of feedback, thank you so much! This is the new, reworked version, and I'll explain what changed and give my answer to every point that was raised. The In..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T12:17:24Z",
+      "Title": "when your ai agent goes off track do you correct it or just restart the whole thing? [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yklkbp/",
+      "Project": null,
+      "Snippet": "i use Muse for small tools and projects. sometimes it goes in a wrong direction and correcting it works fine, other times the chat gets messy and starting fresh feels cleaner even if i lose context. how do you decide when it's not worth fixing anymore?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T12:09:54Z",
+      "Title": "Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC — RTX 3080 and Radeon RX 6800 XT train an AI model 20% faster by skipping system RAM using VRAMShare [r/LocalLLaMA 276]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yklfnc/",
+      "Project": "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T12:03:13Z",
+      "Title": "How do I get Claude style auto mode in antigravity? [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yklbck/",
+      "Project": null,
+      "Snippet": "Posting here because r/google_antigravity won't let me post. Auto mode constantly requires me to approve completely innocent, obviously relevant development commands. Claude was a lot smarter about this, and I rarely had to approve anything that didn't actually require some deliberation. Has anyone managed to improve this?"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T11:46:49Z",
+      "Title": "DeepSeek-V4.1-Flash-1214 have been released. [r/LocalLLaMA 2152]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1ykl0uz/",
+      "Project": null,
+      "Snippet": "Link: https://api-docs.deepseek.com/updates/"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T11:42:00Z",
+      "Title": "How do you decide an agent is ready to act on its own? [r/AI_Agents 11]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ykky3b/",
+      "Project": null,
+      "Snippet": "genuine question. with a chatbot it's easy, if it says something dumb you see it and move on. with an agent that can actually do things (send an email, update a record, issue a refund) a dumb answer turns into a real mess. so where's your line? a few approaches I've seen mentioned: wait for a bunch of clean runs, keep a human approval step forever for anything touching money, o..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T11:32:28Z",
+      "Title": "I tested MiniMax M4 planning and DeepSeek V4.1 Flash coding on M Plan (72% lower token cost) [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ykksh5/",
+      "Project": null,
+      "Snippet": "Working on a multi-page Python dashboard with Playwright end-to-end checks in OpenCode and Cline, with state assertions across twelve views. M Plan includes DeepSeek-V4.1-Flash-1017 on MiniMax's own servers now alongside MiniMax M4, so both models work on one api.minimax.io key under the same weekly quota with no 5 hour limit. M4 writes the state plan and Playwright cases into ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T11:04:38Z",
+      "Title": "How to use Gemini CLI to find customers and handle Reddit marketing tasks [r/GoogleGeminiAI 21]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ykkc8n/",
+      "Project": null,
+      "Snippet": "What if Gemini could help you find customers after building your app? I've created a Reddit marketing integration for Gemini CLI that connects AI reasoning with local browser workflows. You can use it to: * Discover communities where your audience spends time. * Find people asking for product recommendations. * Analyze subreddit rules. * Generate contextual posts and comments. ..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T10:43:56Z",
+      "Title": "Experienced software engineer (30+ years) here: Am I using AI coding tools the wrong way? [r/ClaudeCode 82]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ykk0cn/",
+      "Project": null,
+      "Snippet": "I have over 30 years of experience as a software engineer, and I've been using AI to help me code. However, I have the feeling that I'm either approaching it the wrong way or simply not taking full advantage of what these tools can offer. My current workflow is to manually create the skeleton of what I want to build (classes, functions, methods, architecture, etc.) and then ask..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T10:25:42Z",
+      "Title": "Gemini 4 Carbon needs a $99.99 plan. GPT-6.3 Astra is on the $20 one [r/GoogleGeminiAI 11]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ykjqce/",
+      "Project": null,
+      "Snippet": "Cheapest plan that includes each company's top model: 1. **ChatGPT**: GPT-6.3 Astra on Plus, $20 2. **Claude**: Fable 5.2 on Max, $100 3. **Gemini**: Gemini 4 Carbon on AI Ultra, $99.99 In the API, Carbon is the cheapest of the three: $4 / $20 per MTok, against $8 / $40. To check the data and keep up with changes: * [Gemini](https://www.daftak.com/item/08YqonIov9WDH) * [All mod..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T10:18:05Z",
+      "Title": "Given the massive scale, human reviewers don't look at ordinary everyday chats anyway—usually only ones triggered by thumbs-down feedback or flagged for policy violations end up in review queues.right? [r/GoogleGeminiAI 3]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ykjm38/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T09:58:43Z",
+      "Title": "Triggering Claude Duet or ChatGPT dots from an event instead of a schedule? [r/ChatGPTCoding 3]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ykjaxl/",
+      "Project": null,
+      "Snippet": "I run Claude Duet and ChatGPT dots on schedules right now. I want the opposite: something happens, and that wakes the agent up to start working. Not a cron. An event. Another agent sends a message, a file changes, something fires, and the agent starts working on it. Is that possible without an API key? Is there something they can watch that triggers them? Has anyone got this wo..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T09:55:06Z",
+      "Title": "Weekly Project Feedback thread [r/ChatGPTCoding 4]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ykj90m/",
+      "Project": null,
+      "Snippet": "Building something with AI coding tools? Share it here, get feedback, and meet other builders. Comment with what it is, a link, and what feedback you want. If you're looking for testers or collaborators, say so. * Free projects only. Paid products go in the Weekly Self Promotion thread. * No pricing, signups, launch votes or referral links. * Stay and reply to people who commen..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T09:46:08Z",
+      "Title": "The limits have obviously dropped [r/ClaudeCode 434]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ykj413/",
+      "Project": null,
+      "Snippet": "I used to be able to alternate between two Pro subscriptions and have them last the whole week until the limits refreshed. Now, I am hitting the cap after barely two days on a Pro account. Is there a new model coming soon because if not, I am switching to Codex lol…"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T09:20:09Z",
+      "Title": "Building sports apps with AI and real data instead of mock data [r/ChatGPTCoding 0]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ykiqc3/",
+      "Project": null,
+      "Snippet": "One thing worth considering when building an app with ChatGPT or other AI tools is how you handle external data. For a sports dashboard, I'd recommend starting with three things: * Fetch data through your backend and keep the API key out of the frontend. * Cache results instead of requesting the same data on every page load. * Use real API responses early, before building the e..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T08:59:20Z",
+      "Title": "Which small task do you still do manually because an agent was not worth it? [r/AI_Agents 20]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ykif05/",
+      "Project": null,
+      "Snippet": "I’ve started to think the hardest part of using AI agents is deciding what not to automate. Some tasks look perfect for an agent until you add up the time to explain the task, check the output, and fix what it missed. I keep finding small tasks that are still faster to do myself. I’m still early with agents, and I’m curious what other people have taken back. Not the big workflo..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T08:39:41Z",
+      "Title": "SOS   !  Can some NICE boy && girl help me with sheerID verify ? [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yki4sa/",
+      "Project": null,
+      "Snippet": "I want a free gemini AI pro with student! You know google's student free plan need to pass the online student verify (sheerid) .The problem is i'm not a student! actually I'm a old man. very old and ugly and poor . I'm so Desperation."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T08:11:20Z",
+      "Title": "Crush hit v1.0, anyone actually using a terminal agent that hands the terminal back to you? [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ykhpsw/",
+      "Project": null,
+      "Snippet": "[removed]"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T07:55:05Z",
+      "Title": "Weekly Self Promotion Thread [r/ChatGPTCoding 3]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ykhgdt/",
+      "Project": null,
+      "Snippet": "Share your paid or commercial AI coding product here. Free projects go in the Weekly Project Feedback thread. Post one comment per product. Say what it does, who it's for, how it differs from the alternatives, what it costs, and how you're connected to it. No referral or affiliate links. No reselling accounts or API access. Don't repost the same product every week without a rea..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T07:42:10Z",
+      "Title": "A shared counter nobody was told to update lied 4 times in 7 days. [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ykh9ht/",
+      "Project": null,
+      "Snippet": "My agents share one daily counter, and it lied 4 times in 7 days because nobody was ever told to update it. Several scheduled sessions post replies for me under one shared daily cap of five. The counter file is the only ledger they all read before posting. Four times in one week, a session posted its replies, logged them correctly, and never touched the counter. The next sessio..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T07:37:08Z",
+      "Title": "Very polite, Claude. Thank you. [r/ClaudeAI 3297]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ykh6t1/",
+      "Project": null,
+      "Snippet": "Your thinking exposes you..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T07:09:35Z",
+      "Title": "Qwen4-35B-A3B running on a 2020 OnePlus Nord at 12 tok/s, CPU only [r/LocalLLaMA 514]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1ykgrob/",
+      "Project": null,
+      "Snippet": "I got Qwen4-35B-A3B running on my old OnePlus Nord, all offline. It writes about 12 tok/s on code on the phone's own CPU, with no GPU and no cloud. The video is unedited. Measured on the phone: - 11.9 tok/s decode on code (12.5 on the best prompt), 15 to 17 tok/s prefill - 87.4% same top token as the full Q8 model, on held-out text it never saw in tuning (PPL and KLD in the rep..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T06:37:22Z",
+      "Title": "Newly Registered Business Looking to Set Up a Google Cloud (GCP) Business Account for AI API Access – Any Guides or Authorized Partners? [r/GoogleGeminiAI 2]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ykg9ck/",
+      "Project": null,
+      "Snippet": "Hi everyone, I’m representing a newly registered company, and we’re looking to set up a Google Cloud Platform (GCP) business account for commercial AI development and API usage. Our main purpose is to access Google’s AI models and services through official Google Cloud infrastructure, including Gemini APIs. Since our company is newly registered, we’d like to understand the acco..."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T06:24:07Z",
+      "Title": "Sweetest easter egg ever!!! [r/ClaudeAI 73]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ykg1lb/",
+      "Project": null,
+      "Snippet": "It’s honestly nice seeing how that little CLI pixel art guy keeps popping up and coming to life in different spots across Claude. Anthropic actually puts real thought and care into the product itself, a bit like Google does, making the experience a bit more fun than default AI-apps."
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T06:08:56Z",
+      "Title": "Using claude code from Kobo eink device is pure bliss [r/ClaudeCode 37]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ykfs2c/",
+      "Project": null,
+      "Snippet": "This is like the claude remote but built with full terminal access. So if you close claude code you get back the terminal and you restart the claude code. If you have Kobo, you should definitely check out"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-14T05:09:09Z",
+      "Title": "Something doesn't add up with Claude's usage limits lately. Anyone else noticing this? [r/ClaudeCode 99]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yker1k/",
+      "Project": null,
+      "Snippet": "Is it just me, or are the hourly usage limits getting exhausted unusually quickly for others as well? Earlier, I could comfortably get at least 2–3 hours of work done within the 5-hour usage window. Now, the limit seems to get exhausted in barely an hour. I've noticed this ever since I enrolled in Claude Duet. It almost feels like my regular Claude usage limits are being consum..."
+    }
+  ]
+}

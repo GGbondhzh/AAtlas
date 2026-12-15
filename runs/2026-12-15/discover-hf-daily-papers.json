@@ -1,0 +1,130 @@
+{
+  "source": "HF Daily Papers",
+  "since": "2026-12-14T04:52:32.4924400+00:00",
+  "until": "2026-12-15T05:48:20.2500480+00:00",
+  "fetchedUtc": "2026-12-15T05:49:28.7340840+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "Url": "https://huggingface.co/papers/2612.18501",
+      "Project": "https://github.com/OpenRSI-Foundation/openphysics-bench"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "Url": "https://huggingface.co/papers/2612.20313",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+      "Url": "https://huggingface.co/papers/2612.19433",
+      "Project": "https://github.com/YesianRohn/OpenOCRv2"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "Url": "https://huggingface.co/papers/2612.19038",
+      "Project": "https://github.com/ArcheOne-AI/ArcheOne-3D"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+      "Url": "https://huggingface.co/papers/2612.16507",
+      "Project": "https://github.com/Tauhmax/Sibling-Attack"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity",
+      "Url": "https://huggingface.co/papers/2612.20507",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "Url": "https://huggingface.co/papers/2612.17324",
+      "Project": "https://github.com/PhysHow/PhysHow"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "BiSeek: Repurposing Generative Video--Language Models for Fine-Grained Perception",
+      "Url": "https://huggingface.co/papers/2612.20721",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "Self-Shot In-Context Learning for Robot-Use Agents",
+      "Url": "https://huggingface.co/papers/2612.20074",
+      "Project": "https://github.com/ai-nuts/self-shot-code"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "Flux Learns to Write",
+      "Url": "https://huggingface.co/papers/2612.06439",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
+      "Url": "https://huggingface.co/papers/2612.18192",
+      "Project": "https://github.com/PKU-VaLuE-Lab/CoGrow"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "EraseAnything: A Unified Video Eraser for Objects and Overlays",
+      "Url": "https://huggingface.co/papers/2612.20776",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+      "Url": "https://huggingface.co/papers/2612.21487",
+      "Project": "https://github.com/facebookresearch/flex"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing",
+      "Url": "https://huggingface.co/papers/2612.20174",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "Irodori-TTS v5 Technical Report",
+      "Url": "https://huggingface.co/papers/2612.20156",
+      "Project": "https://github.com/Aratako/Irodori-TTS"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models",
+      "Url": "https://huggingface.co/papers/2612.20272",
+      "Project": "https://github.com/DanHrmti/TeLAWM"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-15T00:00:00Z",
+      "Title": "MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models",
+      "Url": "https://huggingface.co/papers/2612.20369",
+      "Project": "https://github.com/dengzhe-hou/Model-Space-Programming"
+    }
+  ]
+}

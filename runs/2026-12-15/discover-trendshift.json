@@ -1,0 +1,179 @@
+{
+  "source": "Trendshift",
+  "since": "2026-12-14T04:52:32.4924400+00:00",
+  "until": "2026-12-15T05:48:20.2500480+00:00",
+  "fetchedUtc": "2026-12-15T05:53:03.7710960+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "heygen-com/hyperframes: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. [Trendshift #1]",
+      "Url": "https://trendshift.io/repositories/26131",
+      "Project": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "LewisOrton/tailremote: 0.5 MB native remote desktop host for macOS & Windows over Tailscale, LAN, or WireGuard. View in any browser, no client app. [Trendshift #2]",
+      "Url": "https://trendshift.io/repositories/400914",
+      "Project": "https://github.com/LewisOrton/tailremote"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "horizon-rust/horizon: Minecraft 26.3 rewritten in Rust. [Trendshift #3]",
+      "Url": "https://trendshift.io/repositories/307677",
+      "Project": "https://github.com/horizon-rust/horizon"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "philschmidd/veyra-wallet: Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture. [Trendshift #4]",
+      "Url": "https://trendshift.io/repositories/414864",
+      "Project": "https://github.com/philschmidd/veyra-wallet"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "Minglink/dsh-infinite-gen-n: 无限N代 v2.1.1 - DeepSeek Harness 破甲插件（正式支持 DSH 0.3.0-rc.2·N2主引擎·插话steer修复·框定分离·22槽位库·25专家编队·11主题知识库）| 340+测试集 · V4.1-Flash 1214实测，求star支持开源分享！ [Trendshift #5]",
+      "Url": "https://trendshift.io/repositories/359441",
+      "Project": "https://github.com/Minglink/dsh-infinite-gen-n"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "rokartur/rscode: Visual Studio Code, rebuilt in Rust [Trendshift #6]",
+      "Url": "https://trendshift.io/repositories/392906",
+      "Project": "https://github.com/rokartur/rscode"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "doorlessai/explainer-video: Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor. [Trendshift #7]",
+      "Url": "https://trendshift.io/repositories/400548",
+      "Project": "https://github.com/doorlessai/explainer-video"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "twobirdsfly/Hentai-Park: 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls [Trendshift #8]",
+      "Url": "https://trendshift.io/repositories/358739",
+      "Project": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "Dpro-at/Girru: Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required. [Trendshift #9]",
+      "Url": "https://trendshift.io/repositories/314367",
+      "Project": "https://github.com/Dpro-at/Girru"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 [Trendshift #10]",
+      "Url": "https://trendshift.io/repositories/319451",
+      "Project": "https://github.com/ccch1mneyyy/dsh-Go"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "HappyFox001/CleanJepa: Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat. [Trendshift #11]",
+      "Url": "https://trendshift.io/repositories/391231",
+      "Project": "https://github.com/HappyFox001/CleanJepa"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "wide-trace/open-higgsfield: A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery. [Trendshift #12]",
+      "Url": "https://trendshift.io/repositories/188320",
+      "Project": "https://github.com/wide-trace/open-higgsfield"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "Gradiated/grad: Open-source post-training stack for developers. Train, evaluate and ship task-specific models. [Trendshift #13]",
+      "Url": "https://trendshift.io/repositories/415011",
+      "Project": "https://github.com/Gradiated/grad"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "vanwayplus/open_solved_jepa [Trendshift #14]",
+      "Url": "https://trendshift.io/repositories/415742",
+      "Project": "https://github.com/vanwayplus/open_solved_jepa"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team [Trendshift #15]",
+      "Url": "https://trendshift.io/repositories/15987",
+      "Project": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "PopostAI/popost: Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally. [Trendshift #16]",
+      "Url": "https://trendshift.io/repositories/366281",
+      "Project": "https://github.com/PopostAI/popost"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "Genymobile/scrcpy: Display and control your Android device [Trendshift #17]",
+      "Url": "https://trendshift.io/repositories/681",
+      "Project": "https://github.com/Genymobile/scrcpy"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "OpenMontageInc/OpenMontage: World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio. [Trendshift #18]",
+      "Url": "https://trendshift.io/repositories/24682",
+      "Project": "https://github.com/OpenMontageInc/OpenMontage"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "openai/skills: Skills Catalog for Codex [Trendshift #19]",
+      "Url": "https://trendshift.io/repositories/19739",
+      "Project": "https://github.com/openai/skills"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "NORMAL-EX/LetRecovery: 一款免费开源的 Windows 系统重装工具 [Trendshift #20]",
+      "Url": "https://trendshift.io/repositories/173381",
+      "Project": "https://github.com/NORMAL-EX/LetRecovery"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "AvroraCL/arachne: 阿拉克涅 · A local 3D painting workbench [Trendshift #21]",
+      "Url": "https://trendshift.io/repositories/414660",
+      "Project": "https://github.com/AvroraCL/arachne"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "ds-kimi/keytremor: Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses. [Trendshift #22]",
+      "Url": "https://trendshift.io/repositories/415670",
+      "Project": "https://github.com/ds-kimi/keytremor"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. [Trendshift #23]",
+      "Url": "https://trendshift.io/repositories/26256",
+      "Project": "https://github.com/stablyai/orca"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-15T05:48:20Z",
+      "Title": "openai/openai-cookbook: Examples and guides for using the OpenAI API [Trendshift #24]",
+      "Url": "https://trendshift.io/repositories/4707",
+      "Project": "https://github.com/openai/openai-cookbook"
+    }
+  ]
+}
