@@ -1,0 +1,401 @@
+{
+  "source": "V2EX",
+  "since": "2026-12-15T21:05:24.6867940+00:00",
+  "until": "2026-12-16T21:12:12.4788990+00:00",
+  "fetchedUtc": "2026-12-16T21:12:38.7559220+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T20:50:06Z",
+      "Title": "我又没抢到 DMIT 服务器，写了个小工具",
+      "Url": "https://www.v2ex.com/t/1265325",
+      "Project": null,
+      "Snippet": "监控 DMIT 上架，可以监听指定套餐，也可以监听多个套餐。 填写邮箱地址或者飞书通知链接获取通知。 https://vpsdadar.top/"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T17:30:02Z",
+      "Title": "Surge 再这么下去也要逐步变成 AI 泔水了",
+      "Url": "https://www.v2ex.com/t/1265324",
+      "Project": null,
+      "Snippet": "https://x.com/surgebeta/status/2133242591764443534 https://i.imgur.com/AuAL3ql.jpeg 这短短几个月时间，Mac 加 iOS 已经不知道更新了多少个版本，加了一大堆东西，一堆改动。 这类型的软件，极度高频更新，不停地加东西，很难相信它能保障稳定性跟质量。 用户用它就图的就是一个省心稳定。这么瞎折腾，对它的前景不乐观"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T16:42:33Z",
+      "Title": "美团外卖的抽成真的很高吗",
+      "Url": "https://www.v2ex.com/t/1265323",
+      "Project": null,
+      "Snippet": "外卖商家们抱怨抽成高，骑手的单价也低，美团应该也裁了那么多开发，怎么没见到抽成变低呢？ 我有个很不成熟的想法， 搞一个“去中心化”的外卖平台怎么样，当然这里的去中心化 不是真的去中心化，点外卖的过程肯定会需要第三方的介入维护双边利益。 其实我觉得有很多个点阻碍这个事情 第三方谁去当，谁去维护双边利益。 （zf 介入？） 服务器谁去出，总不会每个商家都搞一个公网 ip 把 怎么避免屠龙少年终成龙 (当然估计屠不了龙 别骂我太天真啊。 我只是从网上看到 一个视频， 顾客付 270，商家到手 210，骑手 7. 就在现在这种经济条件下 抽成这么高，骑手的利益还不能得到保障，并且商家交税可是交的 27..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T16:29:44Z",
+      "Title": "Deepseek harness go 客户端也支持 claude code codex 等了",
+      "Url": "https://www.v2ex.com/t/1265322",
+      "Project": null,
+      "Snippet": "手机上也能愉快的用 codex 蹬项目了，还能随时切换别的 agent ![](https://i.imgur.com/GtRJrHM.jpeg)"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T15:59:25Z",
+      "Title": "做了个 3 MB 的 Mac 清理工具，免费开源",
+      "Url": "https://www.v2ex.com/t/1265320",
+      "Project": null,
+      "Snippet": "Mac 硬盘小，Xcode 和各种包管理器的缓存又很能长，隔段时间就得手动清一遍。清理软件试过一些，要么订阅，要么太重，就自己写了一个，叫「轻扫清理」，英文名 Whisk。 安装包 3 MB 多，Swift + SwiftUI 写的，我自己的机器上扫一遍不到 2 秒。 ![扫描](https://woodui.com/whisk/images/scan.gif) ### 清缓存和开发垃圾 应用缓存、日志、旧安装包，还有 DerivedData、npm、pip、Homebrew 这些。拿不准的会标「需确认」，不会默认勾上。 ![扫描结果](https://woodui.com/whisk/ima..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T15:53:55Z",
+      "Title": "开源了 AppleSigner，给 Mac 应用签名、验签和公证的小工具",
+      "Url": "https://www.v2ex.com/t/1265319",
+      "Project": null,
+      "Snippet": "偶尔发一次 Mac 应用，还得翻一遍 `codesign`、`notarytool` 和 `stapler` 的用法。 为了少敲几条命令，我做了 AppleSigner。 - 拖入 `.app`，支持临时签名、开发者签名和自动公证。 - 支持重签未加密的 iOS 开发包（`.ipa`）。 - 本地验签，保留原文件，私钥始终留在钥匙串中。 Swift 原生开发，零第三方依赖，免费开源。 ![AppleSigner 暗色模式下的「签名 + 自动公证」界面](https://raw.githubusercontent.com/Yunz93/AppleSigner/89f30e0cfdd64c344d..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T15:47:15Z",
+      "Title": "Bandizip 有替代品么？",
+      "Url": "https://www.v2ex.com/t/1265318",
+      "Project": null,
+      "Snippet": "目前开始大批量迁移工具了。 1.DBX 替代 Navicat （安利给同事了，非常棒！推荐） 2.Nyaterm 替代 Windterm （开始安利给同事了，推荐！） 3.OpenIDEA 替代 IDEA （还差点意思，但是也还行） 4.SourceGit 替代 SourceTree（安利同事了，已经主力了，非常棒） 5.Winc 替代 sublime （试用中）"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T15:45:38Z",
+      "Title": "网易 uu 远程慎用隐私屏保，屏幕烧了",
+      "Url": "https://www.v2ex.com/t/1265317",
+      "Project": null,
+      "Snippet": "如图。好几天没登陆经常被 uu 远程使用的机子，今天打开电脑看到 uu 远程的大字，还以为被别人挟持了。后来关了 uu 远程才发现屏幕烧了 https://i.imgur.com/oMsKRso.png"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T15:44:52Z",
+      "Title": "隔几天让别的 ai 检查下代码，别只顾哐哐猛干",
+      "Url": "https://www.v2ex.com/t/1265316",
+      "Project": null,
+      "Snippet": "搞了个魔兽世界 android 端，让 gemini 写了一段时间，感觉还挺好。专门做过团战场景优化。 今天放了点机器人进去，全瘫痪了。 渲染的整条线，他都在乱搞，从硬件协商到各种层占用，没有一条是对的。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T15:33:23Z",
+      "Title": "要本命年了，想要一个红色物件推荐，最好是能随身带，类似 casio 红色手表",
+      "Url": "https://www.v2ex.com/t/1265315",
+      "Project": null,
+      "Snippet": "预算不超过 1 万 问了 AI，推荐了红色手表、Lamy 钢笔、瑞士军刀，其他还有什么好东西推荐的？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T15:31:27Z",
+      "Title": "国行解锁国外大模型？",
+      "Url": "https://www.v2ex.com/t/1265314",
+      "Project": null,
+      "Snippet": "https://github.com/githubdulong/Script/tree/master/BabyBackup/siri-llm 看到一个通过 MITM 解锁模型的插件，不过目前还内尝试"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T15:20:34Z",
+      "Title": "你们都是怎么缓解那种说不清道不明的懊悔心情的",
+      "Url": "https://www.v2ex.com/t/1265313",
+      "Project": null,
+      "Snippet": "我本来养了 2 个狗子，今年都 9 岁了。其中一位硬抗了 1 个月，在 10 月底的时候失去了他，这件事直到现在我还没缓过来，养过的估计都能感同身受。 11 月中旬时，剩下这位也查出了问题，最终也在中农大动物医院做了手术，至今已经拆线，恢复良好。但在那里触景生情，物是狗非的感觉太难受。 我要说的懊悔心情是，刚刚像往常一样去遛弯时，虽然一直有牵绳，但一下没看住，它就吃了地上的一团卫生纸，也不知道里面是什么，发现时已经含在嘴里了，我抓着它的嘴，让它吐，平时会吐，丫今天竟然僵持了一会然后咽了。 瞬间，我觉得之前这 1 个月的辛苦和努力全都白费了，对于我目前的现状来说，很难再有这个机会这样再走一轮了，..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T15:18:19Z",
+      "Title": "做了一个无用且无聊的东西...桌面赛马...",
+      "Url": "https://www.v2ex.com/t/1265312",
+      "Project": null,
+      "Snippet": "就一个不停模拟赛马的单页面小游戏，所有人看到的是同一局比赛，可以领金币下注 https://derby.wabi-craft.com/"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T15:13:21Z",
+      "Title": "用 AI，搞了个阉割版的 AI 小镇",
+      "Url": "https://www.v2ex.com/t/1265310",
+      "Project": null,
+      "Snippet": "最近突发奇想，参考斯坦福小镇，自己 vibe coding 了一个阉割版的，楚门的世界 还挺好玩的！！！ 之前黑五搞了个 Gemini，现在已经变成主力写代码了。用这感觉比 gpt 6.2 好，审美也不错。 陆陆续续修改了不少 Bug，先跑两天看看！ 传送门： https://town.funnnny.fun"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T15:09:01Z",
+      "Title": "我想问问像 livematrix 这种类型网站能赚到钱吗？",
+      "Url": "https://www.v2ex.com/t/1265309",
+      "Project": null,
+      "Snippet": "最近看不少人在闲鱼上卖教程、卖文章，搬 X 文章来卖，我就自己去试了几家。试下来发现，有的卖家收完钱就是发一个网盘链接。但是链接有时会失效，得回头找卖家补；另外有时还得先装个客户端。 我就突发奇想：如果卖的是一篇文章或者图文教程，能不能发个网页链接，让买家点开直接看？但又能做到保密。顺着这个想法，我做了个小站，叫 [LiveMatrix](https://LiveMatrix.com)。 用法很简单。比如你在闲鱼卖一篇自己写的教程，可以把前几段放出来让人先看看。对方在闲鱼买了以后，你发给他一个阅读码，他打开网页输码就能读，不用注册，也不用下载。每个买家可以用不同的码，哪个码被转发了，可以单独撤..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T15:06:49Z",
+      "Title": "如何注册谷歌账号？",
+      "Url": "https://www.v2ex.com/t/1265308",
+      "Project": null,
+      "Snippet": "想买一个 Anti Gravity，要注册一个谷歌账号，注册 Gmail 邮箱的时候，现在总是需要电话号码，发短信验证。有什么好的解决办法吗"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T15:06:05Z",
+      "Title": "CDN3900U/P Ai 模型最低至 4 折 阿里腾讯华为火山国内站 7 折 阿里国际/GCP 可至 65 折 AWS 新号 65 折/老号无需迁移 85 折 腾讯国际 55 折 开通简单",
+      "Url": "https://www.v2ex.com/t/1265307",
+      "Project": null,
+      "Snippet": "阿里云 7 折 腾讯云 7 折 华为云 7 折 阿里 CDN 3900U/P 腾讯 CDN 3900U/P 火山 CDN 3900U/P 谷歌云 GCP65 折 亚马逊云 AWS 新号 65 折/老号无需迁移 85 折 腾讯云国际 55 折 阿里云国际 65 折 华为云国际 65 折 AWS 全球节点 CDN 加速 1 折 Ai 模型低至 4 折 火山国际 7 折 TG 详聊：@Tiangua7"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T14:57:45Z",
+      "Title": "Rust 版本的 rpi 桌面端开始内测了",
+      "Url": "https://www.v2ex.com/t/1265306",
+      "Project": null,
+      "Snippet": "底层 Agent 到桌面客户端，全部采用 Rust 开发。UI 使用了 Zed 编辑器团队开发的 GPUI 框架，支持 macOS、Windows 和 Linux。 这次主要有几个亮点。 1️⃣ 继承 rpi 的扩展生态 2️⃣ 独立的原生桌面工作台 3️⃣ 移动互联，支持跨网漫游 4️⃣ 高性能，低资源占用 5. 完整的桌面插件和扩展 项目已开源，欢迎下载体验，也欢迎大家来提建议、找 Bug。 官网 文档 主仓库 桌面仓库 来个大图： ![workbench](https://assets.bigfisharc.cn/images/workrpi-desktop-intro/workbenc..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T14:55:23Z",
+      "Title": "第 6 个月开始盈利，一年后为什么还没回本？我开源了一个 IAP 商业模型",
+      "Url": "https://www.v2ex.com/t/1265305",
+      "Project": null,
+      "Snippet": "假设有个用户在 12 月底买了一年会员。做明年的投放预算时，这笔钱里有多少可以用来买量，又有多少得留给接下来 12 个月的推理账单？ 为了回答这个问题，我做了 [IAP Break-Even](https://github.com/Dot1226/iap-break-even)。它按月跟踪每批新增用户，算他们什么时候付费、续订和退款，每个月还要消耗多少 Token，再把订单、收入确认和现金流分开来看。 **我用一个虚构的 AI 订阅 App 跑了两次模拟。** 全年广告预算不变，只改基础单次安装成本（CPI）。 - **每次安装 1.50 美元**。从第 6 个月起，单月账单净利转正。到第 1..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T14:46:50Z",
+      "Title": "比起微信聊天记录，我现在更怕别人翻我的 ChatGPT",
+      "Url": "https://www.v2ex.com/t/1265304",
+      "Project": null,
+      "Snippet": "刚刚闲着没事翻了翻之前跟 ChatGPT 的聊天记录，越翻越觉得不对劲。 我发现我是真拿它不当外人啊。 大到自己有多少存款、家里发生了什么事，小到身体哪个地方长了个什么东西，有时候还得拍张照片给它看看。 这要是把所有聊天记录串起来，感觉能给我写一本自传了。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T14:43:40Z",
+      "Title": "外包创业新形态之 FDE，求助",
+      "Url": "https://www.v2ex.com/t/1265303",
+      "Project": null,
+      "Snippet": "我做了 3 年的外包业务。 全部都是独立开发+短时外援。 随着 AI 越来越牛逼。 已经不需要外援了，现在在郑州做 FDE。 实际这个也是外包，在客户眼里，但是我构造了一个概念叫做生态合作伙伴，并且打造了一个靠谱+技术牛逼+能够随时相应并为事情兜底的人设。 过程中遇到两个问题，需要得到 v 友协助： 1，获客问题。目前只要是我线下见过面的，95%都能拿的下单子。但是目前单量不大。主要获客不足 2，安全问题。客户担心自己公司沉淀的 Skill 及提示词泄露问题。当前还有比如 deepsheek 的 key 等。这个怎么处理合适？ 3，"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T14:42:47Z",
+      "Title": "AlgoRover：在 Codex / Claude Code 里用对话改交易策略、跑回测",
+      "Url": "https://www.v2ex.com/t/1265302",
+      "Project": null,
+      "Snippet": "我是 AlgoRover 团队成员。我们做了一个在 Codex、Claude Code、Cursor 里使用的免费量化插件，想找正在用 AI 写交易代码的人试用，主要看看从安装到第一次回测有哪些卡点。 它把行情数据、成交时机、手续费、滑点和报告这些回测环节做成本地工具，让 AI 调用。可以通过对话修改策略规则和参数，跑可复现回测，报告会列出数据来源、区间、成本和回撤。 比如： > 把这个策略改成 BTC 1 小时，算上手续费和滑点再回测，不要下单。 先说明几个边界： - 插件部分采用 Apache-2.0；Runtime 不开源，单独分发。 - 首次使用会下载几百 MB 的 Runtime，需..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T14:36:36Z",
+      "Title": "用 Codex 做了个小工具：排查 Claude Code / Codex CLI 升级后仍是旧版本",
+      "Url": "https://www.v2ex.com/t/1265301",
+      "Project": null,
+      "Snippet": "最近用 Codex 做了开源项目 **Agent CLI Maintenance**，帮助排查 Claude Code / Codex CLI **升级后仍运行旧版本**的问题。 ![Codex CLI 多版本冲突示例](https://i.imgur.com/JaGoCmS.png) ## 能做什么 - 找出多份安装，对比路径和版本，定位 PATH 冲突并验证更新。 ## 开发者集成 提供 Rust、TypeScript、Swift SDK 和 JSON 协议，方便开发者把 CLI 安装、版本与 PATH 检测能力集成到自己的应用。 [官网：免安装示例与 PATH 模拟器](https://..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T14:33:21Z",
+      "Title": "源头放货: 5 元 GPT | 全系 GPT/Claude/Gemini/Muse 成品&官充 🛒 memai.vip",
+      "Url": "https://www.v2ex.com/t/1265300",
+      "Project": null,
+      "Snippet": "- **4.83 元** 冲 **GPT Plus** —— **质保首登**，尝鲜爽歪歪 - **62 元** 拿 **GPT 独享** —— 到手 plus，**包封质保**稳主力 - **20 元** 囤 **Muse 310 亿** —— 满额成品，**七天质保**随便造 - **165 元** 官充 **Claude Pro** —— 保订阅，**有质保**省心用 - **85 元** 享 **Gemini Pro** —— 三月成品，**反重力号全现货** # **源头放货 · 自助秒发 👉 [memai.vip](https://memai.vip)**"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T14:29:07Z",
+      "Title": "淘宝上 1password 4 年订阅版靠谱不？",
+      "Url": "https://www.v2ex.com/t/1265299",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T14:26:27Z",
+      "Title": "[推广] 元启 AI，今天继续送鸡蛋！新号回帖送 $8 ，进群领 $10 。V 友们，试过我们的中转站了吗？怎么样？留下你的建议吧。",
+      "Url": "https://www.v2ex.com/t/1265298",
+      "Project": null,
+      "Snippet": "# [推广] 元启 AI 送鸡蛋啦：新号回帖送 $8，进群领 $10，用过的 V 友来说说感受 声明：本文由元启 AI（YQIAI）团队发布。元启 AI 是第三方 AI 大模型 API 聚合平台，不是任何模型厂商的官方渠道，与厂商没有代理或授权关系。 元启 AI（api.yqiai.ai）是一个 API 聚合平台：一个 Base URL 调用 Claude、GPT、Gemini、Grok 及国产模型，兼容 OpenAI 与 Anthropic 协议。截至 2026-12-16，站内共 40 个模型，覆盖 8 个家族，具体以站内 /models 页面为准。 # 今天的重点 1. 进售前 QQ 群..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T14:20:39Z",
+      "Title": "ReadFerry：一个通过 Chrome 浏览器管理 kindle 的网站",
+      "Url": "https://www.v2ex.com/t/1265297",
+      "Project": null,
+      "Snippet": "有时候 Amazon 的 sendtokindle 文件转换失败让人很抓狂，calibre 好用但是文件管理让我很难受。去网上在线转换效果有时候也并不好。 于是自己 vibe 了一个这个网页，通过 chrome 来管理 kindle，自带转换和修复功能，所有数据都在本地，不需要注册没有广告，Windows 系统的话只支持 2022 年以前的 kindle（不支持 MTP），Mac 系统所有 kindle 都支持，通过 USB 数据线连接，不需要 calibre 或者等待 amazon 的格式转换了。我自己是 Mac+Kindle scribe，感觉这样管理书比之前方便一些。 目前支持了绝大多数..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T14:12:59Z",
+      "Title": "ChatGPT 和 Codex 额度合并，有受益人吗？",
+      "Url": "https://www.v2ex.com/t/1265296",
+      "Project": null,
+      "Snippet": "看了一圈全是骂的，有没有觉得自己赚了的，出来说说怎么用的。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T14:12:55Z",
+      "Title": "有没有大佬了解谷歌我的支付怎么能弄成免税区的 我绑信用卡的时候填的是免税区 但是支付还是要缴税啊",
+      "Url": "https://www.v2ex.com/t/1265295",
+      "Project": null,
+      "Snippet": "如题 我想买谷歌那个 Ultra 200 美元的套餐 谷歌我的支付怎么能弄成免税区的，我绑信用卡的时候填的是免税区 但是支付还是要缴税啊 我绑卡的时候填的 市/区 Portland 州 Oregon 邮政编码 97205 怎么还是要收税呀？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T13:57:06Z",
+      "Title": "开源了一个防 AI Agent 把小样本临床预测验证集“刷烂”的建模框架 Hodos（附 60 秒 Colab 实演）",
+      "Url": "https://www.v2ex.com/t/1265294",
+      "Project": null,
+      "Snippet": "过去在做临床多模态预测（表格 + 影像）时，用 AutoML 和 Coding Agent 踩过两个很痛的坑： 1. 临床队列样本量太小（往往就两三百例二分类），按 Feldman & Hardt (ICML 2019) 的界，$m \\cdot n$ 比 ImageNet 小 10 万倍。让 Agent 盯着本地 CV 跑几十轮，验证集 AUC 涨得很漂亮，外部中心一测直接掉回原点； 2. 后期真要冲数据上限，又确实需要 PyTorch GPU / 3D 影像 / 多文件 `git worktree` 深度打磨，光靠固定模板根本磨不动，但放开手脚又容易出现 Agent 钻空子改分（比如之前 C..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T13:47:47Z",
+      "Title": "过好日子",
+      "Url": "https://www.v2ex.com/t/1265291",
+      "Project": null,
+      "Snippet": "# 我做了一个叫「过好日子」的网站：不讲大道理，打开就告诉你今天吃什么、走多少步、怎么把日子过顺 > 静态页面可离线使用，不用下载 App，不用注册登录，没有广告弹窗。 > 每天花 30 秒打开一次，把普通人最容易做散的「吃、动、睡、学、攒」稳稳托住。 > > **立即体验**：[https://lgl.btc-reborn.com/](https://lgl.btc-reborn.com/) --- ## 为什么我们收藏了 99 篇自律攻略，日子还是过得一团糟？ 你有没有过这样的时刻： - 中午 11:45，盯着外卖软件翻了 20 分钟，最后还是随手点了一份重油盖饭； - 去年体检报告上标着..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T13:24:38Z",
+      "Title": "AI 助力设计自建房",
+      "Url": "https://www.v2ex.com/t/1265290",
+      "Project": null,
+      "Snippet": "自建房两层半，砖混，面宽 12.3 米。施工图是现成的：带尺寸链的平面、逐樘编号的门窗表、剖面上的标高链。我想在开工前看到能转的三维模型，但没去用那些「上传户型图自动生成」的工具。 原因不复杂。这类工具拿一张图去猜墙和门窗，前提是你手里只有那一张图。我手里的信息好得多，尺寸标好了，门窗有编号，标高对得上。所以起点放在人读图：我读一遍，把尺寸、洞口、标高落成几份 JSON，后面建模全部由脚本按数据生成。 整条管线五步，每步能单独重跑。 1. 数据。house.json 放尺寸、洞口表、标高，interior.json 放室内，另有相机和镜头序列两份。加载时有一层校验，尺寸链对不上直接报错，不进建..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T13:20:25Z",
+      "Title": "很不错的系统",
+      "Url": "https://www.v2ex.com/t/1265289",
+      "Project": null,
+      "Snippet": "正在用啊 内置各种 AI agent 它直接可以操用电脑的 ～Wrok"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T13:02:34Z",
+      "Title": "GPT Astra 上线,欢迎 V 友来这里为自己账号充值订阅",
+      "Url": "https://www.v2ex.com/t/1265286",
+      "Project": null,
+      "Snippet": "定价(每月): Plus 150 Pro $100 700 Pro $200 1220 可联系绿色软件:bG9ja2VyLTA="
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T12:57:46Z",
+      "Title": "我账号没通过认证😂，Google play 上架计划后延了",
+      "Url": "https://www.v2ex.com/t/1265285",
+      "Project": null,
+      "Snippet": "我自己的账号没通过认证，我再想想别的办法，找亲友试试"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T12:41:57Z",
+      "Title": "我发现我自己看不起工人和外卖员，或者说害怕成为他们。",
+      "Url": "https://www.v2ex.com/t/1265284",
+      "Project": null,
+      "Snippet": "我一直以为我自己能平等待人，直到今天我发现我自己看不起工人和外卖员，或者说我想逃离那个标签。 作为一个农村长大的人，我对农村没有半分留恋，一心想留在城市里，和初中辍学的那些同学们早就断了联系，偶尔会听家里人说某某某在 BYD 厂里上班一个月多少钱之类的。 我以为我能靠计算机在城市混碗饭吃，若干年后可以在省会城市有个容身之所，相比在厂里流水线上班算是个“体面”的工作，我不知道“体面”这个概念是怎么来的，但我一想到“外卖员”和“工人”我就觉得丢人。 我明白他们一点都不可耻，他们自立更生靠自己的双手赚钱养活自己和家人，多么光荣，一点都不可耻，但我非常害怕成为他们，尤其是在这个失业的节点，如果明年再找..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T12:33:29Z",
+      "Title": "手机 root 之后，怎么设置成软路由？",
+      "Url": "https://www.v2ex.com/t/1265283",
+      "Project": null,
+      "Snippet": "问 AI 说，把手机 root 之后，刷机 pixelOS 这种系统后，可以把手机设置成软路由，开放 WiFi 热点，可以带其他设备一起飞。 这样出门在外上网，就不用每个设备都装 VPN 软件了，主要是在外面给安卓平板上网用的，不至于被内置反诈软件上报了 请教大佬,AI 推荐的这个设置方式可行吗？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T12:32:06Z",
+      "Title": "CoolRun 升级！效率提升，Mac 监控 金价 剪切板 备忘录 日历等功能优化,可以试试看好不好用",
+      "Url": "https://www.v2ex.com/t/1265282",
+      "Project": null,
+      "Snippet": "## 项目简介 **CoolRun** 是一款基于 SwiftUI + AppKit 开发的原生 macOS 菜单栏效率工具，默认常驻右上角状态栏、不占用 Dock 空间，将日常高频使用的轻量功能收敛在一个可固定悬浮窗中。 [![CoolRun 宣传片封面](https://coolrun-promo-video.app.workbuddy.host/poster.jpg?sharecode=T6YWSB47FV)](https://coolrun-promo-video.app.workbuddy.host/?sharecode=T6YWSB47FV) > 在线观看 34s 演示视频（108..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T12:25:17Z",
+      "Title": "又搞了一个域名 json5.cn",
+      "Url": "https://www.v2ex.com/t/1265281",
+      "Project": null,
+      "Snippet": "用了 100RMB 的 deepseek 造了一个车轮。 看了那么多 json 格式化，这次重点加了 多标签。 https://i.imgur.com/2nfFveu.png"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T12:24:44Z",
+      "Title": "用 AI 写完代码后，大家会让 AI 顺手把单元测试也补上吗？",
+      "Url": "https://www.v2ex.com/t/1265280",
+      "Project": null,
+      "Snippet": "看不少人在吐槽现在 AI 写代码太快，质量把控和测试是个问题。我自己的习惯是，小功能就手动跑一遍没报错直接过，稍微复杂点的才会让 AI 顺手写个单测。好奇大家现在都怎么处理？是强制让 AI 必须配单测，还是基本靠肉眼看 +手动测呢？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T12:17:18Z",
+      "Title": "有什么美食发现的应用推荐？大众点评除外",
+      "Url": "https://www.v2ex.com/t/1265279",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T12:13:02Z",
+      "Title": "MacOS27.3，还有解锁地图、天气全部功能的方法吗？",
+      "Url": "https://www.v2ex.com/t/1265277",
+      "Project": null,
+      "Snippet": "试了全局、路由器 Country Code、改定位，地图打开还是用高德，还有办法吗"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T12:08:34Z",
+      "Title": "各位大佬，帮忙看看我的 codex 出啥问题了？",
+      "Url": "https://www.v2ex.com/t/1265276",
+      "Project": null,
+      "Snippet": "自用 pro 账号。昨天还好好的，丝滑的很。今天只要提问，就报： 服务器繁忙，正在重新连接 /5 Selected model is at capacity. Please try a different model. 这是什么情况？怎么解？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T10:51:25Z",
+      "Title": "gpt 6.3 又降智了",
+      "Url": "https://www.v2ex.com/t/1265264",
+      "Project": null,
+      "Snippet": "昨天中午 12 月 15 日 使用,惊为天人, 谁说 ai 一本正经的说废话. 谁说 ai 不能当老师. 这也太强了. 今天中午测试,纯垃圾路人. 我问了 ai 几个问题, 1 为什么离心泵关闭输出端 反而功率会降低. 阻力越大功率负载应该越大才对 2 为什么减速机减速需要输入端 固定端 输出端, 为什么液力变矩器不用固定端. 3 期货市场允许没有交割能力的单位进行交易, 有没有风险.有什么好处 昨天的 ai 给我用文本直接绘图,讲解的非常明白 今天中午的 ai 回答的结果和 deepseek 基本大同小异."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T09:47:54Z",
+      "Title": "贪便宜买了 command code, 用起来真是慢啊",
+      "Url": "https://www.v2ex.com/t/1265249",
+      "Project": null,
+      "Snippet": "买的 goat 套餐，显示 10 美元可以用 100 美元额度的 deepseek-flash,还觉得挺划算的 没想到缓存命中率比 deepseek 官方的差就算了，速度更是慢的一匹，我还是用还是 fast 的那个 deepseek-flash，tps 只有 20 左右"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T09:41:05Z",
+      "Title": "AI 的刀快不快",
+      "Url": "https://www.v2ex.com/t/1265247",
+      "Project": null,
+      "Snippet": "近一年 V 站全是讨论 AI 了，AI 收割的越来越快了，程序员干不了了各位准备去干啥， 35+AI debuff 叠满了 哈哈 会不会最后铁人三项 走起来"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T09:28:33Z",
+      "Title": "[开源] Kong-Htop Starter：Hugo Module + GitHub Actions 一键博客模板，带本地搜索、热力图和 3D 蜘蛛桌宠",
+      "Url": "https://www.v2ex.com/t/1265241",
+      "Project": null,
+      "Snippet": "![](https://cdn.jsdelivr.net/gh/yezihack/assets/b/showcase-mockup.png) 之前写了个基于 Poison 深度改造的 Hugo 主题 [Kong-Htop](https://github.com/yezihack/kong-htop)，结果发现不少朋友想搭博客时，卡在 `git submodule`、本地装环境、或者部署到 ` .github.io/blog/` 子路径时静态资源 404 这些琐事上。 干脆整理了一个官方一键模板仓库 **Kong-Htop Starter**，主打在 GitHub 网页上点 3 下就能上线，不需..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T08:49:14Z",
+      "Title": "生成 3D 配合扩散模型做视频才是正解",
+      "Url": "https://www.v2ex.com/t/1265225",
+      "Project": null,
+      "Snippet": "Astra-6.3 这种 3D 能力，其实配合视频扩散模型结合才是正解。 纯 3D 实现处理光影，景深什么还是不够真实。而扩散模型的物理规律不行。 生成 3D 的白模，配合扩散模型表现会好很多。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-16T08:44:05Z",
+      "Title": "借助 Agent，现在同步 dotfiles 太方便了",
+      "Url": "https://www.v2ex.com/t/1265223",
+      "Project": null,
+      "Snippet": "之前同步 dotfiles 不管采用怎样的方法，如 [bare repo](https://www.ackama.com/articles/the-best-way-to-store-your-dotfiles-a-bare-git-repository-explained/)，遇到处理不同设备间冲突时，总是觉得很棘手。 现在当然还是用 git 仓库管理，但可以让 Agent 帮忙同步更新，人只需 review 下即可，再也不用手动解决冲突了..."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "source": "Lobsters",
+  "since": "2026-12-15T21:05:24.6867940+00:00",
+  "until": "2026-12-16T21:12:12.4788990+00:00",
+  "fetchedUtc": "2026-12-16T21:17:25.2452640+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Lobsters",
+      "TimeUtc": "2026-12-16T12:11:31Z",
+      "Title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms [10]",
+      "Url": "https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic",
+      "Project": "https://hexagonmath.org/pdf/2612.02490v1",
+      "Snippet": "The algorithm still has galactic constants, but unlike the previous \"subexponential\" ECDL which was ever so barely sub-exponential, this finding is an actual L[1/2] subexponential algorithm. However the algorithm is claimed to be deterministic, so speedups could be possible with smart randomisation ..."
+    },
+    {
+      "Source": "Lobsters",
+      "TimeUtc": "2026-12-15T22:52:29Z",
+      "Title": "modus: bare metal lisp for sovereign computing in the infinite zero-day future [1]",
+      "Url": "https://lobste.rs/s/nzfy9w/modus_bare_metal_lisp_for_sovereign",
+      "Project": "https://modus-lisp.github.io/",
+      "Snippet": "A self-hosting Common Lisp that boots on bare metal — directly on hardware or in QEMU, into a Lisp REPL with networking, SSH and cryptography and no OS underneath — and runs hosted on Linux, Windows and macOS as an SBCL-compatible modus command. Its compiler targets a portable virtual machine (MVM) ..."
+    },
+    {
+      "Source": "Lobsters",
+      "TimeUtc": "2026-12-15T22:02:29Z",
+      "Title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI [5]",
+      "Url": "https://lobste.rs/s/wpcr2x/it_s_not_wasted_data_difference_training",
+      "Project": "https://www.namtao.com/it-s-not-wasted-data",
+      "Snippet": "Also available in video/audio form: https://www.youtube.com/watch?v=pqiZhn0zp0c"
+    }
+  ]
+}

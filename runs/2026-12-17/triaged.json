@@ -1,0 +1,607 @@
+{
+  "triagedUtc": "2026-12-16T21:24:13.0060500+00:00",
+  "mergedUtc": "2026-12-16T21:17:42.2217570+00:00",
+  "mode": "llm",
+  "agent": "agy",
+  "poolBeforeCap": 391,
+  "droppedBarePrereleases": 2,
+  "inputCount": 391,
+  "validCount": 391,
+  "fallbackCount": 0,
+  "chunksTotal": 14,
+  "callsMade": 14,
+  "chunksBisected": 0,
+  "chunksFailed": 0,
+  "calls": [
+    {
+      "n": 1,
+      "items": 30,
+      "sec": 27.1,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 2,
+      "items": 27,
+      "sec": 23.3,
+      "exit": 0,
+      "valid": 27,
+      "ok": true
+    },
+    {
+      "n": 3,
+      "items": 30,
+      "sec": 25.6,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 4,
+      "items": 30,
+      "sec": 27.6,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 5,
+      "items": 29,
+      "sec": 29.0,
+      "exit": 0,
+      "valid": 29,
+      "ok": true
+    },
+    {
+      "n": 6,
+      "items": 30,
+      "sec": 25.8,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 7,
+      "items": 28,
+      "sec": 35.8,
+      "exit": 0,
+      "valid": 28,
+      "ok": true
+    },
+    {
+      "n": 8,
+      "items": 25,
+      "sec": 22.9,
+      "exit": 0,
+      "valid": 25,
+      "ok": true
+    },
+    {
+      "n": 9,
+      "items": 26,
+      "sec": 25.7,
+      "exit": 0,
+      "valid": 26,
+      "ok": true
+    },
+    {
+      "n": 10,
+      "items": 31,
+      "sec": 26.4,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 11,
+      "items": 31,
+      "sec": 25.7,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 12,
+      "items": 27,
+      "sec": 35.6,
+      "exit": 0,
+      "valid": 27,
+      "ok": true
+    },
+    {
+      "n": 13,
+      "items": 31,
+      "sec": 27.3,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 14,
+      "items": 16,
+      "sec": 20.0,
+      "exit": 0,
+      "valid": 16,
+      "ok": true
+    }
+  ],
+  "top": [
+    {
+      "Id": "T014",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Major Claude Code release adding MCP server event subscriptions and built-in Claude Platform.",
+      "Entities": [
+        "Claude Code",
+        "MCP"
+      ],
+      "Key": "gh-rel:anthropics/claude-code@v2.1.349",
+      "TimeUtc": "2026-12-16T18:15:07Z",
+      "Title": "[Claude Code Releases] v2.1.349",
+      "Snippet": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessi...",
+      "Url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "Project": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": true,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T127",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Real Go coding benchmark showing 87.6% solve rate at 8-30x lower cost",
+      "Entities": [
+        "DeepSeek V4.1 Flash",
+        "Claude Sonnet 5.5",
+        "GPT-6 Astra"
+      ],
+      "Key": "requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "TimeUtc": "2026-12-16T16:53:55Z",
+      "Title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark [182]",
+      "Snippet": "Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4，每解决一个任务成本 $0.13，排在其前的三款模型成本高 7.7x 到 30x。 🔗 阅读原文 via AIHOT · https://aihot.news/items/pipqitd25lumq17n3pn8wi2rk",
+      "Url": "https://news.ycombinator.com/item?id=50922254",
+      "Project": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "Sources": [
+        "Feeds",
+        "HN Broad"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T374",
+      "Track": "tool",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Open-source Claude Code harness with PreToolUse verification guards.",
+      "Entities": [
+        "Werk",
+        "Claude Code"
+      ],
+      "Key": "gh:werk-dev/werk",
+      "TimeUtc": "2026-12-16T17:57:34Z",
+      "Title": "I built Werk v1.0 (open source): file-based stages, script-backed checks, and a PreToolUse guard so Claude Code can't self-certify unfinished work [r/ClaudeAI 1]",
+      "Snippet": "I kept running into a specific failure mode with Claude Code: it finishes a feature, writes a confident summary, and either skipped a check, overwrote a previous draft, or lost track of state after compaction. So I built Werk (MIT, Python 3.9+, zero dependencies) and just tagged v1.0.0. What it adds to a repo or empty folder: \\- Numbered stages with \\`CONTEXT.md\\` contracts (\\`...",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ymg0wj/",
+      "Project": "https://github.com/werk-dev/werk",
+      "Sources": [
+        "HN",
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T390",
+      "Track": "research",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Paper with code on offline agent skill refinement from traces.",
+      "Entities": [
+        "SkillRefiner"
+      ],
+      "Key": "gh:openhands/skillrefiner",
+      "TimeUtc": "2026-12-16T00:00:00Z",
+      "Title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "Snippet": "",
+      "Url": "https://huggingface.co/papers/2612.22969",
+      "Project": "https://github.com/OpenHands/SkillRefiner",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T332",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Proposed US SAFE AI Act imposes permanent liability on open-weight model creators.",
+      "Entities": [
+        "SAFE AI Act"
+      ],
+      "Key": "reddit:1ym7vtm",
+      "TimeUtc": "2026-12-16T11:57:03Z",
+      "Title": "New US bill plans to hold open weight developers permanently liable for any damages committed with the models, even if fine-tuned [r/LocalLLaMA 826]",
+      "Snippet": ">The U.S. SAFE AI Act is a de facto ban on open-weight AI models. The original creator stays fully responsible for damages, even for unintended harm caused by a third party's fine-tuning. The bill explicitly prohibits excluding this liability by contract. Since released weights cannot be recalled, they legally \"remain deployed\" permanently, keeping the developer under continuou...",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1ym7vtm/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 1
+    },
+    {
+      "Id": "T065",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Empirical migration postmortem with exact prompt, tool-call, token, and production metrics.",
+      "Entities": [
+        "Gemini Neon"
+      ],
+      "Key": "getcoai.com/article/migrating-wordpress-to-typescript-cloud-run-gemini-neon",
+      "TimeUtc": "2026-12-16T08:23:02Z",
+      "Title": "We Replaced WordPress with 9,300 Lines of TS in ~10 Hours with Gemini Neon [r/GoogleGeminiAI 1]",
+      "Snippet": "128 prompts, 649 tool calls, 8M uncached tokens, 1,821 migrated posts, and the production landmines we caught before DNS cutover. Full Post",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ym4lhm/",
+      "Project": "https://getcoai.com/article/migrating-wordpress-to-typescript-cloud-run-gemini-neon",
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T158",
+      "Track": "tool",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Tool enabling human takeover of stuck headless browser agents.",
+      "Entities": [
+        "Chrome"
+      ],
+      "Key": "gh:screenleap/screenleap-agent",
+      "TimeUtc": "2026-12-16T21:00:07Z",
+      "Title": "Show HN: Take over your agent's headless Chrome when it gets stuck",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50926040",
+      "Project": "https://github.com/Screenleap/screenleap-agent",
+      "Sources": [
+        "Show HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T139",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "New /ship command automates commits, PRs, and 7-day CI follow-up",
+      "Entities": [
+        "Claude Code",
+        "Anthropic"
+      ],
+      "Key": "x.com/adocomplete/status/2133275980990914957",
+      "TimeUtc": "2026-12-16T19:00:02Z",
+      "Title": "[AIHOT] Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天",
+      "Snippet": "Anthropic 开发者关系团队 Ado Kukic 演示 Claude Code 的新命令 /ship：改动完成后输入 /ship，Claude 会自动提交、创建 PR 并进行审查。之后最长七天内持续跟进，修复红掉的检查、解决冲突并回复审阅者，用户只需按下合并。 🔗 阅读原文 via AIHOT · https://aihot.news/items/tepa6oak2kf41it4hgeo3zr4y",
+      "Url": "https://x.com/adocomplete/status/2133275980990914957",
+      "Project": "https://x.com/adocomplete/status/2133275980990914957",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 0
+    },
+    {
+      "Id": "T103",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Hands-on writeup using Fly Sprites 2.0 for sandboxed agent code execution.",
+      "Entities": [
+        "Fly Sprites",
+        "Datasette"
+      ],
+      "Key": "simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "TimeUtc": "2026-12-15T23:54:07Z",
+      "Title": "[Simon Willison Weblog] Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "Snippet": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arb...",
+      "Url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "Project": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T348",
+      "Track": "tool",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Open-source hybrid-model coding agent cutting Claude Code costs 58%.",
+      "Entities": [
+        "V.A.B.S",
+        "Claude Code"
+      ],
+      "Key": "gh:bsimone0/vabs",
+      "TimeUtc": "2026-12-16T20:03:05Z",
+      "Title": "V.A.B.S: a terminal coding agent where Claude Code is only the brain and free models do the grunt work. Measured on 8 tasks: 58% cheaper than my real Claude Code setup at about the same speed (GPL-3.0, Linux/macOS/Windows) [r/ClaudeAI 1]",
+      "Snippet": "[removed]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ymj5p8/",
+      "Project": "https://github.com/bsimone0/vabs",
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T235",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Perplexity open-sources Hydra 1 Flash weights, standalone harness, and research paper.",
+      "Entities": [
+        "Perplexity",
+        "Hydra 1 Flash"
+      ],
+      "Key": "x.com/perplexity_ai/status/2133248617842622697",
+      "TimeUtc": "2026-12-16T17:11:18Z",
+      "Title": "[AIHOT] Perplexity 开放 Hydra 1 Flash 模型权重并发布论文",
+      "Snippet": "Perplexity 宣布 Hydra 1 Flash 模型权重与独立 harness 现已开放，论文 PDF 发布在 r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf。权重托管于 Hugging Face 的 perplexity-ai/hydra-1-flash 仓库，代码位于 GitHub 的 perplexityai/hydra 仓库。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wq2dn5mf6u18g5c40xl5dmv4k",
+      "Url": "https://x.com/perplexity_ai/status/2133248617842622697",
+      "Project": "https://x.com/perplexity_ai/status/2133248617842622697",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 0
+    },
+    {
+      "Id": "T213",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Detailed teardown of Meta Muse agent architecture, hidden rules, and system prompt.",
+      "Entities": [
+        "Meta Muse"
+      ],
+      "Key": "reddit:1ym9epj",
+      "TimeUtc": "2026-12-16T13:18:18Z",
+      "Title": "Inside Meta's new AI agent (Muse): written rules hiding location tracking, 30-min E2EE Messenger sync, fbclid ad lock-in (skips competing stores), silent bot-check handling, and regional rules [exact quotes + grep checks] [r/LocalLLaMA 143]",
+      "Snippet": "Meta's new AI agent, Muse (internally codenamed `hatch`/`jarvis`), gives every user a persistent Linux VM with a shell, Chromium browser, and connectors for messages, email, finances, calendar, and smart-home devices. Its system prompt, skills, and connector docs are plain markdown/YAML files sitting on that VM — and the agent shell runs as `root (uid=0)`, so with a bit of pers...",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1ym9epj/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 1
+    }
+  ],
+  "crossSourceEntities": [
+    {
+      "entity": "claude code",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "reddit",
+        "trendshift",
+        "v2ex"
+      ],
+      "platformCount": 6
+    },
+    {
+      "entity": "codex",
+      "platforms": [
+        "hn",
+        "juejin",
+        "trendshift",
+        "v2ex",
+        "youtube"
+      ],
+      "platformCount": 5
+    },
+    {
+      "entity": "mcp",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "reddit",
+        "trendshift"
+      ],
+      "platformCount": 5
+    },
+    {
+      "entity": "openai",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "juejin",
+        "trendshift"
+      ],
+      "platformCount": 5
+    },
+    {
+      "entity": "claude",
+      "platforms": [
+        "feeds",
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "deepseek",
+      "platforms": [
+        "feeds",
+        "juejin",
+        "trendshift"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "deepseek harness",
+      "platforms": [
+        "juejin",
+        "trendshift",
+        "v2ex"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "deepseek v4.1 flash",
+      "platforms": [
+        "feeds",
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "gemini",
+      "platforms": [
+        "feeds",
+        "reddit",
+        "v2ex"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "skydive",
+      "platforms": [
+        "feeds",
+        "hn",
+        "juejin"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "anthropic",
+      "platforms": [
+        "feeds",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "artificial analysis",
+      "platforms": [
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "chatgpt",
+      "platforms": [
+        "feeds",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "claude sonnet 5.5",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "codex cli",
+      "platforms": [
+        "v2ex",
+        "youtube"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "gemini live 1",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "gemini live duplex 1",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "google",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "gpt-6 astra",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "gpt-6.3 astra",
+      "platforms": [
+        "feeds",
+        "juejin"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "langgraph",
+      "platforms": [
+        "juejin",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "openai skydive",
+      "platforms": [
+        "hn",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "opensky",
+      "platforms": [
+        "hn",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "werk",
+      "platforms": [
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 2
+    }
+  ],
+  "suspiciousInstructions": []
+}

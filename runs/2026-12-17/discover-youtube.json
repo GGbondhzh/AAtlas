@@ -1,0 +1,67 @@
+{
+  "source": "YouTube",
+  "since": "2026-12-15T21:05:24.6867940+00:00",
+  "until": "2026-12-16T21:12:12.4788990+00:00",
+  "fetchedUtc": "2026-12-16T21:17:24.1485330+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-16T20:34:43Z",
+      "Title": "You Can Learn Self-Improving AI Agents In 21 Min | Memory, Skills, Code, Model, Eval (Sean‘s AI Stories)",
+      "Url": "https://www.youtube.com/watch?v=Tx5XOjJhdQ8",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-16T18:00:34Z",
+      "Title": "Best AI Agent Skills: Do GitHub Stars Mean Safe? (Caretta SHOW)",
+      "Url": "https://www.youtube.com/watch?v=gKVW_HkQ-wA",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-16T10:54:07Z",
+      "Title": "Dreamina MCP CLI + Codex: How I Built a One-Person AI Marketing Team (Alex Nord Ai)",
+      "Url": "https://www.youtube.com/watch?v=Y6yLJDtaoPI",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-16T10:49:43Z",
+      "Title": "Claude Code's Product Lead just open-sourced his Factory setup! (AICodeKing)",
+      "Url": "https://www.youtube.com/watch?v=ZI-ptTg3tDE",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-16T05:22:17Z",
+      "Title": "How to Connect Claude to Salesforce MCP Server (New Process, Step by Step) (Salesforce Geek)",
+      "Url": "https://www.youtube.com/watch?v=4c5zjomjI0w",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-16T02:00:15Z",
+      "Title": "Codex CLI Just Got A MASSIVE Upgrade! 🤯 (Julian Goldie SEO)",
+      "Url": "https://www.youtube.com/watch?v=tgKBHAcrdeo",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-16T01:21:49Z",
+      "Title": "Codex CLI 0.178.0: /goal, /persistent and Tab Steering, Explained (Elite Automation)",
+      "Url": "https://www.youtube.com/watch?v=1TS2JvDgqEk",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-15T21:05:50Z",
+      "Title": "Use Codex with AWS MCP Server & Agent Skills (AWS Developers)",
+      "Url": "https://www.youtube.com/watch?v=5GwupnWdR_w",
+      "Project": null
+    }
+  ]
+}

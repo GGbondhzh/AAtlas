@@ -1,0 +1,179 @@
+{
+  "source": "HN",
+  "since": "2026-12-15T21:05:24.6867940+00:00",
+  "until": "2026-12-16T21:12:12.4788990+00:00",
+  "fetchedUtc": "2026-12-16T21:12:43.2786480+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T20:28:33Z",
+      "Title": "Show HN: Pittari – open-source and transparent data brokering service [3]",
+      "Url": "https://news.ycombinator.com/item?id=50925598",
+      "Project": "https://github.com/pittari-hq/pittari"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T19:01:09Z",
+      "Title": "Show HN: A relief map you can pour water on [33]",
+      "Url": "https://news.ycombinator.com/item?id=50924255",
+      "Project": "https://tactile.earth/cloudburst/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T18:55:04Z",
+      "Title": "No voice model won. Loop engineering did [4]",
+      "Url": "https://news.ycombinator.com/item?id=50924144",
+      "Project": "https://sentanis.ai/blog/fnol-voice-agent-benchmarks"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T17:55:10Z",
+      "Title": "How HN: Werk, file-based stages, script checks, and guardrails for coding agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50923179",
+      "Project": "https://github.com/werk-dev/werk"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T17:47:43Z",
+      "Title": "Show HN: A WebAssembly JPEG XL encoder that makes smaller files than libjxl [3]",
+      "Url": "https://news.ycombinator.com/item?id=50923050",
+      "Project": "https://github.com/jackskip22/rapier-jxl"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T17:37:39Z",
+      "Title": "Oracle24Shell: A 24-year-old pre-auth RCE in Oracle Database's default config [3]",
+      "Url": "https://news.ycombinator.com/item?id=50922888",
+      "Project": "https://xint.io/blog/oracle24shell-remote-code-execution"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T17:14:12Z",
+      "Title": "PQC readiness for most of us is pretty boring [4]",
+      "Url": "https://news.ycombinator.com/item?id=50922536",
+      "Project": "https://www.subimage.io/blog/pqc-code-red-inventory"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T16:39:11Z",
+      "Title": "Show HN: Agentenv – Manage multiple Claude and Codex logins across projects [3]",
+      "Url": "https://news.ycombinator.com/item?id=50922026",
+      "Project": "https://github.com/UseHandoff/agentenv"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T16:28:39Z",
+      "Title": "Subtraction and Context Entropy in Agent Loops [3]",
+      "Url": "https://news.ycombinator.com/item?id=50921889",
+      "Project": "https://www.digetiers.com/en/insights/blog/helpful-forgetting-ai-agents-context"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T16:01:11Z",
+      "Title": "Show HN: Relay – Open-source Postman/Bruno alternative for Mac written in Swift [3]",
+      "Url": "https://news.ycombinator.com/item?id=50921514",
+      "Project": "https://relayhttp.com"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T15:56:47Z",
+      "Title": "AI in Banking Faces a Tipping Point on Agent Access [3]",
+      "Url": "https://news.ycombinator.com/item?id=50921453",
+      "Project": "https://spectrum.ieee.org/agentic-ai-in-banking-finance"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T15:26:50Z",
+      "Title": "Show HN: Helio – Low-latency game/desktop streaming over post-quantum WireGuard [4]",
+      "Url": "https://news.ycombinator.com/item?id=50921022",
+      "Project": "https://helio.mihaicristian.dev/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T15:20:54Z",
+      "Title": "Show HN: Megareviewer – Code Review Harness [3]",
+      "Url": "https://news.ycombinator.com/item?id=50920936",
+      "Project": "https://github.com/markdorofeev/megareviewer"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T14:55:38Z",
+      "Title": "How much of GitHub's most popular code is written with AI? (Dec 2026) [3]",
+      "Url": "https://news.ycombinator.com/item?id=50920568",
+      "Project": "https://github.com/davru/is-this-repo-vibecoded/tree/main/research/2026-12-popular-repos"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T14:39:17Z",
+      "Title": "OpenAI's Jalapeño posts up to 17x Vera Rubin's efficiency in agentic test [10]",
+      "Url": "https://news.ycombinator.com/item?id=50920299",
+      "Project": "https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T14:14:55Z",
+      "Title": "IBM HashiCorp Breach: HCP Terraform Outage Hits Day Five+ [3]",
+      "Url": "https://news.ycombinator.com/item?id=50919969",
+      "Project": "https://www.cybrsecmedia.com/ibms-hashicorp-locks-cloud-customers-out-for-fifth-day-after-breach/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T13:44:13Z",
+      "Title": "Show HN: stift – a pencil for collaborating with your agent on your codebase [5]",
+      "Url": "https://news.ycombinator.com/item?id=50919552",
+      "Project": "https://www.stift.ink/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T12:26:23Z",
+      "Title": "Show HN: Starling murmuration simulator that follows your local time and weather [4]",
+      "Url": "https://news.ycombinator.com/item?id=50918600",
+      "Project": "https://murmuration.watch/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T12:08:14Z",
+      "Title": "Spacedive – Skydive for the EU [3]",
+      "Url": "https://news.ycombinator.com/item?id=50918410",
+      "Project": "https://github.com/terencela/spacedive"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T09:37:40Z",
+      "Title": "Tricking offensive AI agents into wasting time playing video games slows attacks [4]",
+      "Url": "https://news.ycombinator.com/item?id=50917034",
+      "Project": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T09:15:56Z",
+      "Title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index [113]",
+      "Url": "https://news.ycombinator.com/item?id=50916885",
+      "Project": "https://twitter.com/ArtificialAnlys/status/2133008110524805444"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T04:54:24Z",
+      "Title": "The Superpowers plugin is probably making your AI coding agent worse [5]",
+      "Url": "https://news.ycombinator.com/item?id=50915073",
+      "Project": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-16T02:55:05Z",
+      "Title": "Business Rules with Coding Agents/Agents in General [7]",
+      "Url": "https://news.ycombinator.com/item?id=50914214",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-15T22:37:59Z",
+      "Title": "Even AI agents get distracted by video games, study finds [3]",
+      "Url": "https://news.ycombinator.com/item?id=50911831",
+      "Project": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong"
+    }
+  ]
+}

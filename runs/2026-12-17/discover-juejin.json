@@ -1,0 +1,151 @@
+{
+  "source": "Juejin",
+  "since": "2026-12-15T21:05:24.6867940+00:00",
+  "until": "2026-12-16T21:12:12.4788990+00:00",
+  "fetchedUtc": "2026-12-16T21:17:40.8481530+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "为什么全网都在刷 GPT-6.3 Astra？3 倍额度、成本降九成，我拿 Codex 实测了 4 场硬仗！ (蝎子莱莱爱打怪) [Juejin #1]",
+      "Url": "https://juejin.cn/post/7717966830875017266",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "GPT-6.3 Astra 深度实测：看了 10 个社区作品，做了 8 个实验，最后用它给自己剪了一期评测视频 (王若风) [Juejin #2]",
+      "Url": "https://juejin.cn/post/7718358221707460635",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "OpenAI 刚发布的 Skydive 是什么：用法、限制和优缺点一次讲清 (蝎子莱莱爱打怪) [Juejin #3]",
+      "Url": "https://juejin.cn/post/7719435503519891471",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "错题本系列1 ——做了二十年 ERP， 我给高三孩子写了个 AI 错题工具 (仙人抚我顶) [Juejin #4]",
+      "Url": "https://juejin.cn/post/7717591358976229419",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "AI 都快把软件做成白菜价了，为什么还有人愿意花钱买软件？ (苍何) [Juejin #5]",
+      "Url": "https://juejin.cn/post/7718388156839968819",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "Mac电脑 Orca 使用入门教程｜接入 DeepSeek Harness（DSH） (程序员Oak) [Juejin #6]",
+      "Url": "https://juejin.cn/post/7718256356805279784",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "3 分钟看懂 DeepSeek 1214：昇腾混训、耗时减半，但差距也确实存在 (蝎子莱莱爱打怪) [Juejin #7]",
+      "Url": "https://juejin.cn/post/7719089686044246050",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "微软开源神器 Skill Recorder：一款能将屏幕操作录制成AI Skill的桌面应用 (狂师) [Juejin #8]",
+      "Url": "https://juejin.cn/post/7717190033090379786",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "谷歌Gemini网页打开不了提示Can't use Gemini with this account |解决Gemini显示出了点问题稍后再试（亲测成功） (Mac的实验室) [Juejin #9]",
+      "Url": "https://juejin.cn/post/7718018167830282274",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "47.8K Star 开源 AI 网关 Magpie 实测：多号 Free 额度池化、智能路由与云服务器部署全指南 (蝎子莱莱爱打怪) [Juejin #10]",
+      "Url": "https://juejin.cn/post/7717714933547712546",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "【AI炼丹】我是炼丹师萧炎，掘金掉下来一个钢镚，都要姓萧的 (小酒星小杜) [Juejin #11]",
+      "Url": "https://juejin.cn/post/7717597612393103403",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "【GPT-6.3 实战】半夜开持续模式写 3D 游戏，睡醒看到翻倍账单和塑料手感我人麻了😭（附 12 款爆款复现） (小酒星小杜) [Juejin #12]",
+      "Url": "https://juejin.cn/post/7719467001668091939",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "DSH+LLM Wiki 个人知识库应用开发实战（三）——DeepSeek Harness 开发 LLM Wiki 应用插件（应用篇） (大模型真好玩) [Juejin #13]",
+      "Url": "https://juejin.cn/post/7717213995717165098",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "长会话防降智实战：Claude Code、Codex 与 Antigravity 的纠偏、回退、压缩与分叉 (ZzT) [Juejin #14]",
+      "Url": "https://juejin.cn/post/7718018167830429730",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "Anthropic 的工程师如何把想法做成 AI 智能体 (掘金安东尼) [Juejin #15]",
+      "Url": "https://juejin.cn/post/7717897013388525577",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "做了三年在线文档，我发现90%的企业都卡在「格式兼容」这一关 (徐小夕) [Juejin #16]",
+      "Url": "https://juejin.cn/post/7717591823287992355",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "Orca是什么，又不是什么 (程序员Oak) [Juejin #17]",
+      "Url": "https://juejin.cn/post/7718062430715445288",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "同样的话别反复教 AI：重复流程做成 Skill，外部工具接 MCP (ZzT) [Juejin #18]",
+      "Url": "https://juejin.cn/post/7718256904188182538",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "LangGraph 多智能体链路追踪：一次配置，全链路可观测 (栈回) [Juejin #19]",
+      "Url": "https://juejin.cn/post/7717837542981419062",
+      "Project": null
+    },
+    {
+      "Source": "Juejin",
+      "TimeUtc": "2026-12-16T21:12:12Z",
+      "Title": "阿里 Qwen 把声音也写成了代码:Qwen-SVG 的 C-DCT拆解,用 100 行把一段正弦波存成文本又原样还原 (海螺_AIHCC) [Juejin #20]",
+      "Url": "https://juejin.cn/post/7718607495048757283",
+      "Project": null
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{"url":"https://github.com/anthropics/claude-code/releases/tag/v2.1.349","source":"Feeds","status":"read","note":"selected: fixes closed-lid MacBook resending long request and draining usage overnight; release notes only, not tested locally"}
+{"url":"https://code.claude.com/docs/en/model-config","source":"WebSearch","status":"read","note":"official: auto-compact default 400K on native 1M models since 2.1.334, compacts near 367K; exceptions listed"}
+{"url":"https://github.com/anthropics/claude-code/issues/113413","source":"WebSearch","status":"read","note":"users ask to restore 1M auto-compact default; open, no maintainer reply seen"}
+{"url":"https://github.com/anthropics/claude-code/releases/tag/v2.1.350","source":"Feeds","status":"read","note":"only says bug fixes and reliability improvements"}
+{"url":"https://x.com/adocomplete/status/2133275980990914957","source":"Feeds","status":"seen","note":"/ship demo post; X returned 402, selected and verified via official docs"}
+{"url":"https://code.claude.com/docs/en/ship-command","source":"WebSearch","status":"read","note":"official /ship and /steward docs; runs in local session, uses own quota, does not commit in public repos"}
+{"url":"https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark","source":"HN Broad","status":"read","note":"87.6% on 129 Go tasks at $0.13 per solve; single run, vendor sells routing, 84.5% without flagged tasks; footer only"}
+{"url":"https://news.ycombinator.com/item?id=50922254","source":"HN Broad","status":"read","note":"HN thread questions benchmark quality; mixed first-hand DeepSeek reports"}
+{"url":"https://github.com/werk-dev/werk","source":"Reddit","status":"read","note":"staged workspace with check scripts for agents; 2 stars, no effect data"}
+{"url":"https://github.com/OpenHands/SkillRefiner","source":"HF Daily Papers","status":"parked","note":"offline skill refinement from traces; needs JSONL spans plus pass/fail labels and an LLM API","reopen":"if this project accumulates labelled pass/fail traces for a skill"}
+{"url":"https://getcoai.com/article/migrating-wordpress-to-typescript-cloud-run-gemini-neon","source":"Reddit","status":"read","note":"self-reported single migration case; no cost comparison, promotional"}
+{"url":"https://github.com/Screenleap/screenleap-agent","source":"Show HN","status":"rejected","note":"human takeover of headless Chrome; main program closed source, 0 stars, no current need"}
+{"url":"https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/","source":"Feeds","status":"read","note":"short post about a Sprites sandbox plugin video; no security config or cost details"}
+{"url":"https://github.com/bsimone0/vabs","source":"Reddit","status":"rejected","note":"58% saving is versus plugin-heavy setup; about 15% more expensive than bare Claude Code on 8 tasks"}
+{"url":"https://huggingface.co/perplexity-ai/hydra-1-flash","source":"Feeds","status":"read","note":"321B MoE open weights, MIT; too large for local hardware"}
+{"url":"https://x.com/perplexity_ai/status/2133248617842622697","source":"Feeds","status":"seen","note":"Hydra 1 Flash announcement; post not opened, read Hugging Face model card instead"}
+{"url":"https://github.com/openai/codex/releases/tag/rust-v0.178.0","source":"Feeds","status":"read","note":"exec resume keeps saved model and effort; no change needed for dispatch"}
+{"url":"https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.32","source":"Feeds","status":"read","note":"read via summary; no mention of background task log rewrite fix"}
+{"url":"https://www.reddit.com/r/LocalLLaMA/comments/1ym9epj/","source":"Reddit","status":"parked","note":"Meta Muse teardown; Reddit unreachable, unverified","reopen":"if Reddit becomes fetchable or a non-Reddit copy appears"}
+{"url":"https://www.reddit.com/r/LocalLLaMA/comments/1ym7vtm/","source":"Reddit","status":"seen","note":"SAFE AI Act liability claim; not opened, bill text not checked"}

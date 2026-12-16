@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="aaa-daily-report" content="2026-12-17">
+  <title>AI 技术日报 · 2026 年 12 月 17 日</title>
+  <style>
+    :root { color-scheme: light; font: 17px/1.8 "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; color: #172e32; background: #f4f5f0; }
+    body { max-width: 44rem; margin: auto; padding: clamp(20px, 5vw, 72px) 24px; }
+    header { border-bottom: 2px solid #275b53; padding-bottom: 1rem; }
+    h1 { font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.2; margin: .25em 0; }
+    h2 { font-size: 1.25rem; margin: 1.6em 0 .45em; }
+    p { margin: .55em 0; }
+    time, footer { color: #4d625f; font-size: .86rem; }
+    blockquote { margin: 1rem 0; border-left: 3px solid #357569; padding: .7rem 1rem; background: #e5eeea; }
+    table { border-collapse: collapse; margin: .8rem 0; font-size: .92rem; }
+    th, td { border-bottom: 1px solid #bac7c0; padding: .3rem .8rem .3rem 0; text-align: left; }
+    td.n { text-align: right; font-variant-numeric: tabular-nums; }
+    a { color: #185b50; text-underline-offset: .16em; }
+    a:focus-visible { outline: 2px solid #185b50; outline-offset: 3px; }
+    footer { border-top: 1px solid #bac7c0; margin-top: 2rem; padding-top: .7rem; }
+  </style>
+</head>
+<body>
+  <header><time datetime="2026-12-17">2026 年 12 月 17 日 · 悉尼</time><h1>AI 技术日报</h1></header>
+  <main>
+    <h2>Claude Code 2.1.349 修了 MacBook 合盖后整夜耗额度的问题，建议升级；顺便用 /autocompact 看一眼长会话在哪里压缩</h2>
+    <p><strong>依据是官方发布说明和官方文档，本机没有测。</strong></p>
+    <p><strong>合盖耗额度：</strong>发布说明写明，以前 MacBook 合上盖子后，每次短暂唤醒都会把同一个长请求再发一遍，整夜消耗额度，最后这一轮还会失败。2.1.349 已修复。如果你有过「睡前没关会话，早上额度少了一截」的情况，这可能是原因之一。</p>
+    <p><strong>自动压缩：</strong>上期没能核实的一点，官方文档已经写明。从 2.1.334 起，Opus 5.5、Sonnet 5.5、Haiku 5.5 这类自带 1M 上下文的模型，默认窗口是 400K，实际在约 367K token 时压缩；设成 1M 则在约 967K 时压缩。官方的理由是之后每次请求更小，长会话更省 token，但没有给出对照数据。</p>
+    <p>有几种情况不会按 400K 压缩：</p>
+    <table>
+      <tr><th>情况</th><th>实际窗口</th></tr>
+      <tr><td>用 <code>--resume</code> 恢复一个已经超过 400K 的会话</td><td>1M，直到压缩一次</td></tr>
+      <tr><td>桌面端的定时任务</td><td>1M</td></tr>
+      <tr><td>在「Autocompact now defaults to 400k tokens」提示里选过 Keep</td><td>保留原来存的大小；原本是 auto 的模型存成 1M</td></tr>
+      <tr><td>版本低于 2.1.334</td><td>1M</td></tr>
+    </table>
+    <p><strong>可以做的：</strong></p>
+    <blockquote>在终端运行 <code>claude update</code>，再用 <code>claude --version</code> 确认是 2.1.349 或更新。打开平时用的会话，输入不带参数的 <code>/autocompact</code> 查看当前窗口。如果显示 1M，而你更在意省额度，就输入 <code>/autocompact auto</code>。长任务不要等自动压缩，告一段落就把目标、已验证的结果和下一步写进文件，再开新会话。</blockquote>
+    <p><strong>边界：</strong>压缩会丢细节。GitHub 上有用户要求把默认值改回 1M，理由是长任务最怕丢上下文，目前没看到维护者回复。需要一次装下大量材料时，可以用 <code>claude --autocompact 1M</code> 只改这一次。本项目本来就把断点写进 <code>runs/</code> 和 <code>NEXT.md</code>，用默认的 400K 即可。<a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.349">2.1.349 发布说明</a> · <a href="https://code.claude.com/docs/en/model-config">官方模型配置文档</a> · <a href="https://github.com/anthropics/claude-code/issues/113413">反对意见 issue #113413</a></p>
+    <p><code>反馈：有用 / 不要 https://github.com/anthropics/claude-code/releases/tag/v2.1.349</code></p>
+
+    <h2>Claude Code 的 /ship 能提交、开 PR，再跟进最多七天；适合走 PR 的私有仓库，本项目用不上</h2>
+    <p><strong>依据是官方文档，本机没有试；演示它的 X 原帖打不开。</strong>改动完成后输入 <code>/ship</code>，Claude 会提交、推送、开 PR 并审查一遍，然后在当前会话里盯着这个 PR：修失败的检查、解决冲突、回复审阅者。合并留给你自己做。已经有 PR、不想再审一遍时，用 <code>/steward</code>。</p>
+    <p><strong>容易误会的几点：</strong></p>
+    <ul>
+      <li>跟进在你的电脑上进行，会话要开着，电脑不能睡，用量算在你的额度里。在提示符下按一次 <code>Esc</code> 就可能结束跟进。</li>
+      <li>它可能提交所有未提交的改动，包括新文件。检查密钥时只看文件名（如 <code>.env</code>），不看内容。</li>
+      <li>公开仓库里它不替你提交，要先自己在非默认分支上提交。</li>
+      <li>能推送到你的分支、或能合并到主分支的人，等于能用你的凭据在你的电脑上运行程序。</li>
+    </ul>
+    <p><strong>可以做的：</strong></p>
+    <blockquote>在有自动检查的私有仓库里挑一个小改动试。先运行 <code>git status</code>，用 <code>git stash push -u -- 文件名</code> 收起不想提交的文件，再输入 <code>/ship low</code>（默认审查强度是 high）。想先看审查结果，就在审查时发一句：「没有我的同意，不要推送改动，也不要回复审阅者。先把审查结果给我看。」</blockquote>
+    <p><strong>边界：</strong>那句话只是请求，Claude Code 不会强制执行。开了自动合并的 PR，可能在跟进过程中被直接合并，用之前先关掉。本项目是公开仓库，又直接推 main，没有必要为它改流程。<a href="https://code.claude.com/docs/en/ship-command">官方文档</a> · <a href="https://x.com/adocomplete/status/2133275980990914957">X 原帖（本次没能打开）</a></p>
+    <p><code>反馈：有用 / 不要 https://x.com/adocomplete/status/2133275980990914957</code></p>
+  </main>
+  <footer>截至悉尼 12 月 17 日，采样窗口为 UTC 12 月 15 日 21:05 至 12 月 16 日 21:12。<strong>YouTube 采集未完整成功</strong>：24 个视频里有 1 个没读到信息（yt-dlp exit 1），该来源未能完整核实，采样截止不前移；其余 12 个来源采到。粗分候选 391 项，agy 语义粗分 0 回退。本轮打开了 Claude Code 官方文档、GitHub、Hacker News、Hugging Face 和几篇博客；Reddit 和 X 打不开。没写进正文的候选：Requesty 的编码测试里，DeepSeek V4.1 Flash 1214 在 129 个 Go 任务中解出 87.6%，与 Sonnet 5.5 持平，每解出一题 0.13 美元，Sonnet 5.5 为 0.59 美元；但每个模型只跑一次，4 题可能看到过答案（剔除后 84.5%），发布方自己卖模型路由，又要按 API 付费，所以不建议因此换模型。V.A.B.S 标题说比 Claude Code 省 58%，对比的是装满插件的配置；和不装插件的 Claude Code 比，它反而贵约 15%，也更慢。Werk（2 星）用阶段文件和检查脚本防止 agent 自称完成，没有效果数据。SkillRefiner 用历史执行记录离线改进技能，需要带成败标注的记录，本项目目前没有。Screenleap 让人接管卡住的无头浏览器，主程序闭源。Perplexity Hydra 1 Flash 开放了权重，总参数 321B，家用机器跑不动。WordPress 迁移到 TypeScript 的复盘是作者自述的单个案例。Simon Willison 的 Fly Sprites 一文没有给出安全配置和费用。Codex 0.178.0 让 <code>codex exec resume</code> 沿用原会话的模型和推理强度，本项目没有用到。Meta Muse 拆解和美国 SAFE AI Act 两条只有 Reddit 来源，没有核实。</footer>
+</body>
+</html>
