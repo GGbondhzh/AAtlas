@@ -15,7 +15,7 @@
 
 ## 怎么写
 
-- 新结论写成卡片，字段与上限见 [SCHEMA.md](SCHEMA.md)。原始材料放卡片旁边，用 `raw` 指过去。`experiments/` 例外：日志、提示词、输出、脚本等原始材料只留本机（`.gitignore` 已拦），仓库只放 `CARD.md`，所以卡片要自带结论和关键数字。
+- 新结论写成卡片，字段与上限见 [SCHEMA.md](SCHEMA.md)。原始材料放卡片旁边，用 `raw` 指过去。`experiments/` 例外：仓库只放 `CARD.md` 和过程文稿（RESULT、REPORT、PREREG、TASK 等，白名单在 `.gitignore`），日志、模型输出、JSONL、脚本、图片只留本机。
 - 线索只追加到 `leads/YYYY/MM.jsonl`，不改旧行；状态变化就追加一行新的（同 key 以最后一行为准）。分片用 `merge=union` 合并，两台机器同时追加不会冲突。
 - 首次 clone 后执行一次 `git config merge.ours.driver true`，索引冲突就会自动保留一边，之后重跑脚本即可。
 - 首次 clone 后再执行一次 `python3 scripts/redact.py install`：本机 `.redact.local` 里登记的真实值（飞书域名、本机路径等）提交时自动换成占位符，检出时换回。做法见 MAINTAINING.md「脱敏」。
@@ -25,7 +25,7 @@
 
 ## 绝对不能写进来
 
-- 密钥、token、cookie、登录状态、私人行程、用户档案、本机绝对路径（`build_index.py` 会拦常见样式，拦不住的靠你自己）。
+- 密钥、token、cookie、登录状态、私人行程、用户档案、本机绝对路径（`build_index.py` 会拦常见样式，拦不住的靠你自己）。写入前按 MAINTAINING.md「脱敏：入库规范」分类处理。
 - `.claude/`、`.agents/`、hooks、`.mcp.json` 等会被 agent 自动加载的配置；任何需要执行才能用的脚本（实验目录里的脚本只作档案，不要运行）。
 - 未经用户同意公开的内容。仓库是公开的。
 
