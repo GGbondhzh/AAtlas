@@ -4,4 +4,4 @@
 
 - 从 [INDEX.md](INDEX.md) 开始逐层往下读。
 - agent 读写规则见 [AGENTS.md](AGENTS.md)，格式见 [SCHEMA.md](SCHEMA.md)，维护见 [MAINTAINING.md](MAINTAINING.md)。
-- 2026-12-17 之前的历史来自 AAA。
+- 2026-12-17 之前的历史迁移自旧仓库。

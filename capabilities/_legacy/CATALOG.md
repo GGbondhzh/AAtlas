@@ -25,26 +25,6 @@
 
 11 月 25 日采用了带错误样例的日报日期检查，已集成在项目发布脚本中。对当前模板的三种错期情形均能保留上一期桌面日报，更换模板时重新验证。[本地对照](../../daily/2026/11/25/full.md)
 
-## 平台可用性
-
-2026-12-01 起项目同时面向 Windows 和 macOS，两台机器经 GitHub 公开仓库 同步，平台差异集中在 `tools/platform.ps1`。哪台做出新能力，就在这里登记；另一台值得有的，在 NEXT.md 加一条「移植到 mac / win」。收件箱条目可加 `[win]`、`[mac]` 标签，只让能做的那台去领。[依据](../../experiments/cross-platform/RESULT.md)
-
-| 能力 | Windows | macOS | 说明 |
-| --- | --- | --- | --- |
-| 采样、合并、账本、日报发布（discover、merge-leads、knowledge、publish-report） | 采用 | 测试通过，未实采 | 纯 PowerShell 7 逻辑和网络请求。2026-12-01 Mac（pwsh 7.7.0）：`test-discover`、`test-feedback`、`test-watch-releases`、`test-report-dates` 通过，`knowledge.ps1` 实跑读出账本 236 条；还没对网络实跑采样，也没跑 `publish-report`。`test-knowledge` 2026-12-02 移植：跨进程检查在 Mac 上改用另起的 pwsh，30 项全过。 |
-| 技能链接 `start.ps1`、`inventory.ps1` | 采用 | 可用 | Windows 用目录 junction，Mac 用符号链接。2026-12-01 Mac 实跑：`start.ps1` 建了 3 个符号链接，`inventory.ps1` 能列出。2026-12-02 移植 `test-start` 时发现 Mac 上技能改名后旧符号链接删不掉（失效的符号链接不算目录，`-Directory` 列不出），已修 `start.ps1` 的非 Windows 分支；7 项全过。 |
-| 找 agent 程序、额度、派活（dispatch、quota、codex-quota） | 采用 | 可用 | Mac 上 claude 查 `~/.local/bin/claude`，codex 查 PATH 和 `/Applications/Codex.app`，agy 查 PATH。2026-12-01 这台 Mac 三家 CLI 都没装。2026-12-02 用官方脚本装了 Codex 0.172.0（`~/.local/bin/codex`，已补进 Mac 候选路径，launchd 的 PATH 里没有它），`quota.ps1` 读到 5h 100%、周 36%，usable True。同日用官方脚本装 agy 1.5.21（`~/.local/bin/agy`），Google 登录后 5h、周都是 100%，usable True；`quota.ps1`、`dispatch.ps1` 原来直接调用 `agy`，改为经 `Get-AaaAgentExe` 找（Windows 结果不变）。同日用官方脚本装 Claude Code 2.1.333（`~/.local/bin/claude`，原候选路径直接命中），登录后 5h 80%、周 67%，usable True。三家额度在 Mac 上都可读。同日 `dispatch.ps1 -Agent agy -Kind code -Check` 实跑一次小任务（求和写文件，pwsh 验收）：low 档首轮通过，23 秒，耗 5h 额度约 0.22 个百分点、周额度约 0.05 个百分点。同一任务派给 codex、claude 也都是 low 档首轮通过，各 12 秒。Claude 桌面版自带的 CLI 在 `~/Library/Application Support/Claude/claude-code/<版本>/`，属私有运行时，不接。`test-dispatch` 2026-12-02 移植：Mac 上用 sh 写的假 agy，开跑前核对解析到的是假 agy，12 项全过，真额度不变。 |
-| 通知 `notify.ps1` | 采用 | 可用 | Mac 用 `osascript` 通知中心，不能点开链接，链接写进正文。2026-12-01 Mac 实测：通知弹出，用户确认看到，不用另开权限。`test-notify` 2026-12-02 移植：Mac 上检查 osascript 文本（转义、换行、链接、跨进程中文），6 项全过。 |
-| 额度重置日历提醒 `calendar.ps1`、`check-quota-reset.ps1` | 跳过（无 Calendar.app） | 采用 | 2026-12-06 接入 `heartbeat.ps1`（0 token）：监测本机周额度跳升（≥20pp）与 AIHOT/V2EX 重置公告，将美国/UTC 时间自动换算为本机时区，按 `EventKey` 幂等写入 macOS「个人」日历（30 分钟分段日程，不标全天）并配合 `notify.ps1`。`test-calendar` 7/7、`test-heartbeat` 45/45 通过。 |
-| 心跳定时 `schedule.ps1` | 采用 | 可用 | Mac 用 launchd（`~/Library/LaunchAgents/com.aaa.heartbeat.plist`），安装前先 `-Install -DryRun`。2026-12-01 首次 Mac DryRun 发现 plist 写死带版本号的 `Cellar/powershell/7.7.0` 路径，已改用 `/opt/homebrew/bin/pwsh`；修复后 `test-heartbeat` 40/40 通过。2026-12-01 23:55 经用户同意 `-Install`：launchd 加载成功，RunAtLoad 首跑退出码 0，`.agent/heartbeat.jsonl` 记 `idle`。卸载：`./tools/schedule.ps1 -Uninstall`。 |
-| 本地生图 local-image-gen、Krea 2 | 采用（GPU 节点） | 采用（远程调用） | 依赖 RTX + CUDA + 便携 ComfyUI。2026-12-08 起 Mac 经 Tailscale 远程调用 Windows：`tools/gpu.ps1 gen jobs.json`（gen.py `--fetch` 取回图片）。2026-12-08 端到端跑通：`start` 8 秒起服务，一张 1344x768 冷启动共 24 秒。[记录](../../experiments/gpu-node/RESULT.md) |
-| 本地大语言模型 Strata（Qwen3.8-Flash-Next IQ3_XXS） | 采用（GPU 节点） | 远程调用 | 2026-12-09 由 `tools/gpu-node/setup-windows.ps1` 安装（下载约 78GB），8080 端口兼容 OpenAI 的接口只对 Tailscale 开放、需 API 密钥。实测中文生成约 70 token/秒。Mac 上用 `gpu.ps1 llm-start/llm-chat` 调用。与 ComfyUI 不能同时开。[记录](../../experiments/gpu-node/RESULT.md) |
-| 视频转写 read-video | 采用 | 未测 | 字幕路径应可用；whisper 走 CUDA，Mac 上需改设备；可执行文件按 winget 路径查找，要补 brew 路径。 |
-| 读抖音 read-douyin | 采用 | 不适用 | `tools/douyin` 装的是 win32 原生包，Chrome 路径也只写了 Windows；Mac 上要重新 `npm ci` 并补路径。 |
-| 读飞书 feishu-reader | 未测 | 可用 | 纯 Python 标准库，应能在 Windows 跑，但凭据目录和 `localhost:8765` 回调未在 Windows 试过。2026-12-02 用户在 Mac 上实际导出过。 |
-| 读小红书 xhs-reader | 不适用（未装 Windows 版） | 待试 | 只下载了 darwin-arm64 二进制。Windows 要下 windows-amd64 版并在 `xhs.ps1` 补路径；同一账号两台机器同时登录会互相踢下线。 |
-| 旅游规划 travel-planner | 未测 | 待试 | 高德助手是纯 Node，应能跑；Windows 上 Key 要放环境变量（脚本只在 macOS 回退读 `~/.zshrc`）。依赖 xhs-reader，所以小红书那半目前只有 Mac。 |
-
 ## 技术发现方式
 
 11 月 26 日查到 [VibeVideoAgent](https://github.com/Kling-Keye/VibeVideoAgent)。作者实现要求 Windows 用户使用 WSL2，本轮只借用“从成片的相关时点取证”的做法。用两份小动画对照后，将切点前后抽帧加入现有视频实验。尚未采用该工具。[实验记录](../../daily/2026/11/26/full.md)
