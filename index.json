@@ -1,0 +1,41 @@
+{
+ "schema_version": 1,
+ "domains": [
+  {
+   "domain": "topics",
+   "entry": "topics/index.json",
+   "count": 3,
+   "updated": "2026-12-14"
+  },
+  {
+   "domain": "daily",
+   "entry": "daily/index.json",
+   "count": 22,
+   "updated": "2026-12-17"
+  },
+  {
+   "domain": "experiments",
+   "entry": "experiments/index.json",
+   "count": 64,
+   "updated": "2026-12-11"
+  },
+  {
+   "domain": "capabilities",
+   "entry": "capabilities/index.json",
+   "count": 19,
+   "updated": "2026-12-06"
+  },
+  {
+   "domain": "sources",
+   "entry": "sources/index.json",
+   "count": 15,
+   "updated": "2026-12-11"
+  },
+  {
+   "domain": "leads",
+   "entry": "leads/index.json",
+   "count": 415,
+   "updated": "2026-12-17"
+  }
+ ]
+}

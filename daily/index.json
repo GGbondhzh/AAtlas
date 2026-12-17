@@ -1,0 +1,120 @@
+{
+ "schema_version": 1,
+ "domain": "daily",
+ "months": {
+  "2026-12": "2026/12/index.json",
+  "2026-11": "2026/11/index.json"
+ },
+ "recent": [
+  {
+   "id": "daily/2026-12-17",
+   "title": "2026-12-17 日报",
+   "status": "done",
+   "date": "2026-12-17",
+   "updated": "2026-12-17",
+   "summary": "Claude Code 2.1.349：修复 MacBook 合盖后反复重发长请求、整夜耗额度。同时补上 12-16 留下的核实项：官方文档确认 2.1.33…",
+   "tags": [],
+   "topics": [],
+   "path": "2026/12/17.md"
+  },
+  {
+   "id": "daily/2026-12-16",
+   "title": "2026-12-16 日报",
+   "status": "done",
+   "date": "2026-12-16",
+   "updated": "2026-12-16",
+   "summary": "Anthropic「Evidence from scaling agents」：逐句核对了「四个 Opus 5 约 1.4 倍、单个 Opus 5.5 约 1…",
+   "tags": [],
+   "topics": [],
+   "path": "2026/12/16.md"
+  },
+  {
+   "id": "daily/2026-12-15",
+   "title": "2026-12-15 日报",
+   "status": "done",
+   "date": "2026-12-15",
+   "updated": "2026-12-15",
+   "summary": "agy 后台任务日志每秒整份重写（1641，到 1.5.31 仍可复现）。本项目会经 dispatch.ps1 -Kind code -Check 给 agy…",
+   "tags": [],
+   "topics": [],
+   "path": "2026/12/15.md"
+  },
+  {
+   "id": "daily/2026-12-14",
+   "title": "2026-12-14 日报",
+   "status": "done",
+   "date": "2026-12-14",
+   "updated": "2026-12-14",
+   "summary": "AI Hulud 加官方文档：claude -p 不弹信任框，仍执行仓库里的 hooks。本项目心跳会从公开 origin 自动快进，dispatch.ps1…",
+   "tags": [],
+   "topics": [],
+   "path": "2026/12/14.md"
+  },
+  {
+   "id": "daily/2026-12-11",
+   "title": "2026-12-11 日报",
+   "status": "done",
+   "date": "2026-12-11",
+   "updated": "2026-12-11",
+   "summary": "cocomem（github.com/cocoindex-io/cocomem）：取它的对照组结论。只在提示词里告知旧日志的位置和格式，准确率就接近或高于装工…",
+   "tags": [],
+   "topics": [],
+   "path": "2026/12/11.md"
+  },
+  {
+   "id": "daily/2026-12-10",
+   "title": "2026-12-10 日报",
+   "status": "done",
+   "date": "2026-12-10",
+   "updated": "2026-12-10",
+   "summary": "HarnessTax（github.com/HarnessTax/harnesstax / arXiv:2612.05657）：UC Berkeley / L…",
+   "tags": [],
+   "topics": [],
+   "path": "2026/12/10.md"
+  },
+  {
+   "id": "daily/2026-12-09",
+   "title": "2026-12-09 日报",
+   "status": "done",
+   "date": "2026-12-09",
+   "updated": "2026-12-09",
+   "summary": "Anthropic 代码审查一文（作者自述）。理由：给出可直接写进审查提示词的做法（只看新增改动、同类合并、不报风格与既有问题），并提供「用真实出过的错当考题…",
+   "tags": [],
+   "topics": [],
+   "path": "2026/12/09.md"
+  },
+  {
+   "id": "daily/2026-12-08",
+   "title": "2026-12-08 运行记录",
+   "status": "done",
+   "date": "2026-12-08",
+   "updated": "2026-12-08",
+   "summary": "Claude Code /advisor：官方文档核实开启方式、配对规则、计费（订阅计入额度）、顾问调用不走缓存、-p 可用（v2.1.260+）、DISAB…",
+   "tags": [],
+   "topics": [],
+   "path": "2026/12/08.md"
+  },
+  {
+   "id": "daily/2026-12-07",
+   "title": "2026-12-07 运行记录",
+   "status": "done",
+   "date": "2026-12-07",
+   "updated": "2026-12-07",
+   "summary": "(1) V2EX：Antigravity 后台三层自审多烧额度（作者日志自述，本机没有复现；本项目远端是 HTTPS，agy CLI 是否也审没有核实；作者的…",
+   "tags": [],
+   "topics": [],
+   "path": "2026/12/07.md"
+  },
+  {
+   "id": "daily/2026-12-06",
+   "title": "2026-12-06 日报",
+   "status": "done",
+   "date": "2026-12-06",
+   "updated": "2026-12-06",
+   "summary": "- job daily (daily), agent agy, agent runs 1/2, failed ticks 1/3",
+   "tags": [],
+   "topics": [],
+   "path": "2026/12/06.md"
+  }
+ ]
+}

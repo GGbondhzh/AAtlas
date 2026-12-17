@@ -1,0 +1,48 @@
+{
+ "schema_version": 1,
+ "domain": "topics",
+ "cards": [
+  {
+   "id": "topic/chinese-platforms",
+   "title": "中文平台能接到什么程度",
+   "status": "active",
+   "date": "2026-11-29",
+   "updated": "2026-12-14",
+   "summary": "V2EX、掘金热榜进了每日采样；抖音单帖能读、搜索不行；微博/知乎免登录不可用；linux.do 手动看",
+   "tags": [
+    "zh",
+    "source"
+   ],
+   "topics": [],
+   "path": "chinese-platforms.md"
+  },
+  {
+   "id": "topic/x-data-source",
+   "title": "怎么拿到 X（推特）上的 AI 动态",
+   "status": "active",
+   "date": "2026-12-06",
+   "updated": "2026-12-14",
+   "summary": "免登录直读 X 已基本走不通；现在靠 AIHOT 转手，xfeed/X榜单手动看，官方 X API 待用户决定",
+   "tags": [
+    "x",
+    "source"
+   ],
+   "topics": [],
+   "path": "x-data-source.md"
+  },
+  {
+   "id": "topic/lead-ranking",
+   "title": "每天几百条线索怎么挑出 12 条",
+   "status": "adopted",
+   "date": "2026-11-27",
+   "updated": "2026-12-06",
+   "summary": "先宽采再语义粗分：merge-leads 启发式 Score 打底，triage-leads 用模型分批打分，取 top 12",
+   "tags": [
+    "triage",
+    "ranking"
+   ],
+   "topics": [],
+   "path": "lead-ranking.md"
+  }
+ ]
+}

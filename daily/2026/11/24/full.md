@@ -1,0 +1,61 @@
+# 2026-11-24 · 首轮技术观察
+
+## 已有技能是否需要更新
+
+对照本机 `~/.codex/skills/find-skills/SKILL.md` 与 GitHub 上该文件最近一次提交。读取两份正文，统一 CRLF/LF 并忽略文件末尾空白，PowerShell 区分大小写的 `-ceq` 返回 `True`。保留现有版本。本次比较覆盖技能入口文本。按入口的指引实际浏览 skills.sh，找到了下面的视频对照项。[固定版本](https://github.com/vercel-labs/skills/blob/773fb2c7bbf16781670a3520affc4abd0c6151ae/skills/find-skills/SKILL.md)
+
+## 视频工具
+
+Remotion 作者的教程给出了从空白项目、安装技能到预览的流程；仓库在本轮所查提交中有独立的 create、captions、render 技能。HyperFrames 作者提供 HTML 到 MP4 的路径。按项目名搜寻本地技能均为零，会话已提供的图像、网页技能也没有声明这条视频导出流程。两项进入同题试验队列。首轮只核对了资料和本地覆盖范围；渲染质量、速度、字幕以及流媒体分发仍未经本机验证。[Remotion 教程](https://www.remotion.dev/docs/ai/coding-agents) · [固定版本的技能目录](https://github.com/remotion-dev/skills/tree/89c8afa3eee9cdd83838ac31979c2ba1384615aa/skills) · [HyperFrames](https://github.com/heygen-com/hyperframes)
+
+## 本轮改进了什么
+
+Agent Skills 使用技能名和描述来辅助发现。为验证这对本站是否有用，从已知能力取两个任务词，在同一次磁盘库存上用区分字段的两种方法查询。盘点共 47 个入口文件，个人目录 2 个、系统目录 6 个、插件缓存 39 个。缓存数包含不同版本和未在本次会话中启用的内容。[格式说明](https://agentskills.io/home)
+
+| 输入 | 只查技能名 | 名称与描述 | 找回的技能 |
+| --- | ---: | ---: | --- |
+| firmware | 0 | 1 | reverse-engineer-anything |
+| PowerPoint | 0 | 1 | Presentations |
+
+复现命令（项目根目录，PowerShell）：
+
+```powershell
+$skills = ./tools/inventory.ps1
+foreach ($term in 'firmware', 'PowerPoint') {
+    @($skills | Where-Object Name -like "*$term*").Count
+    ./tools/inventory.ps1 -Query $term | Select-Object Scope, Name
+}
+```
+
+决定将名称与描述检索写入每日流程。两个样例仅证明原方法会漏掉已知能力。项目有 Git 版本记录，若增加描述后误报过多，可以用同一脚本输出，仅过滤 Name 字段复原基线。
+
+## 后续值得读的资料
+
+11 月 24 日在 Hugging Face Daily Papers 发现 AutoPILOT，论文页面标记发表日为 11 月 20 日。作者区分了让模型逐动作决策、执行动作序列和运行基于画面反馈的控制器，并给出实时游戏基准。后续可以借鉴其实验设计；此处只记录作者报告的方法。[论文与作者项目入口](https://huggingface.co/papers/2611.28202)
+
+今天另打开了 Show HN 和 V2EX 的发现页，留作后续轮换。下一项实测的输入、验收条件与依赖线索已写入交接队列。
+
+## 抖音和 X 的公开访问实测
+
+- 抖音站内搜索页在本次网页工具中无法读取。改搜 `site:douyin.com/video Remotion AI 编程 视频`，公开索引返回艺雨YiLight 10 月 6 日作品的说明和环境配置提示词。作者称使用 Codex 与 HyperFrames 制作知识视频，提到 FFmpeg 和渲染浏览器，可供下一轮核对依赖。直开作品页返回零行可读正文，本轮没有观看视频。[抖音作品](https://www.douyin.com/video/7693423690747336037)
+- X 的搜索页以及 Remotion 原帖在本次网页工具中均返回 HTTP 403。从开发者文章定位原帖后，用 PowerShell 请求官方公开嵌入接口成功，返回作者 Remotion、发布日期 1 月 20 日及正文，其中提到用 Claude Code 制作视频和技能仓库。这个办法适合核对已知帖子，发现新帖仍需可读的索引、作者页面或引用链接。[X 原帖](https://x.com/Remotion/status/2013626968386765291) · [官方嵌入数据](https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2FRemotion%2Fstatus%2F2013626968386765291&omit_script=true) · [发现原帖的作者文章](https://zenn.dev/nari007/articles/df1d4954e903e9)
+
+## 同窗对照：已有词检索与近期投稿
+
+窗口从悉尼时间 11 月 23 日 20:45 到 24 日 20:45，含起点、不含终点。Show HN 使用同一 Algolia 接口、show_hn 标签、时间过滤和每次 12 条的阅读上限。用上轮已知的 Remotion 或 HyperFrames 查询，服务端分别命中 1 条和 0 条；清空 query 共命中 184 条，取最新 12 条。增加 HF 与 V2EX 后合计 34 条（12 / 12 / 10）。AutoPILOT 已在首轮记录过；34 是待筛的条数。实验只支持扩大候选范围，跨平台有用率要靠后续记录比较。
+
+复现命令为 `./tools/discover.ps1 -Until '2026-11-24T09:45:00Z' -Limit 12`。各平台可能重排或移出旧数据，保留了[本次实际输出](raw/discovery.json)。
+
+| 发现路径 | 核对到的内容 | 本站判断 |
+| --- | --- | --- |
+| Show HN → [Seabraid 仓库](https://github.com/saltwater-research/seabraid) | 作者实现让不同厂商 GPU 共同执行一个 MoE 层，README 记录 alpha 阶段和测试环境。 | 新方向，保留实现线索；本机未复测性能。 |
+| V2EX → [作者首发](https://www.v2ex.com/t/1259480) → [浏览器 MCP](https://github.com/Boundprogress/Event-horizon-MCP) | 从 V2EX API 读到作者将页面可见元素整理为结构化输入的做法，还列出了纯画布页面的限制。 | 与现有浏览器能力有重叠，进入对照队列。作者报告的 token 节省尚未独立验证。 |
+| HF Daily Papers → [Embo-Harness](https://github.com/DravenALG/Embo-Harness) | 仓库提供提示、规划、动作执行及工具使用的参数配置。 | 记为新的实验设计参考，后续可查消融结果。 |
+
+同窗在 HN Algolia URL 字段用 x.com、douyin.com 搜索均返回 0。再用 HN 的域名投稿页单独试验，X 页面实际列出 30 个链接，其中 8 个匹配具体 status 地址；通过官方嵌入接口读到 Mistral AI 11 月 17 日原帖。这个样例是促销公告，未列为技术推荐。抖音域名页只有一个旧视频，当前不适合日常发现。从搜索索引按作者找抖音主页也出现无关结果。[HN 的 X 来源页](https://news.ycombinator.com/from?site=x.com) · [X 原帖](https://x.com/MistralAI/status/2122713540666806397) · [HN 的抖音来源页](https://news.ycombinator.com/from?site=douyin.com)
+
+决定把公开采样设为每日入口，保留自主关键词检索来追查新发现。将 last30days 和 RSSHub 的适用条件记入[清单](../../../../capabilities/_legacy/CATALOG.md)。恢复旧流程可从 Git 提交 `385c618` 取回本次变动前的说明；已经核实的原作和样本继续保留。
+
+## 首期日报
+
+已根据本日调查发布[11 月 24 日 AI 技术日报](report.html)。系统桌面副本与项目存档的 SHA-256 一致。已在临时桌面用连续两期验证归档、保留桌面批注、同日重复发布及拒绝旧期覆盖。每日 09:00 的原任务已更新，发布规则见 AGENTS.md。

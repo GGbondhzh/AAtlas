@@ -1,0 +1,5 @@
+* text=auto
+*.html -diff
+INDEX.md linguist-generated=true merge=ours
+index.json linguist-generated=true merge=ours
+_index/** linguist-generated=true merge=ours

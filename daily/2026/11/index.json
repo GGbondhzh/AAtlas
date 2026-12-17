@@ -1,0 +1,83 @@
+{
+ "schema_version": 1,
+ "month": "2026-11",
+ "cards": [
+  {
+   "id": "daily/2026-11-30",
+   "title": "2026-11-30（悉尼）",
+   "status": "done",
+   "date": "2026-11-30",
+   "updated": "2026-11-30",
+   "summary": "Evolve-guard（前 12 第 7 条）：作者统计的自我改进循环作弊样例，以及「修复提示要写明不许做什么」这条教训，直接适用于本项目让 agent 改…",
+   "tags": [],
+   "topics": [],
+   "path": "30.md"
+  },
+  {
+   "id": "daily/2026-11-29",
+   "title": "11 月 29 日 · 自由实验：三条抖音热榜里的项目",
+   "status": "done",
+   "date": "2026-11-29",
+   "updated": "2026-11-29",
+   "summary": "（1）agy 自定义 agent 扣额约 3–4 倍：公开 issue 原文核实 + 本站当日 3 对本机实测，直接影响用户日常用法与额度；（2）两轴审查 v…",
+   "tags": [],
+   "topics": [],
+   "path": "29.md"
+  },
+  {
+   "id": "daily/2026-11-28",
+   "title": "11 月 28 日 · 覆盖问题与逐句核实",
+   "status": "done",
+   "date": "2026-11-28",
+   "updated": "2026-11-28",
+   "summary": "本次执行“写日报”。悉尼时间从 11 月 27 日 09:00:18 接续至 28 日 17:22:53。公共 PowerShell 7.7.0 启动正常，3…",
+   "tags": [],
+   "topics": [],
+   "path": "28.md"
+  },
+  {
+   "id": "daily/2026-11-27",
+   "title": "2026-11-27 日报",
+   "status": "done",
+   "date": "2026-11-27",
+   "updated": "2026-11-27",
+   "summary": "用户下达“自由实验”指令。初始主题：拿 Agent-Reach 原件和 yt-dlp + whisper 两条路实测，补上“读不到视频内容”的缺口（SOURC…",
+   "tags": [],
+   "topics": [],
+   "path": "27.md"
+  },
+  {
+   "id": "daily/2026-11-26",
+   "title": "2026-11-26 日报",
+   "status": "done",
+   "date": "2026-11-26",
+   "updated": "2026-11-26",
+   "summary": "用户同意按建议试。先定标准：同一窗口（UTC 11 月 18 日 06:30 到 24 日 06:30，避开已看过的 25 日），X 组与关键词组各 20 条…",
+   "tags": [],
+   "topics": [],
+   "path": "26.md"
+  },
+  {
+   "id": "daily/2026-11-25",
+   "title": "2026-11-25 · AI 交付物的验收",
+   "status": "done",
+   "date": "2026-11-25",
+   "updated": "2026-11-25",
+   "summary": "采样窗口为悉尼时间 11 月 24 日 20:45 至 25 日 15:49:52。复现命令为 ./tools/discover.ps1 -Since '20…",
+   "tags": [],
+   "topics": [],
+   "path": "25.md"
+  },
+  {
+   "id": "daily/2026-11-24",
+   "title": "2026-11-24 · 首轮技术观察",
+   "status": "done",
+   "date": "2026-11-24",
+   "updated": "2026-11-24",
+   "summary": "对照本机 ~/.codex/skills/find-skills/SKILL.md 与 GitHub 上该文件最近一次提交。读取两份正文，统一 CRLF/LF…",
+   "tags": [],
+   "topics": [],
+   "path": "24.md"
+  }
+ ]
+}

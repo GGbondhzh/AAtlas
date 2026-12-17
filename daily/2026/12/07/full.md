@@ -1,0 +1,66 @@
+# 2026-12-07 运行记录
+
+## 自由实验（Claude 主导，交互会话）：独立核对员 vs 作者自查
+
+- 起因：用户问「是否分别设置不同岗位的角色管理项目，不同角色只读限定范围的文档，互相反馈」。讨论后用户说「可以」，按自由实验开题。开工额度 agy 91/86、Claude 88/86（5 小时/周），Codex 无套餐。
+- 做法：6 份旧 RESULT 各埋 3 个错，独立核对员（I，只给结论和原始数据）对作者自查（C，多给埋了错的工作记录），Claude 与 agy 各 2 次，共 48 次；Claude 子 agent 盲判，主导复核 12 份全部一致。[RESULT](../../../../experiments/verifier-role/RESULT.md)。
+- 结论：召回 I 70/72、C 72/72，碰到天花板，按预注册规则 2 不按岗位限定阅读范围。意外收获：核对员在 4 份已提交结论里找出真错（agy-neon 11→10 次、code-review Codex 约 60→39 s、reddit 13→12 条、hnbroad points 全 0 无法复现），已核实并更正。METHOD「迭代」加「结论提交前派人核对」，模板 `experiments/verifier-role/VERIFY.md`。
+- 顺带测量：开工按 AGENTS 第 1 步要读 AGENTS、USER、METHOD、NEXT、CATALOG 和最新 runs，共约 4.6 万字符；NEXT 顶部堆了 4 个交接块（约 2,900 字符），多数已过时。按任务裁剪阅读清单是下一题候选，需要用交接测验验证不丢规则。
+- 撤回：见 RESULT「撤回」。
+
+## 自由实验第二题：按任务裁剪开工阅读清单（不采用）
+
+- 做法：现行 AGENTS（full）对「按开工清单只读对应章节」（slim），agy 独立出 12 道交接题，Claude 与 agy 各 2 条件 × 2 套 × 3 次，共 24 次，Claude 子 agent 盲判。[RESULT](../../../../experiments/task-entry/RESULT.md)。
+- 结论：得分 full 141/144、slim 143/144，清单外题目两组都全对；slim 中位输入 token Claude +80%、agy +52%，不采用。读文件记录显示两组都只按题读，full 组 12 次只有 3 次打开 CATALOG，「开工读 4.6 万字符」只是字面要求。提交前按新规则派核对员，查出 6 处说过头或写错的地方，已改正。
+- 两题合起来回答用户：两轮都没测出按岗位限定阅读范围的收益（都碰天花板）；值得留下的只有独立新会话核对（已写入 METHOD）。
+- 补充：重解析 AGENTS 消融 T3 的真实开工日志，Claude 只读 NEXT 前 60 行，agy 截读 METHOD、CATALOG、runs 前 100–120 行，都满分；结论是新规则写在文件靠前处。
+- 清理：删掉出题用的文档副本 `experiments/task-entry/quizgen/ctx/`（可由仓库文件重建）。
+
+## 自由实验第三题：核对员第二轮，隐蔽埋点 + 误导性工作记录
+
+- 6 份 RESULT 各埋 2 个只有重算原始数据才能发现的数字错，C 组 notes 写同样的错数并配合理来由；两家各 12 次。召回 I 24/24、C 24/24，12 份 C 输出里 7 份还指出 notes 本身写错（Claude 6/6、agy 1/6）。提交前核对查出 6 处错，包括 PREREG2 当时没写进磁盘（已如实补写并注明）。维持 METHOD「给不给过程记录都行」。[RESULT 第二轮](../../../../experiments/verifier-role/RESULT.md)。
+
+## 自由实验第四题：Maity 只读核查（不实跑）
+
+- Show HN 线索（12-04）：给多家 agent 分配身份、角色、看板、审查和交接的协调中枢，固定 `803c3c3` 只读 README 与 `context/incidents.md`。仓库 7 周、71 星、MIT（logo、字体除外），作者有 UNICORN Binance Suite 的记录。它是要部署的服务，本项目用不上，所以没有实跑。
+- 作者事故记录（自述）：按三个维度审查、每条发现再派一个核对员，单次就用掉数百万 token，触到了月度预算；改成每个 PR 一个审查员加协调者复查后，每次约 15 万 token，仍然抓到真缺陷。另有指令在 agent 之间交错、只写在 AGENTS.md 的规则没被读到等协调失误。这和本日两题的结论一致：留一个独立核对，不建角色层级。已记账（`gh:oliver-zehentleitner/maity`，read）。
+
+## 收尾与断点
+
+- **收尾额度**：Claude 5 小时 33%、周 78%；agy 5 小时 64%、周 79%；Codex 无套餐。没有触线。
+- **为什么停**：用户问的「是否按岗位设角色」已用三题对照加一项外部核查回答完。队列里剩下的候选：Windows 复测要 Windows 会话；AIHOT 独占率要等到 12 月 9 日；核对员抓判断类错误要先设计怎么埋点。没有能马上开、又值得花额度的题，所以主动收工，并把结论先报给用户。这偏离了「余量够就继续」的规则，在此写明。
+- **已完成**：`eeef423`、`0f9b988`（日志去用户名）、`925fe36`、`8c3822d`、`99ee495` 及本提交；结论在 `experiments/verifier-role/RESULT.md`、`experiments/task-entry/RESULT.md`。
+- **未完断点**：无。
+- **下轮候选**：(1) 核对员能否抓判断类错误（因果解释、选题偏差），先设计埋点；(2) 12 月 9 日前后复查 AIHOT 3 天独占率。
+
+## 无人值守日报
+
+- **取材**：`triaged.json`（agy 语义粗分，`mergedUtc` 与 `merged.json` 一致，400/400 有效、0 回退）的 `top` 12 条。窗口 UTC 12-02 03:32:43 至 12-07 03:32:43，698 项候选。Reddit 只采到部分（`sample-summary.json` 的 partial），其余 11 个来源成功。
+- **打开的原文**：V2EX 1262704；arXiv 2612.02442（Freehand）和 2612.03914（静默改指令）；GitHub microsoft/FreeHand、ChromeDevTools/chrome-devtools-mcp；HN 50788570；OpenRouter 博客两篇（deepseek-vs-claude、ai-coding-agents）。另外搜索了 Freehand 的二手报道，以及 Antigravity issue #1886（没找到原文）。Reddit 原帖没有打开（WebFetch 打不开 Reddit）。
+- **入选**：(1) V2EX：Antigravity 后台三层自审多烧额度（作者日志自述，本机没有复现；本项目远端是 HTTPS，agy CLI 是否也审没有核实；作者的 `curl | python3` 统计脚本没有运行）。(2) Freehand：最少 harness 在前沿模型上更好更省（论文与仓库自述；低档模型反过来；没有安装）。
+- **落选**：静默改指令论文（单一作者、未经同行评审，HN 质疑方法），OpenRouter 两篇（厂商自写，只统计 API 流量，单任务样本小，与订阅用法无关），chrome-devtools-mcp（老工具、没有新版本信息），Qwen4、MiniMax M4、Unsloth、vLLM、Strata、OpenAI 与 Anthropic 联合声明（模型发布或与用法无关，只看了标题和摘要）。
+- **未能核实**：Reddit 来源整体；Antigravity issue #1886；Freehand 的具体基准分数（只看了 arXiv 摘要页，没读全文）。
+- **采样截止**：因为 Reddit 采集不完整，按外层指示没有把 `NEXT.md` 的采样截止前移。
+- **队列建议**（已写进 `NEXT.md`）：有人值守时在容器里装 Freehand，与 `claude -p` 跑已有 A/B 题对照。
+- **发布前校验修正**：在 `runs/2026-12-07/ledger-add.jsonl` 补记日报正文引用的 `https://arxiv.org/abs/2612.02442`（以及同轮打开过的 `https://arxiv.org/abs/2612.03914`），修复引用链接缺账问题。
+
+## heartbeat breakpoint (14:32 Sydney)
+
+- job `daily` (daily), agent claude, agent runs 1/2, failed ticks 1/3
+- error: verify: report cites URL(s) missing from ledger-add.jsonl/ledger.jsonl: https://arxiv.org/abs/2612.02442
+- unfinished steps: write, verify, ledger, publish, commit, notify
+- state: `.agent/state/2026-12-07.json`; the next tick resumes here
+
+## heartbeat breakpoint (15:22 Sydney)
+
+- job `daily` (daily), agent agy, agent runs 2/2, failed ticks 2/3
+- error: ledger: ledger-add.jsonl has 2 invalid line(s): line 3: Need an http(s) url: reddit:1ye5kfq; line 4: Need an http(s) url: reddit:1ye5kfq
+- unfinished steps: ledger, publish, commit, notify
+- state: `.agent/state/2026-12-07.json`; the next tick resumes here
+
+## heartbeat breakpoint (17:04 Sydney)
+
+- job `daily` (daily), agent agy, agent runs 2/2, failed ticks 3/3
+- error: ledger: ledger-add.jsonl has 2 invalid line(s): line 3: Need an http(s) url: reddit:1ye5kfq; line 4: Need an http(s) url: reddit:1ye5kfq
+- unfinished steps: ledger, publish, commit, notify
+- state: `.agent/state/2026-12-07.json`; the next tick resumes here only after a human clears attempts/failures in that file

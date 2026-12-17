@@ -1,0 +1,259 @@
+{
+ "schema_version": 1,
+ "domain": "capabilities",
+ "cards": [
+  {
+   "id": "cap/remotion",
+   "title": "Agent 创作和渲染视频 · Remotion 4.0.547",
+   "status": "active",
+   "date": "2026-11-27",
+   "updated": "2026-11-27",
+   "summary": "首选（按需在项目里装）",
+   "tags": [
+    "cap"
+   ],
+   "topics": [],
+   "path": "remotion.md"
+  },
+  {
+   "id": "cap/local-image-gen",
+   "title": "本地生图 · local-image-gen",
+   "status": "adopted",
+   "date": "2026-11-27",
+   "updated": "2026-11-27",
+   "summary": "采用项目技能（Z-Image Turbo nvfp4，经用户的便携 ComfyUI 0.45 无界面驱动）",
+   "tags": [
+    "cap"
+   ],
+   "topics": [],
+   "path": "local-image-gen.md"
+  },
+  {
+   "id": "cap/maintain-formal-verification-skill",
+   "title": "验证与代码同步 · maintain-formal-verification-…",
+   "status": "adopted",
+   "date": "2026-11-27",
+   "updated": "2026-11-27",
+   "summary": "采用项目技能（pstack 原件，固定 b7b93c36）",
+   "tags": [
+    "cap"
+   ],
+   "topics": [],
+   "path": "maintain-formal-verification-skill.md"
+  },
+  {
+   "id": "cap/verify-report-publication",
+   "title": "日报发布验证 · verify-report-publication",
+   "status": "adopted",
+   "date": "2026-11-27",
+   "updated": "2026-11-27",
+   "summary": "采用项目技能",
+   "tags": [
+    "cap"
+   ],
+   "topics": [],
+   "path": "verify-report-publication.md"
+  },
+  {
+   "id": "cap/read-douyin",
+   "title": "读抖音帖子 · read-douyin",
+   "status": "adopted",
+   "date": "2026-11-29",
+   "updated": "2026-11-29",
+   "summary": "采用项目脚本（2026-11-29）",
+   "tags": [
+    "cap"
+   ],
+   "topics": [
+    "chinese-platforms"
+   ],
+   "path": "read-douyin.md"
+  },
+  {
+   "id": "cap/read-video",
+   "title": "读视频内容 · read-video",
+   "status": "adopted",
+   "date": "2026-11-27",
+   "updated": "2026-11-29",
+   "summary": "采用项目脚本",
+   "tags": [
+    "cap"
+   ],
+   "topics": [],
+   "path": "read-video.md"
+  },
+  {
+   "id": "cap/feishu-reader",
+   "title": "读飞书文档 · feishu-reader",
+   "status": "adopted",
+   "date": "2026-12-02",
+   "updated": "2026-12-02",
+   "summary": "采用项目技能 + 脚本 tools/feishu/（2026-12-02，用户自带）",
+   "tags": [
+    "cap"
+   ],
+   "topics": [],
+   "path": "feishu-reader.md"
+  },
+  {
+   "id": "cap/aaa-brief",
+   "title": "Claude 开工状态简报 · aaa-brief",
+   "status": "adopted",
+   "date": "2026-12-06",
+   "updated": "2026-12-06",
+   "summary": "采用 Claude 专属项目技能（2026-12-06）",
+   "tags": [
+    "cap"
+   ],
+   "topics": [],
+   "path": "aaa-brief.md"
+  },
+  {
+   "id": "cap/cap-f5f672",
+   "title": "搜寻本机已有能力",
+   "status": "adopted",
+   "date": "2026-11-24",
+   "updated": "2026-12-06",
+   "summary": "采用项目脚本",
+   "tags": [
+    "cap"
+   ],
+   "topics": [],
+   "path": "cap-f5f672.md"
+  },
+  {
+   "id": "cap/elephant-goldfish-model",
+   "title": "文档-代码漂移体检 · elephant-goldfish-model (eg…",
+   "status": "adopted",
+   "date": "2026-12-06",
+   "updated": "2026-12-06",
+   "summary": "按需采用协议，不整包安装（2026-12-06）",
+   "tags": [
+    "cap"
+   ],
+   "topics": [],
+   "path": "elephant-goldfish-model.md"
+  },
+  {
+   "id": "cap/find-skills",
+   "title": "发现公开技能 · find-skills",
+   "status": "adopted",
+   "date": "2026-11-24",
+   "updated": "2026-12-06",
+   "summary": "保留个人现有版本",
+   "tags": [
+    "cap"
+   ],
+   "topics": [],
+   "path": "find-skills.md"
+  },
+  {
+   "id": "cap/method-34a713",
+   "title": "公开动态采样 + 分片合并排序 + 语义批量粗分",
+   "status": "adopted",
+   "date": "2026-11-24",
+   "updated": "2026-12-06",
+   "summary": "采用。11 月 27 日盲评胜 last30days（18 对 10，rank-signal）。12 月 4 日上午补宽采与低档位批量语义粗分：3 天金集召回…",
+   "tags": [
+    "method"
+   ],
+   "topics": [],
+   "path": "method-34a713.md"
+  },
+  {
+   "id": "cap/blast-radius",
+   "title": "改动影响审查 · blast-radius",
+   "status": "trial",
+   "date": "2026-11-27",
+   "updated": "2026-11-27",
+   "summary": "试验件，按需派给 Codex",
+   "tags": [
+    "cap"
+   ],
+   "topics": [],
+   "path": "blast-radius.md"
+  },
+  {
+   "id": "cap/travel-planner",
+   "title": "旅游规划 · travel-planner",
+   "status": "trial",
+   "date": "2026-12-03",
+   "updated": "2026-12-03",
+   "summary": "待试项目技能 + 脚本 tools/travel/amap.mjs（2026-12-03）",
+   "tags": [
+    "cap"
+   ],
+   "topics": [],
+   "path": "travel-planner.md"
+  },
+  {
+   "id": "cap/xhs-reader",
+   "title": "读小红书 · xhs-reader",
+   "status": "trial",
+   "date": "2026-12-03",
+   "updated": "2026-12-03",
+   "summary": "待试项目技能 + 脚本 tools/xhs/（2026-12-03）",
+   "tags": [
+    "cap"
+   ],
+   "topics": [
+    "chinese-platforms"
+   ],
+   "path": "xhs-reader.md"
+  },
+  {
+   "id": "cap/agent-reach",
+   "title": "B 站公开搜索 · Agent-Reach 1.6.1",
+   "status": "trial",
+   "date": "2026-11-24",
+   "updated": "2026-12-06",
+   "summary": "试验件，不整体采用",
+   "tags": [
+    "cap"
+   ],
+   "topics": [
+    "chinese-platforms"
+   ],
+   "path": "agent-reach.md"
+  },
+  {
+   "id": "cap/hyperframes",
+   "title": "HTML 创作与 MP4 导出 · HyperFrames 0.9.96",
+   "status": "parked",
+   "date": "2026-11-24",
+   "updated": "2026-12-06",
+   "summary": "备选",
+   "tags": [
+    "cap"
+   ],
+   "topics": [],
+   "path": "hyperframes.md"
+  },
+  {
+   "id": "cap/last30days-4-6-0",
+   "title": "last30days 4.6.0",
+   "status": "parked",
+   "date": "2026-11-24",
+   "updated": "2026-12-06",
+   "summary": "不整体接入，只借发现模式的 Reddit 公共归档思路。Codex 原件实操：免费免密钥，单次 5–17 秒；普通主题检索同窗盲评不如本站（10 对 18，发…",
+   "tags": [
+    "method"
+   ],
+   "topics": [],
+   "path": "last30days-4-6-0.md"
+  },
+  {
+   "id": "cap/rsshub",
+   "title": "RSSHub",
+   "status": "parked",
+   "date": "2026-11-24",
+   "updated": "2026-12-06",
+   "summary": "备选。能把网站变为订阅源，适合持续跟踪已经证明有价值的作者或栏目。",
+   "tags": [
+    "method"
+   ],
+   "topics": [],
+   "path": "rsshub.md"
+  }
+ ]
+}
