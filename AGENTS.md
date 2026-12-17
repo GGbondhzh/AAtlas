@@ -16,7 +16,7 @@
 ## 怎么写
 
 - 新结论写成卡片，字段与上限见 [SCHEMA.md](SCHEMA.md)。原始材料放卡片旁边，用 `raw` 指过去。
-- 线索只追加到 `leads/YYYY/MM.jsonl`，不改旧行；状态变化就追加一行新的（同 key 以最后一行为准）。
+- 线索只追加到 `leads/YYYY/MM.jsonl`，不改旧行；状态变化就追加一行新的（同 key 以最后一行为准）。分片用 `merge=union` 合并，两台机器同时追加不会冲突。
 - 首次 clone 后执行一次 `git config merge.ours.driver true`，索引冲突就会自动保留一边，之后重跑脚本即可。
 - 写完跑 `python3 scripts/build_index.py`，再跑 `python3 scripts/build_index.py --check`，两条都通过才提交。INDEX.md 和 index.json 是生成物，不手改。
 - 一张卡只讲一件事。超长就把细节挪进 raw 文件，而不是放宽上限。
