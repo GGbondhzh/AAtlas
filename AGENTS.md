@@ -1,6 +1,6 @@
 # ai-atlas：给 agent 的读写说明
 
-这是一个公开的知识仓库，只放结论和数据，不放会被执行的东西。代码在 [ai-radar](https://github.com/zihaohe1206-cloud/ai-radar)。用户读中文，卡片和索引都用中文写。
+这是一个公开的知识仓库，只放结论和数据，不放会被执行的东西。代码在 [ai-radar](https://github.com/GGbondhzh/ARader)。用户读中文，卡片和索引都用中文写。
 
 ## 怎么读（省上下文）
 

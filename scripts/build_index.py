@@ -223,7 +223,7 @@ def main():
     cutoff = (date.fromisoformat(newest) - timedelta(days=7)).isoformat() if newest != "0000-00-00" else newest
     recent = sorted((c for c in cards if c["updated"] >= cutoff), key=lambda c: c["updated"], reverse=True)[:8]
     l0 = [HEAD + "# ai-atlas", "",
-          "公开的 AI / agent 技术知识库，由 [ai-radar](https://github.com/zihaohe1206-cloud/ai-radar) 每天写入。",
+          "公开的 AI / agent 技术知识库，由 [ai-radar](https://github.com/GGbondhzh/ARader) 每天写入。",
           "读法：本页 → 一个领域的 INDEX.md → 卡片（结论）→ 卡片里 raw 指向的原文。每层只读一个文件；卡片够用就不要打开原文。写入规则见 [AGENTS.md](AGENTS.md)。", "",
           "| 领域 | 内容 | 条目 | 最近更新 |", "| --- | --- | --- | --- |"]
     l0 += [f"| [{f}]({f}/INDEX.md) | {d} | {n} | {u} |" for f, d, n, u in summary]
