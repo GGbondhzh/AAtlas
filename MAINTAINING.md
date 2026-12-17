@@ -4,7 +4,23 @@
 
 ## 每次写入后（自动）
 
-`python3 scripts/build_index.py` 重建索引；`--check` 校验字段、上限、疑似密钥和本机路径。GitHub Actions 在每次推送后再跑一次 `--check`。
+`python3 scripts/build_index.py` 重建索引；`--check` 校验字段、上限，并按脱敏后的内容扫描所有会提交的文本文件（含 `experiments/`、`daily/`）里的疑似密钥、本机路径和飞书租户信息。GitHub Actions 在每次推送后再跑一次 `--check`。
+
+## 脱敏：本地写全，上传占位符
+
+仓库是公开的，但本机文件可以保留飞书域名、令牌、本机路径等完整信息。做法是 git 过滤器 `scripts/redact.py`：
+
+1. 每台机器 clone 后执行一次 `python3 scripts/redact.py install`（只写本机 `.git/config`）。
+2. 在仓库根目录建 `.redact.local`（已被 `.gitignore` 忽略，永远不提交），每行一条 `真实值 => 占位符`，占位符互不相同，例如：
+
+   ```
+   你的租户.feishu.cn => <FEISHU_TENANT>.feishu.cn
+   /Users/你的用户名 => <HOME>
+   ```
+
+3. 之后照常编辑和提交：`git add` 时真实值换成占位符，GitHub 上只有占位符；检出时占位符换回真实值，本机文件保持完整。改了对照表后执行 `git add --renormalize .`。
+
+没装过滤器或对照表里漏了的值，`build_index.py --check` 会拦下并报出文件和行号：要么删掉，要么加进 `.redact.local`。令牌最好不要写进文件，写了也必须进对照表。历史提交里已有的内容过滤器管不到。
 
 ## 每周整理（可派给小模型）
 

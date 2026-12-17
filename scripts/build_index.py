@@ -7,7 +7,7 @@
 Standard library only, no network. Indexes are generated: never edit INDEX.md or index.json by hand.
 Limits and fields are documented in SCHEMA.md; keep both in sync (bump SCHEMA_VERSION when fields change).
 """
-import json, os, re, sys
+import json, os, re, subprocess, sys
 from datetime import date, timedelta
 from collections import Counter, defaultdict
 
@@ -20,8 +20,16 @@ STATUSES = ["active", "adopted", "trial", "manual", "parked", "blocked", "reject
 LEAD_STATUSES = {"seen", "read", "tried", "adopted", "parked", "rejected", "blocked"}
 REQUIRED = ["id", "type", "title", "status", "date", "updated", "summary"]
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-SECRET = re.compile(r"(ghp_[A-Za-z0-9]{20,}|github_pat_\w{20,}|\bsk-[A-Za-z0-9_-]{20,}|AKIA[0-9A-Z]{16}|xox[abp]-[\w-]{10,}"
-                    r"|-----BEGIN [A-Z ]*PRIVATE KEY|/Users/[a-z0-9_.-]+/|[A-Z]:\\Users\\)")
+SECRET = re.compile(  # also edit MAINTAINING.md「脱敏」when changing this
+    r"(ghp_[A-Za-z0-9]{20,}|github_pat_\w{20,}|\bsk-[A-Za-z0-9_-]{20,}|AKIA[0-9A-Z]{16}|xox[abp]-[\w-]{10,}"
+    r"|-----BEGIN [A-Z ]*PRIVATE KEY"
+    r"|/Users/(?!(?:me|you|user|username|name)/)[A-Za-z0-9_.-]+"                   # macOS home
+    r"|\b[A-Za-z]:(?:\\+|/)Users(?:\\+|/)(?!(?:me|you|user|username|name|Public)\b)[A-Za-z0-9_.-]+"  # Windows home
+    r"|\b(?!(?:open|www|applink|passport|accounts)\.)[a-z0-9-]+\.(?:feishu\.cn|larksuite\.com)\b"  # Feishu/Lark tenant
+    r"|\b(?:u|t|ur)-[A-Za-z0-9]{30,}"                                               # Feishu user/tenant/refresh token
+    r"|\bcli_[a-z0-9]{16}\b)")                                                       # Feishu app id
+SECRET_OK = ("FAKE", "EXAMPLE")   # deliberate canaries in test fixtures
+SCAN_SKIP = (".redact.local",)    # the local mapping holds the real values by design
 DOMAINS = [  # (folder, one-line description, card glob kind)
     ("topics", "跨领域主题汇总：先看这里，一张卡串起相关实验、来源与线索", "flat"),
     ("daily", "每日调查：当天入选条目、结论和原始采集", "daily"),
@@ -65,8 +73,6 @@ def validate(c):
     if len(c["_body"]) > BODY_MAX: errors.append(f"{where}: body {len(c['_body'])} chars, limit {BODY_MAX}: move detail to raw files")
     for k in ("tags", "topics", "raw", "supersedes"):
         if k in c and not isinstance(c[k], list): errors.append(f"{where}: {k} must be a list")
-    if SECRET.search(json.dumps({k: v for k, v in c.items() if k != "_path"}, ensure_ascii=False)):
-        errors.append(f"{where}: looks like a secret or a local home path; remove it")
 
 def load_cards():
     cards = []
@@ -102,9 +108,40 @@ def load_leads():
                 for k in ("date", "url", "source", "status"):
                     if not r.get(k): errors.append(f"{rel(path)}:{n}: missing {k}")
                 if r.get("status") and r["status"] not in LEAD_STATUSES: errors.append(f"{rel(path)}:{n}: status {r['status']}")
-                if SECRET.search(line): errors.append(f"{rel(path)}:{n}: looks like a secret or a local home path")
                 rows.append(r); latest[r.get("key") or r.get("url")] = r
     return rows, latest
+
+def tracked_files():
+    """Files git would commit: tracked plus untracked-but-not-ignored. Falls back to a walk without git."""
+    try:
+        out = subprocess.run(["git", "-C", ROOT, "ls-files", "-z", "--cached", "--others", "--exclude-standard"],
+                             capture_output=True, check=True).stdout.decode("utf-8")
+        return sorted({f for f in out.split("\0") if f})
+    except (OSError, subprocess.CalledProcessError):
+        files = []
+        for dirpath, dirs, names in os.walk(ROOT):
+            dirs[:] = [d for d in dirs if d != ".git"]
+            files += [rel(os.path.join(dirpath, n)) for n in names]
+        return sorted(files)
+
+def scan_secrets():
+    """Check what would be uploaded: every text file after scripts/redact.py's local mapping is applied."""
+    sys.path.insert(0, os.path.join(ROOT, "scripts"))
+    import redact
+    pairs = redact.load_pairs()
+    for f in tracked_files():
+        if f in SCAN_SKIP: continue
+        path = os.path.join(ROOT, f)
+        if not os.path.isfile(path): continue
+        data = open(path, "rb").read()
+        if b"\0" in data[:8192]: continue   # binary
+        text = redact.clean(data, pairs).decode("utf-8", "replace")
+        for n, line in enumerate(text.splitlines(), 1):
+            for m in SECRET.finditer(line):
+                if not any(ok in m.group(0) for ok in SECRET_OK):
+                    errors.append(f"{f}:{n}: looks like a secret, local home path or Feishu tenant data: {m.group(0)[:40]}"
+                                  " (remove it, or map it in .redact.local; see MAINTAINING.md)")
+                    break
 
 def link(c, from_dir):
     return os.path.relpath(c["_path"], from_dir).replace(os.sep, "/")
@@ -249,6 +286,7 @@ def main():
                 if p not in out:
                     stale.append(p)
                     if not check: os.remove(os.path.join(ROOT, p))
+    scan_secrets()
     for e in errors: print("ERROR", e, file=sys.stderr)
     if check and stale: print("STALE (run python3 scripts/build_index.py):", *stale, sep="\n  ", file=sys.stderr)
     print(f"{len(cards)} cards, {len(latest)} leads, {len(out)} index files, {len(stale)} {'stale' if check else 'rewritten'}, {len(errors)} errors")
