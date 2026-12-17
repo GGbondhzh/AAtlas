@@ -154,17 +154,6 @@
    "path": "skill-shell-preprocess/CARD.md"
   },
   {
-   "id": "exp/gpu-node",
-   "title": "Windows 当 GPU 节点，Mac 当主机",
-   "status": "adopted",
-   "date": "2026-12-08",
-   "updated": "2026-12-09",
-   "summary": "- 网络：两台都登录同一个 Tailscale 账号。Mac 上用 MagicDNS 设备名访问 Windows（名字只写在 tools/gpu.local.…",
-   "tags": [],
-   "topics": [],
-   "path": "gpu-node/CARD.md"
-  },
-  {
    "id": "exp/cn-x-sources-1211",
    "title": "X 与中文平台免登录入口普查",
    "status": "adopted",
@@ -548,17 +537,6 @@
    "tags": [],
    "topics": [],
    "path": "krea2/CARD.md"
-  },
-  {
-   "id": "exp/cross-platform",
-   "title": "Windows 与 macOS 共用一套代码",
-   "status": "done",
-   "date": "2026-12-01",
-   "updated": "2026-12-02",
-   "summary": "2026-12-01，Claude（主导）。用户问要单独做 Mac 版还是做兼容，选了兼容，并把仓库推到公开的 GitHub 仓库 zihaohe1206-c…",
-   "tags": [],
-   "topics": [],
-   "path": "cross-platform/CARD.md"
   },
   {
    "id": "exp/claude-tools-flag",

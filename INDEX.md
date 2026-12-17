@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | [topics](topics/INDEX.md) | 跨领域主题汇总：先看这里，一张卡串起相关实验、来源与线索 | 3 | 2026-12-14 |
 | [daily](daily/INDEX.md) | 每日调查：当天入选条目、结论和原始采集 | 22 | 2026-12-17 |
-| [experiments](experiments/INDEX.md) | 实验：做法、对照结果与采用决定 | 64 | 2026-12-11 |
+| [experiments](experiments/INDEX.md) | 实验：做法、对照结果与采用决定 | 62 | 2026-12-11 |
 | [capabilities](capabilities/INDEX.md) | 能力与取舍：用过哪些工具和方法，为什么采用或放弃 | 19 | 2026-12-06 |
 | [sources](sources/INDEX.md) | 搜索来源：各平台能回答什么、怎么接入、现在是否可用 | 15 | 2026-12-11 |
 | [leads](leads/INDEX.md) | 线索账本：看过的每条链接与处理状态（JSONL，追加写） | 415 | 2026-12-17 |
