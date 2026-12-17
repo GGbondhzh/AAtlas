@@ -126,6 +126,7 @@ def tracked_files():
 
 def scan_secrets():
     """Check what would be uploaded: every text file after scripts/redact.py's local mapping is applied."""
+    sys.dont_write_bytecode = True
     sys.path.insert(0, os.path.join(ROOT, "scripts"))
     import redact
     pairs = redact.load_pairs()
