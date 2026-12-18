@@ -1,9 +1,18 @@
 # 本机脱敏对照表：只留本地，见 MAINTAINING.md「脱敏」
 .redact.local
 __pycache__/
-# 实验原始材料（日志、提示词、输出、脚本）只留本地，仓库只放结论卡片 CARD.md 和索引
+# 实验：仓库只放结论卡片 CARD.md、过程文稿白名单和索引；日志、输出、脚本、图片只留本机
 experiments/*/*
 !experiments/*/CARD.md
+!experiments/*/RESULT.md
+!experiments/*/REPORT.md
+!experiments/*/PREREG.md
+!experiments/*/TASK.md
+!experiments/*/JUDGE.md
+!experiments/*/SPEC.md
+!experiments/*/QUIZ.md
+!experiments/*/KEY.md
+!experiments/*/VERIFY.md
 !experiments/_index/*
 # 每日候选只留本机，做完实验写成卡片后才进 leads/ 提交，见 inbox/README.md
 inbox/*
