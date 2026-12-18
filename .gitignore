@@ -14,3 +14,6 @@ experiments/*/*
 !experiments/*/KEY.md
 !experiments/*/VERIFY.md
 !experiments/_index/*
+# 每日候选只留本机，做完实验写成卡片后才进 leads/ 提交，见 inbox/README.md
+inbox/*
+!inbox/README.md
