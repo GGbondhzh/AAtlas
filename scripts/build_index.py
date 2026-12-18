@@ -18,7 +18,8 @@ LINE_SUMMARY = 48   # summary length shown on an L1 line; the card keeps the ful
 TYPES = {"daily", "experiment", "source", "capability", "topic"}
 STATUSES = ["active", "adopted", "trial", "manual", "parked", "blocked", "rejected", "done", "stale"]
 LEAD_STATUSES = {"seen", "read", "tried", "adopted", "parked", "rejected", "blocked"}
-# 候选：任何 agent 投来的「值得试的用法」，是带 verdict 的线索，经 scripts/add_leads.py 写入；做法见 leads/picks/README.md
+# 候选：agent 每天投来的「值得试的用法」。只存本机 inbox/picks.jsonl（不提交），做完实验才写进 leads/；见 inbox/README.md
+INBOX = "inbox/picks.jsonl"
 PICK_VERDICTS = ["优先", "自决", "观察", "暂缓", "不采用"]
 PICK_TEXT_MAX = 120    # learn / solves / saves / cost / ask / note / changed 每项上限
 REQUIRED = ["id", "type", "title", "status", "date", "updated", "summary"]
@@ -252,17 +253,27 @@ def leads_index(desc, rows, latest):
             "## 状态\n", "、".join(f"{k} {v}" for k, v in sorted(st.items())), "", "## 来源前 10\n",
             "、".join(f"{k} {v}" for k, v in src.most_common(10)), "", "## 最近 15 条\n"]
     body += [f"- {r.get('date')} · {r.get('status')} · [{short(r.get('key') or r.get('url'), 40)}]({r.get('url')}) — {short(r.get('note') or r.get('changed'), 40)}" for r in recent]
-    picks = [r for r in vals if "verdict" in r]
-    if picks:
-        body += ["", "## 候选\n", f"agent 投来的可试用法 {len(picks)} 条，等你点头的先看 [picks/INDEX.md](picks/INDEX.md)。"]
-        picks_index(picks, short)
     body += ["", "## 分片（L3）\n"] + [f"- [{s}]({s})" for s in shards]
     emit("leads/INDEX.md", HEAD + "\n".join(body) + "\n", L1_MAX)
     emit_json("leads/index.json", {"schema_version": SCHEMA_VERSION, "domain": "leads", "rows": len(rows), "leads": len(vals),
-                                   "status": dict(st), "picks": len(picks), "shards": shards})
+                                   "status": dict(st), "shards": shards})
 
-def picks_index(picks, short):
-    """leads/picks/INDEX.md: candidates grouped by what they wait on. Latest row per key only."""
+def load_inbox():
+    """Local-only candidates (gitignored). Absent on CI and on machines that never received any."""
+    path, latest = os.path.join(ROOT, INBOX), {}
+    if not os.path.exists(path): return latest
+    for n, line in enumerate(open(path, encoding="utf-8"), 1):
+        if not line.strip(): continue
+        try: r = json.loads(line)
+        except ValueError: errors.append(f"{INBOX}:{n}: not valid JSON"); continue
+        for e in pick_problems(r): errors.append(f"{INBOX}:{n}: {e}")
+        latest[r.get("key") or r.get("url")] = r
+    return latest
+
+def short(s, n): s = re.sub(r"\s+", " ", str(s or "")); return s if len(s) <= n else s[:n - 1] + "…"
+
+def picks_index(picks):
+    """inbox/INDEX.md (local only): candidates grouped by what they wait on. Latest row per key only."""
     open_ = [r for r in picks if r.get("status") in ("seen", "read", "parked")]
     by_score = lambda rs: sorted(rs, key=lambda r: (r.get("score") or 0, r.get("date", "")), reverse=True)
     def line(r, extra=""):
@@ -275,23 +286,25 @@ def picks_index(picks, short):
         ("观察 / 暂缓", [r for r in open_ if not r.get("ask") and r.get("verdict") in ("观察", "暂缓")],
          lambda r: f" — {short(r.get('reopen') or r.get('note'), 40)}"),
     ]
-    body = ["# 候选\n", "agent 投来的 AI 工具进阶用法（Muse 每日候选等），是 `leads/YYYY/MM.jsonl` 里带 `verdict` 的行。"
-            "同一链接以最后一行为准。投放规范见 [README.md](README.md)。\n"]
+    body = ["# 候选（只在本机）\n", "agent 每天投来的 AI 工具进阶用法（Muse 每日候选等），存在 `picks.jsonl`，不提交。"
+            "同一链接以最后一行为准。做完实验写成卡片后才进 `leads/` 并提交。规范见 [README.md](README.md)。\n"]
     for name, rs, extra in groups:
         if not rs: continue
         rs = by_score(rs)
         body += [f"## {name}（{len(rs)}）\n"] + [line(r, extra(r)) for r in rs[:10]]
-        if len(rs) > 10: body.append(f"- 另有 {len(rs) - 10} 条，用 `grep '\"verdict\"'` 查分片")
+        if len(rs) > 10: body.append(f"- 另有 {len(rs) - 10} 条，看 `picks.jsonl`")
         body.append("")
     done = sorted((r for r in picks if r not in open_), key=lambda r: r.get("date", ""), reverse=True)
     if done:
         body += [f"## 已有结果（{len(done)}，最近 8 条）\n"] + [line(r, f" · {r.get('status')} — {short(r.get('changed') or r.get('note'), 40)}") for r in done[:8]]
-    emit("leads/picks/INDEX.md", HEAD + "\n".join(body).rstrip() + "\n", L1_MAX)
+    emit("inbox/INDEX.md", HEAD + "\n".join(body).rstrip() + "\n", L1_MAX)
 
 def main():
     check = "--check" in sys.argv
     cards = load_cards()
     rows, latest = load_leads()
+    inbox = load_inbox()
+    if inbox: picks_index(list(inbox.values()))
     by_domain = defaultdict(list)
     for c in cards: by_domain[c["_domain"]].append(c)
     topic_counts = Counter(t for c in cards for t in (c.get("topics") or []))

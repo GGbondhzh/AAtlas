@@ -5,3 +5,6 @@ __pycache__/
 experiments/*/*
 !experiments/*/CARD.md
 !experiments/_index/*
+# 每日候选只留本机，做完实验写成卡片后才进 leads/ 提交，见 inbox/README.md
+inbox/*
+!inbox/README.md
