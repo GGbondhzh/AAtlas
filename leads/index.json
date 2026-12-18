@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
  "domain": "leads",
- "rows": 476,
- "leads": 415,
+ "rows": 480,
+ "leads": 419,
  "status": {
-  "read": 202,
+  "read": 206,
   "parked": 68,
   "adopted": 19,
   "blocked": 7,
@@ -12,6 +12,7 @@
   "tried": 25,
   "seen": 44
  },
+ "picks": 4,
  "shards": [
   "2026/11.jsonl",
   "2026/12.jsonl"
