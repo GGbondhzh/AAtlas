@@ -56,7 +56,7 @@ needs_review: true                  # 迁移或小模型生成、还没人复核
  "topics": ["可选"], "by": "写入者"}
 ```
 
-必填 `date url source status`。`status`：seen | read | tried | adopted | parked | rejected | blocked。`id` = `lead/` + sha1(key) 前 10 位。只追加，不改旧行。
+必填 `date url source status`。带 `verdict` 的行是做过实验的「候选」（agent 投来的可试用法），另须 `key title score`，可带 `ref learn solves saves cost ask card`；没做实验的候选只在本机 `inbox/picks.jsonl`，不入库。规则见 [inbox/README.md](inbox/README.md)，由 `build_index.py` 校验。`status`：seen | read | tried | adopted | parked | rejected | blocked。`id` = `lead/` + sha1(key) 前 10 位。只追加，不改旧行。
 
 ## 改 schema
 
